@@ -1,0 +1,205 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 37,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UNITED NATIONS",
+      "headline": "Who Will Lead the UN? Still No Answer After 11 Votes",
+      "deck": "In New York, 15 countries tried again to choose the next head of the United Nations. Once more, they could not agree.",
+      "body": [
+        "The United Nations, or UN, is where almost every country meets to talk. Its boss, Antonio Guterres, finishes his 10-year term at the end of December.",
+        "Choosing who comes next starts with the Security Council, a group of 15 countries that meets in New York. On Wednesday they held a secret practice vote, marking each candidate \"encourage\" or \"discourage\".",
+        "A winner needs nine \"encourage\" marks, and no \"discourage\" from the five permanent members: China, France, Russia, the UK and the US.",
+        "Of the 7 candidates left, none has all five on side. Rebeca Grynspan from Costa Rica, in Central America, is ahead. Lana Nusseibeh from the United Arab Emirates is second, and Rafael Grossi from Argentina is third."
+      ],
+      "map": {
+        "countries": [
+          "United States",
+          "Costa Rica",
+          "Argentina"
+        ],
+        "place": "New York",
+        "title": "Where the UN meets, and two candidates' homes",
+        "label_top": "NEW YORK",
+        "label_bottom": "ARGENTINA",
+        "footnote": "Two leading candidates come from Costa Rica and Argentina.",
+        "caption": "The Security Council meets in New York to choose the UN's next leader."
+      },
+      "why": "The UN's leader helps countries talk when they disagree, so the world needs someone in the job.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  EUROPE",
+      "headline": "Europe Fines TikTok for Being Too Hard to Put Down",
+      "deck": "The EU says the app was built to hook people.",
+      "body": [
+        "The European Union, or EU, is a group of 27 countries with shared rules. One says big apps must find and fix ways they harm people.",
+        "On Thursday the EU said TikTok broke that rule and fined it 1.91 billion euros. That splits into 317 million euros for not checking the risks, and 1.59 billion euros for not cutting them.",
+        "The EU wants TikTok to change endless scrolling and to block children at night. TikTok disagrees and will go to court."
+      ],
+      "chart": {
+        "title": "The two parts of TikTok's fine",
+        "subtitle": "Million euros",
+        "labels": [
+          "Checking risks",
+          "Cutting risks"
+        ],
+        "values": [
+          317,
+          1590
+        ],
+        "max": 1800,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "Most of the fine is for not cutting the risks."
+      },
+      "why": "It could change how a popular app works for millions of young people.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "India: India and the EU signed a big trade deal in Brussels that cuts taxes on goods they sell to each other.",
+        "Italy: At Pompeii, scientists found ancient toilet waste that may show what Romans ate."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the Security Council votes again on Friday, before its holiday break.",
+        "TikTok's plan for the EU, due by the end of May 2027."
+      ]
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+    "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+    "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us",
+    "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How many countries are on the UN Security Council?",
+        "options": [
+          "5",
+          "15",
+          "27"
+        ],
+        "answer": 1,
+        "why": "The Security Council is a group of 15 countries.",
+        "story": "lead"
+      },
+      {
+        "q": "Where is Rebeca Grynspan, the top candidate, from?",
+        "options": [
+          "Argentina",
+          "Portugal",
+          "Costa Rica"
+        ],
+        "answer": 2,
+        "why": "Rebeca Grynspan comes from Costa Rica, in Central America.",
+        "story": "lead"
+      },
+      {
+        "q": "What does the EU want TikTok to stop for children?",
+        "options": [
+          "Using it at night",
+          "Making friends",
+          "Watching cartoons"
+        ],
+        "answer": 0,
+        "why": "The Commission wants TikTok to block children from using it at night.",
+        "story": "world"
+      },
+      {
+        "q": "How big is TikTok's fine from the EU?",
+        "options": [
+          "1.91 billion euros",
+          "15 euros",
+          "1 million euros"
+        ],
+        "answer": 0,
+        "why": "The EU fined TikTok 1.91 billion euros.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "One \"discourage\" from a permanent member blocks a candidate.",
+        "true": true,
+        "why": "If even one of the five permanent members says \"discourage\", the candidate is blocked.",
+        "story": "lead"
+      },
+      {
+        "claim": "Antonio Guterres has led the UN for five years.",
+        "true": false,
+        "why": "His term is 10 years long, and it ends in December.",
+        "story": "lead"
+      },
+      {
+        "claim": "TikTok agrees with the fine.",
+        "true": false,
+        "why": "TikTok strongly disagrees and says it will go to court.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "New York",
+        "lat": 40.75,
+        "lon": -73.97,
+        "countries": [
+          "United States",
+          "Costa Rica",
+          "Argentina",
+          "United Arab Emirates"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "Belgium"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many million euros is TikTok fined for not checking the risks?",
+        "answer": 317,
+        "prefix": "",
+        "unit": "million euros",
+        "min": 50,
+        "max": 900,
+        "why": "That is the smaller part of the fine; the bigger part is for not cutting the risks."
+      },
+      {
+        "story": "lead",
+        "q": "How many candidates are still hoping to lead the UN?",
+        "answer": 7,
+        "prefix": "",
+        "unit": "candidates",
+        "min": 1,
+        "max": 20,
+        "why": "Seven candidates are left, and none has all five permanent members on side."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1291 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "eu-tiktok-fine",
+    "headline": "EU fines TikTok a record 1.91 billion euros over addictive design",
+    "what_happened": "On Thursday 17 December the European Commission fined TikTok 1.91 billion euros for failing to deal with the risks of its addictive design, the largest fine yet under the EU's Digital Services Act. It wants TikTok to change features such as endless scrolling, autoplay and highly personalised feeds, and to block night-time use for children.",
+    "why_it_matters": "It is the first time a tech company has been fined for being too addictive, and it could change how a popular app works for millions of young people.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Thursday 17 December 2026 the European Commission fined TikTok a record 1.91 billion euros for failing to tackle the risks of its addictive design.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "It is the largest fine under the EU's Digital Services Act (DSA), more than triple any earlier penalty under those rules.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The fine has two parts: 317 million euros for failing to identify and assess the risks, and 1.59 billion euros for failing to take effective steps to reduce them.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission wants TikTok to dismantle core features including infinite scrolling, autoplay, short videos and highly personalised feeds.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission also wants night-time access blocked for children.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok has 189 million users in the EU.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission says 15% of children who use TikTok spend more than four hours a day on it.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission said TikTok knew about the risks and neglected their harmful impact, and called its efforts to reduce them insufficient. Preliminary findings were published in February.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "Dutch Green MEP Kim van Sparrentak called it a historic moment and the first fine for a tech company for being too addictive.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok strongly disagrees, says the decision is politically motivated, and will challenge it in EU courts.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok says the DSA has no 'addictive design' risk category and that treating time spent on the app as a direct measure of harm is flawed.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok points to its existing tools: daily screen-time limits, a prompt to close the app at night, a 60-minute daily limit for under-18s, and push notifications switched off after 9pm for 13-15-year-olds and after 10pm for 16-17-year-olds.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok must pay the fine within three months and send an action plan by the end of May 2027 explaining how it will comply.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "If TikTok does not comply, the Commission can impose daily penalties of up to 5% of the company's average daily worldwide turnover.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "A separate investigation is looking at the 'rabbit hole effect' in TikTok's For You feed.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Fine on TikTok",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "label": "TikTok users in the EU",
+      "value": 189,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "label": "Children on TikTok who spend more than four hours a day on it",
+      "value": 15,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     }
+    ],
+    "geography": "European Union; the European Commission is in Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their long-awaited free trade agreement in Brussels",
+    "what_happened": "India and the European Union signed a free trade agreement in Brussels on Wednesday 16 December, with Prime Minister Narendra Modi, European Council President Antonio Costa and Commission President Ursula von der Leyen present. The deal cuts customs duties on most goods traded between them.",
+    "why_it_matters": "It links a combined market of nearly 1.92 billion people, about a quarter of the world economy, and should make many goods cheaper to trade.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The India-EU Free Trade Agreement was signed in Belgium in the presence of European Council President Antonio Costa and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "The deal covers a combined market of nearly 1.92 billion people, about a quarter of the global economy.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "More than 99% of Indian exports by trade value get preferential access to the EU market, and over 96% of EU exports get easier access to India.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "The signing was the high point of Modi's eight-day, four-nation tour from 10 to 17 December: the Czech Republic, Canada, the United States (for the G20 summit in Miami) and Belgium.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "India and Canada concluded talks on a trade agreement aiming for 50 billion dollars of trade between them by 2030.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "India and the US announced an interim trade deal; the final legal text and tariff rates were still pending.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "Modi wrote: 'History has been created in Belgium! A big trade deal and many interactions with European leaders.'",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "In Belgium, Modi also met King Philippe, Ukrainian President Volodymyr Zelenskyy and European Parliament President Roberta Metsola. He left Brussels for India on Thursday 17 December.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "European companies are expected to save 4 billion euros a year in customs duties, and India will open up 96.6% of its imports from the EU by 2032.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "India's Commerce Minister Piyush Goyal said the deal had been 'in the works for over two decades'.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "EU foreign policy chief Kaja Kallas has warned about India's military and economic ties with Russia, and Human Rights Watch said closer ties gave Indian authorities 'a free pass'.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "When the deal was agreed in January 2026, an EU statement said India would cut tariffs on cars to 10% over five years, from as high as 110%.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "Under the January agreement, Indian tariffs on wine fall from 150% to 75% at once and then gradually to 20%, and spirits fall to 40%.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "India's trade ministry said the EU cuts tariffs to zero on Indian marine goods, leather and textile products, chemicals, rubber, base metals, and gems and jewellery.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "Trade between India and the EU was 136.5 billion dollars in the year to March 2025.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Combined market of India and the EU",
+      "value": 1.92,
+      "unit": "billion people",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "label": "Yearly duty savings expected for European companies",
+      "value": 4,
+      "unit": "billion euros",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "label": "Indian tariff on European cars after cuts",
+      "value": 10,
+      "unit": "%",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     }
+    ],
+    "geography": "India; European Union; signed in Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Tribune (ANI)",
+      "title": "PM Modi concludes four-nation tour with 'historic' Belgium visit; India signs trade deals with EU, Canada, US",
+      "url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Mother of all trade deals, father of all political headaches",
+      "url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "ThePrint (Reuters)",
+      "title": "India, EU slash tariffs on autos, spirits, textiles in landmark trade deal",
+      "url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp=",
+      "published": "2026-01-27",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "un-chief-straw-poll",
+    "headline": "UN Security Council fails for the 11th time to pick the next Secretary-General",
+    "what_happened": "In a secret vote on Wednesday 17 December, the UN Security Council again failed to agree on who should succeed Secretary-General António Guterres, whose 10-year term ends at the end of December. Seven candidates remain and none has the support of all five permanent members.",
+    "why_it_matters": "The UN may need a caretaker leader from New Year's Day, and the choice could give the UN its first woman leader in 81 years.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The UN Security Council held its 11th secret 'straw poll' on Wednesday 17 December and again failed to agree on a successor to Secretary-General António Guterres.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "In a straw poll, council members mark each candidate 'encourage' or 'discourage'.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "A candidate needs at least nine 'encourage' votes from the 15 council members and no 'discourage' votes from the five permanent members: China, France, Russia, the UK and the US.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "The General Assembly's 193 members then give final approval.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "António Guterres ends his 10-year term at the end of December.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "Seven candidates remain, and none has the support of all five permanent members.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "Rebeca Grynspan of Costa Rica, the UN trade chief, got 10 'encourage' votes but 2 'discourage' votes from permanent members; she remains the top contender.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "Lana Nusseibeh, a diplomat from the UAE, came second with 8 'encourage' votes and 1 'discourage' from a permanent member; Rafael Grossi of Argentina, the UN nuclear chief, came third.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "By tradition the job rotates between regions, and it is Latin America's turn; there is also pressure to choose the first woman to lead the UN in its 81-year history.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "Guterres said that if there is no agreement, a caretaker will probably take over on New Year's Day; the UN would keep running but there would be no new initiatives or appointments.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "In the new year five new elected members join the council: Portugal, Austria, Kyrgyzstan, Zimbabwe, and Trinidad and Tobago, which could change support for candidates.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "Panama's UN Ambassador Eloy Alfaro de Alba said he did not see how the stalemate could be solved with the same candidates.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "fact": "The council's last working day before its holiday break is Friday, and it could try again before then.",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Straw polls held without agreement",
+      "value": 11,
+      "unit": "polls",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "label": "Members of the Security Council",
+      "value": 15,
+      "unit": "members",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     },
+     {
+      "label": "Candidates still in the race",
+      "value": 7,
+      "unit": "candidates",
+      "source_url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+     }
+    ],
+    "geography": "United Nations headquarters, New York, United States; candidates from Costa Rica, the United Arab Emirates and Argentina",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+      "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "ukraine-moldova-eu-talks",
+    "headline": "Hungary drops its veto, clearing the way for Ukraine and Moldova's last EU talks chapters",
+    "what_happened": "At an EU summit on Wednesday, Hungary's Prime Minister Péter Magyar dropped his veto, so EU leaders called for the last two groups of membership talks with Ukraine and Moldova to open by the end of the year.",
+    "why_it_matters": "It moves both countries a step closer to joining the EU.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "EU leaders agreed on Wednesday evening to open the 'remaining clusters by the end of the year' for Ukraine and Moldova, after Hungary's Prime Minister Péter Magyar dropped his veto.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Membership talks are grouped into clusters; the last two cover the green agenda and agriculture.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Hungary allowed the first cluster to open in June, a second in July and two more in October.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Under Viktor Orbán, Hungary long blocked the talks; Magyar ousted Orbán in a landslide election in April.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Hungary lifted its veto after an agreement with Kyiv on the rights of the ethnic Hungarian minority in western Ukraine, which Ukraine's parliament has passed.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Agriculture is the sensitive cluster; changes added safeguards against markets being flooded with farm imports.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Moldova's bid is tied to Ukraine's.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Clusters still to open",
+      "value": 2,
+      "unit": "clusters",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ],
+    "geography": "Ukraine; Moldova; Hungary; Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "pompeii-cesspit",
+    "headline": "Ancient toilet waste found at Pompeii could reveal what Romans ate",
+    "what_happened": "Archaeologists at Pompeii have found a rare underground sewage system, a latrine connected to two cesspits, at the House of Queen Carolina. They recovered about 220 litres of sediment that may show what people ate nearly 2,000 years ago.",
+    "why_it_matters": "It could tell us about ancient diets, diseases and hygiene in a way few other finds can.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Archaeologists found a rare underground sewage system at the House of Queen Carolina in Pompeii: a latrine connected to two cesspits.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "They recovered about 220 litres of organic-rich sediment from one of the pits.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Other finds included seeds, animal bones, a coin, a bronze seal and seven almost intact glass perfume bottles.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Fig seeds could be seen with the naked eye, showing that figs had been eaten; tiny fish bones were also found.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Researchers say the cesspits were about to be emptied when Vesuvius erupted; waste was usually carried to the countryside and used as fertiliser.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Nearly 2,000 years after the eruption the sediments are largely intact, and the material now looks like rich soil.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "The dig is led by Professor Annalisa Marzano of the University of Bologna, with collaborators from Harvard and Cornell universities; at least 22 specialists work on site.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Scientists wear gloves and follow strict rules so modern DNA does not mix with the samples.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "They look for traces of food, parasites and ancient DNA, which survives only in small fragments that must be pieced together.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Marzano said: 'The analyses can tell us what the inhabitants were eating.'",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "Because kitchen scraps and human waste were mixed, it will be hard to link particular foods to particular people.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "fact": "The excavation started as a test of whether a room thought to be a kitchen really was one.",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Sediment recovered from the cesspit",
+      "value": 220,
+      "unit": "litres",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     },
+     {
+      "label": "Almost intact glass perfume bottles",
+      "value": 7,
+      "unit": "bottles",
+      "source_url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-"
+     }
+    ],
+    "geography": "Pompeii, near Naples, Italy, at the foot of Mount Vesuvius",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Waste worth having: Pompeii poo pile discovery may reveal secrets of ancient Mediterranean diet",
+      "url": "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "google-ftc-children",
+    "headline": "Google agrees to pay 1 billion dollars over children's privacy and lets schools turn off AI search",
+    "what_happened": "Google agreed to pay 1 billion dollars and to let schools remove AI features from its search tool for children, in a settlement with the US Federal Trade Commission over children's privacy rules. The FTC announced it on Wednesday.",
+    "why_it_matters": "It gives schools and parents the choice of whether children use AI search tools, and the FTC called the payment a record under its children's privacy rule.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Google agreed to pay 1 billion dollars (935 million euros) and to let schools remove AI features from its search tool, to settle claims brought by the US Federal Trade Commission (FTC) under children's privacy rules.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "The FTC announced the settlement on Wednesday and said the payment was a record for breaking the Children's Online Privacy Protection Rule.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "Christopher Mufarrige of the FTC said: 'Parents, not technology companies, get to decide' how children use powerful new technologies.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "Google said schools and parents around the world will be able to choose in the coming months which version of search children use.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "With AI tools on, children get AI Overviews, AI Mode and Lens; with them off, they still get basic web search with image, video, news and book tabs.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "Gemini will be switched off by default for schools.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "fact": "Google Classroom has more than 150 million students around the world, according to a letter from US Senators Richard Blumenthal and Josh Hawley.",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Google settlement",
+      "value": 1,
+      "unit": "billion dollars",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     },
+     {
+      "label": "Students using Google Classroom",
+      "value": 150,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+     }
+    ],
+    "geography": "United States",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Google agrees €935 million settlement over children's privacy, disables search features",
+      "url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "us-population-slowdown",
+    "headline": "US population grows at its slowest rate on record as more people leave than arrive",
+    "what_happened": "New Census Bureau figures released on Thursday show the US population grew by just over 500,000 people between July 2025 and July 2026, a growth rate of 0.15%. For the first time in 72 years, more people moved out of the country than into it.",
+    "why_it_matters": "Fewer newcomers changes how fast the country grows, and 17 states lost people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The US Census Bureau released new figures on Thursday showing the population rose by more than 500,000 people between July 2025 and July 2026.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "The growth rate was 0.15%, down from 0.52% the year before.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "Net international migration was a loss of more than 28,000 people: the first time in 72 years that more people moved out of the US than into it.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "The Census Bureau said natural increase, more births than deaths, was the only driver of population growth over the past year.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "Net immigration peaked at 2.7 million in 2024, then fell to 1.3 million in 2025.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "17 states and the District of Columbia lost population in 2026, up from five states the year before.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "Lauren Bowers of the Census Bureau said more states lost population than at any point since the end of World War II.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "fact": "The shift is linked to a crackdown on immigration involving raids, arrests and deportations of hundreds of thousands of people.",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "US population growth rate, July 2025 to July 2026",
+      "value": 0.15,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     },
+     {
+      "label": "States that lost population in 2026",
+      "value": 17,
+      "unit": "states",
+      "source_url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+     }
+    ],
+    "geography": "United States",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+      "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "meta-teen-limits",
+    "headline": "Meta adds screen-time limits for US teens on Instagram and Facebook",
+    "what_happened": "Meta has started adding features to Facebook and Instagram that limit how long American teens use the apps, after legal settlements with US states. Teens aged 13 to 17 now get reminders to take a break, and stricter limits come in February.",
+    "why_it_matters": "It changes how two of the world's biggest apps work for millions of US teenagers, and Meta wants other apps to do the same.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Meta has added features to Facebook and Instagram that limit how long American teens use the apps; it announced them on Wednesday.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "Users aged 13 to 17 get a notification after 15 minutes of continuous use, and again when daily use reaches 60 and 90 minutes, suggesting a break.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "Teens, or their parents, can choose a feed in time order that shows only known contacts and accounts they follow.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "From February a combined two-hour daily limit across Facebook and Instagram starts, which can be lifted only with a parent's permission.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "From February teen accounts cannot be used from midnight to 6am except for messaging, and notifications are muted from 10pm to 7am, and from 8am to 3pm in the school year.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "The changes follow settlements negotiated in August with 48 US states, Washington DC and four US territories.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "Meta will pay the states 12 billion dollars in total by 2035, and an extra 5 billion dollars if Snapchat, TikTok and YouTube agree to similar changes.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "fact": "Meta said: 'Teens move between apps all the time,' and urged other platforms to adopt the same limits.",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Minutes of continuous use before the first break reminder",
+      "value": 15,
+      "unit": "minutes",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     },
+     {
+      "label": "Meta payment to US states by 2035",
+      "value": 12,
+      "unit": "billion dollars",
+      "source_url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+     }
+    ],
+    "geography": "United States; Meta is a California-based company",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Meta rolls out teen screen-time limits after US legal settlements",
+      "url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their long-awaited free trade agreement in Brussels",
+    "what_happened": "India and the European Union signed a free trade agreement in Brussels on Wednesday 16 December, with Prime Minister Narendra Modi, European Council President Antonio Costa and Commission President Ursula von der Leyen present. The deal cuts customs duties on most goods traded between them.",
+    "why_it_matters": "It links a combined market of nearly 1.92 billion people, about a quarter of the world economy, and should make many goods cheaper to trade.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The India-EU Free Trade Agreement was signed in Belgium in the presence of European Council President Antonio Costa and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "The deal covers a combined market of nearly 1.92 billion people, about a quarter of the global economy.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "More than 99% of Indian exports by trade value get preferential access to the EU market, and over 96% of EU exports get easier access to India.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "The signing was the high point of Modi's eight-day, four-nation tour from 10 to 17 December: the Czech Republic, Canada, the United States (for the G20 summit in Miami) and Belgium.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "India and Canada concluded talks on a trade agreement aiming for 50 billion dollars of trade between them by 2030.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "India and the US announced an interim trade deal; the final legal text and tariff rates were still pending.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "Modi wrote: 'History has been created in Belgium! A big trade deal and many interactions with European leaders.'",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "In Belgium, Modi also met King Philippe, Ukrainian President Volodymyr Zelenskyy and European Parliament President Roberta Metsola. He left Brussels for India on Thursday 17 December.",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "fact": "European companies are expected to save 4 billion euros a year in customs duties, and India will open up 96.6% of its imports from the EU by 2032.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "India's Commerce Minister Piyush Goyal said the deal had been 'in the works for over two decades'.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "EU foreign policy chief Kaja Kallas has warned about India's military and economic ties with Russia, and Human Rights Watch said closer ties gave Indian authorities 'a free pass'.",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "fact": "When the deal was agreed in January 2026, an EU statement said India would cut tariffs on cars to 10% over five years, from as high as 110%.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "Under the January agreement, Indian tariffs on wine fall from 150% to 75% at once and then gradually to 20%, and spirits fall to 40%.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "India's trade ministry said the EU cuts tariffs to zero on Indian marine goods, leather and textile products, chemicals, rubber, base metals, and gems and jewellery.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     },
+     {
+      "fact": "Trade between India and the EU was 136.5 billion dollars in the year to March 2025.",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Combined market of India and the EU",
+      "value": 1.92,
+      "unit": "billion people",
+      "source_url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+     },
+     {
+      "label": "Yearly duty savings expected for European companies",
+      "value": 4,
+      "unit": "billion euros",
+      "source_url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches"
+     },
+     {
+      "label": "Indian tariff on European cars after cuts",
+      "value": 10,
+      "unit": "%",
+      "source_url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+     }
+    ],
+    "geography": "India; European Union; signed in Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Tribune (ANI)",
+      "title": "PM Modi concludes four-nation tour with 'historic' Belgium visit; India signs trade deals with EU, Canada, US",
+      "url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Mother of all trade deals, father of all political headaches",
+      "url": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "ThePrint (Reuters)",
+      "title": "India, EU slash tariffs on autos, spirits, textiles in landmark trade deal",
+      "url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp=",
+      "published": "2026-01-27",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "ipl-auction-record",
+    "headline": "Pathirana becomes the most expensive player in IPL auction history",
+    "what_happened": "At the IPL 2027 auction in Goa on 16 December, Mumbai Indians bought Sri Lankan fast bowler Matheesha Pathirana for 28 crore rupees, the highest bid in IPL history. It beat Rishabh Pant's 27 crore rupees record from the 2025 auction.",
+    "why_it_matters": "The auction decides which players each team has for next season, and the record shows how much money is in Indian cricket.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "At the IPL 2027 auction in Goa, Mumbai Indians bought Sri Lankan fast bowler Matheesha Pathirana for a record 28 crore rupees.",
+      "source_url": "https://www.tribuneindia.com/news/sports/pathirana-shatters-all-time-ipl-record-at-%E2%82%B928-cr-uncapped-siddharth-joon-sparks-%E2%82%B919-75-cr-gold-rush-in-goa"
+     },
+     {
+      "fact": "Uncapped player Siddharth Joon was bought for 19.75 crore rupees.",
+      "source_url": "https://www.tribuneindia.com/news/sports/pathirana-shatters-all-time-ipl-record-at-%E2%82%B928-cr-uncapped-siddharth-joon-sparks-%E2%82%B919-75-cr-gold-rush-in-goa"
+     },
+     {
+      "fact": "Pathirana's 28 crore rupees beat Rishabh Pant's previous record of 27 crore rupees from the 2025 mega auction.",
+      "source_url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+     },
+     {
+      "fact": "Delhi Capitals pushed the bidding to 25 crore rupees before Mumbai Indians went to 28 crore.",
+      "source_url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+     },
+     {
+      "fact": "The 10 franchises spent about 223 crore rupees on 68 players, including 43 uncapped cricketers.",
+      "source_url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html"
+     },
+     {
+      "fact": "Ben Stokes joined Kolkata Knight Riders for 14 crore rupees.",
+      "source_url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Pathirana's record price",
+      "value": 28,
+      "unit": "crore rupees",
+      "source_url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+     },
+     {
+      "label": "Players bought at the auction",
+      "value": 68,
+      "unit": "players",
+      "source_url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html"
+     }
+    ],
+    "geography": "Goa, India; Sri Lanka",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Business Standard",
+      "title": "IPL 2027 auction: Pathirana becomes most expensive player at Rs 28 crore",
+      "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "Pathirana shatters all-time IPL record at ₹28 cr, uncapped Siddharth Joon sparks ₹19.75 cr gold rush in Goa",
+      "url": "https://www.tribuneindia.com/news/sports/pathirana-shatters-all-time-ipl-record-at-%E2%82%B928-cr-uncapped-siddharth-joon-sparks-%E2%82%B919-75-cr-gold-rush-in-goa",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Pathirana sets IPL record at ₹28 cr, Joon leads uncapped buys at ₹19.75 cr",
+      "url": "https://www.business-standard.com/cricket/ipl/pathirana-sets-ipl-record-at-28-cr-joon-leads-uncapped-buys-at-19-75-cr-126121601271_1.html",
+      "published": "2026-12-16",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united kingdom": {
+  "label": "UNITED KINGDOM",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "burnham-ten-year-plan",
+    "headline": "Burnham's 10-year plan puts rejoining the EU on the table and would replace the House of Lords",
+    "what_happened": "On Thursday 17 December Prime Minister Andy Burnham published a 206-page plan for Britain's next ten years. It sets out four options for a closer relationship with the EU, up to full membership, and would replace the House of Lords with an elected Senate by 2030.",
+    "why_it_matters": "It is the clearest sign yet that the UK government is considering undoing parts of Brexit, and it would change how Britain's Parliament works.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Thursday 17 December 2026 Prime Minister Andy Burnham, in office since July, unveiled a 10-year plan for the UK called 'Hope for Britain'.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "The 206-page plan is subtitled 'A ten year plan to take back control', a slogan from the 2016 Brexit campaign.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "It sets out four options for the UK's future with the EU: closer cooperation under existing arrangements, joining the customs union, joining the single market, or full EU membership.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "Burnham will consult the British public and European partners before choosing a preferred option, to be set out before the next general election.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "The plan says Brexit has not delivered what was promised and has left Britain more economically and geopolitically exposed.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "The options will be judged on three tests: growth and the cost of living; border security and migration; and protecting security and democratic values.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "Burnham has said rejoining the EU would require another referendum. Full membership would need the approval of all 27 EU member states.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "Joining the single market would mean accepting its rules, including freedom of movement; joining the customs union would limit Britain's own trade policy.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "EU Commissioner Maroš Šefčovič welcomed deeper ties, said any membership decision is for Britain, and said the EU would never waive its conditions.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "The plan would replace the House of Lords with an elected Senate of the Nations and Regions by 2030.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "Other measures include 60 billion pounds for council housebuilding and a National Care Service, a social media minimum age of 16, and defence spending of 3% of GDP by 2030.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "Less than a month earlier the UK and EU agreed on food standards, emissions trading and a youth mobility scheme, which the government estimates could raise UK GDP by up to 0.5%, or 17 billion pounds a year, by 2040.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "fact": "London and Brussels will begin informal talks in early 2027, with a possible summit later that year.",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Pages in the plan",
+      "value": 206,
+      "unit": "pages",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "label": "Options for the UK's relationship with the EU",
+      "value": 4,
+      "unit": "options",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     },
+     {
+      "label": "Year an elected Senate would replace the House of Lords",
+      "value": 2030,
+      "unit": "",
+      "source_url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+     }
+    ],
+    "geography": "United Kingdom (London, Westminster); European Union (Brussels)",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Burnham puts rejoining the EU on the table in 10-year plan for Britain",
+      "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "boe-holds-rates",
+    "headline": "Bank of England surprises by holding interest rates at 4%",
+    "what_happened": "On Thursday 17 December the Bank of England kept its main interest rate at 4%, when many had expected a rise to 4.25%. Its committee voted 5-4 to hold after oil and gas prices fell.",
+    "why_it_matters": "Interest rates affect what families pay on loans and mortgages and what savers earn.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Thursday 17 December the Bank of England held its Bank Rate at 4%.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "Markets and many economists had expected a quarter-point rise to 4.25%.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "The nine-member Monetary Policy Committee voted 5-4 to hold.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "Oil and gas prices fell, easing worries about inflation.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "The Bank raised rates from 3.75% to 4% on 5 November, its first increase since August 2023, after oil and gas prices jumped following US and Israeli strikes on Iran on 28 February.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "Governor Andrew Bailey said the path ahead depends on energy prices: 'We will have to assess that at each meeting.'",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     },
+     {
+      "fact": "The next decision is due on 4 February 2027.",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Bank of England interest rate",
+      "value": 4,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+     }
+    ],
+    "geography": "United Kingdom (London)",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "The Bank of England holds 4% interest rate in surprise move",
+      "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "europe": {
+  "label": "EUROPE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "eu-tiktok-fine",
+    "headline": "EU fines TikTok a record 1.91 billion euros over addictive design",
+    "what_happened": "On Thursday 17 December the European Commission fined TikTok 1.91 billion euros for failing to deal with the risks of its addictive design, the largest fine yet under the EU's Digital Services Act. It wants TikTok to change features such as endless scrolling, autoplay and highly personalised feeds, and to block night-time use for children.",
+    "why_it_matters": "It is the first time a tech company has been fined for being too addictive, and it could change how a popular app works for millions of young people.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Thursday 17 December 2026 the European Commission fined TikTok a record 1.91 billion euros for failing to tackle the risks of its addictive design.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "It is the largest fine under the EU's Digital Services Act (DSA), more than triple any earlier penalty under those rules.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The fine has two parts: 317 million euros for failing to identify and assess the risks, and 1.59 billion euros for failing to take effective steps to reduce them.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission wants TikTok to dismantle core features including infinite scrolling, autoplay, short videos and highly personalised feeds.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission also wants night-time access blocked for children.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok has 189 million users in the EU.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission says 15% of children who use TikTok spend more than four hours a day on it.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "The Commission said TikTok knew about the risks and neglected their harmful impact, and called its efforts to reduce them insufficient. Preliminary findings were published in February.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "Dutch Green MEP Kim van Sparrentak called it a historic moment and the first fine for a tech company for being too addictive.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok strongly disagrees, says the decision is politically motivated, and will challenge it in EU courts.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok says the DSA has no 'addictive design' risk category and that treating time spent on the app as a direct measure of harm is flawed.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok points to its existing tools: daily screen-time limits, a prompt to close the app at night, a 60-minute daily limit for under-18s, and push notifications switched off after 9pm for 13-15-year-olds and after 10pm for 16-17-year-olds.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "TikTok must pay the fine within three months and send an action plan by the end of May 2027 explaining how it will comply.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "If TikTok does not comply, the Commission can impose daily penalties of up to 5% of the company's average daily worldwide turnover.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "fact": "A separate investigation is looking at the 'rabbit hole effect' in TikTok's For You feed.",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Fine on TikTok",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "label": "TikTok users in the EU",
+      "value": 189,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     },
+     {
+      "label": "Children on TikTok who spend more than four hours a day on it",
+      "value": 15,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+     }
+    ],
+    "geography": "European Union; the European Commission is in Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+      "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-rate-rise",
+    "headline": "European Central Bank raises interest rates for the third time this year",
+    "what_happened": "On Thursday 17 December the European Central Bank raised its main deposit rate from 2.50% to 2.75%, its third rise of 2026, saying the energy shock from the Iran war had lasted longer than expected.",
+    "why_it_matters": "It affects borrowing costs in the 21 countries that use the euro.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The ECB raised its deposit facility rate from 2.50% to 2.75%, taking effect on 23 December; it was the third rise of 2026.",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     },
+     {
+      "fact": "The ECB said the energy shock from the Iran war had 'proved more persistent over recent months'.",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     },
+     {
+      "fact": "Eurostat says eurozone inflation slowed to 3.7% in November from 4.0% in October; the ECB's target is 2%.",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     },
+     {
+      "fact": "Energy prices were 17.9% higher than a year earlier, the biggest driver of inflation.",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     },
+     {
+      "fact": "Christine Lagarde steps down in February and Pablo Hernández de Cos takes over as ECB president on 8 February.",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "ECB deposit rate",
+      "value": 2.75,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     },
+     {
+      "label": "Eurozone inflation in November",
+      "value": 3.7,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+     }
+    ],
+    "geography": "Frankfurt, Germany; the eurozone",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+      "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "france-social-media-ban",
+    "headline": "France aims to ban social media for under-15s from April",
+    "what_happened": "The French government wants a new law limiting social media for under-15s to start on 1 April 2027, after the Constitutional Council struck down an earlier version in August. The new law targets platforms with especially addictive features.",
+    "why_it_matters": "It is one of several European moves to limit young people's social media use.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The French presidency said on Wednesday it wants its under-15 social media ban to take effect as early as 1 April.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "In mid-August France's Constitutional Council struck down an earlier version, finding part of it an unnecessary limit on freedom of expression.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "The new text targets platforms with at least one especially addictive feature, such as automatic video playback, endless scrolling or recommendations of accounts the user doesn't follow.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "Children under 13 would face a strict ban; teenagers aged 13 to 15 could use social media with a parent's consent.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "Online encyclopedias and educational platforms would be excluded.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "The National Assembly is expected to debate the bill in the week of 18 January, before it goes to the Senate.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     },
+     {
+      "fact": "A Eurobarometer survey in November 2025 found 74% of EU respondents think children should be barred from social media below a certain age.",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "EU respondents who back an age limit for social media",
+      "value": 74,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback"
+     }
+    ],
+    "geography": "France (Paris)",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "France aims to ban social media for under-15s from April after court setback",
+      "url": "https://www.euronews.com/2026/12/17/france-aims-to-ban-social-media-for-under-15s-from-april-after-court-setback",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "ukraine-moldova-eu-talks",
+    "headline": "Hungary drops its veto, clearing the way for Ukraine and Moldova's last EU talks chapters",
+    "what_happened": "At an EU summit on Wednesday, Hungary's Prime Minister Péter Magyar dropped his veto, so EU leaders called for the last two groups of membership talks with Ukraine and Moldova to open by the end of the year.",
+    "why_it_matters": "It moves both countries a step closer to joining the EU.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "EU leaders agreed on Wednesday evening to open the 'remaining clusters by the end of the year' for Ukraine and Moldova, after Hungary's Prime Minister Péter Magyar dropped his veto.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Membership talks are grouped into clusters; the last two cover the green agenda and agriculture.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Hungary allowed the first cluster to open in June, a second in July and two more in October.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Under Viktor Orbán, Hungary long blocked the talks; Magyar ousted Orbán in a landslide election in April.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Hungary lifted its veto after an agreement with Kyiv on the rights of the ethnic Hungarian minority in western Ukraine, which Ukraine's parliament has passed.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Agriculture is the sensitive cluster; changes added safeguards against markets being flooded with farm imports.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     },
+     {
+      "fact": "Moldova's bid is tied to Ukraine's.",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Clusters still to open",
+      "value": 2,
+      "unit": "clusters",
+      "source_url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
+     }
+    ],
+    "geography": "Ukraine; Moldova; Hungary; Brussels, Belgium",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
+      "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+      "published": "2026-12-17",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
