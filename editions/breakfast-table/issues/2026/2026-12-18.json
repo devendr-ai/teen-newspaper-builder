@@ -1,0 +1,430 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 33,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  EUROPE",
+      "headline": "Europe Tells TikTok: Stop the Endless Scroll",
+      "deck": "A record fine over an app built to be hard to put down.",
+      "body": [
+        "You open a video app for a minute, one clip follows another, and half an hour has gone. On Thursday the European Union, a group of 27 countries, said TikTok was built to work that way.",
+        "The European Commission, which runs the EU day to day, fined TikTok 1.91 billion euros, the biggest fine yet under a law that tells big apps to find and fix the ways they could harm people.",
+        "So what does Europe want changed? It names infinite scrolling, where videos never run out, and autoplay, where the next one starts by itself. It also wants children blocked from TikTok at night. The Commission says 15% of children who use TikTok spend more than four hours a day on it.",
+        "TikTok strongly disagrees and will go to court. It points to tools it has, such as a 60-minute daily limit for under-18s. By the end of May 2027 it must send a plan to follow the rules."
+      ],
+      "map": {
+        "countries": [
+          "Belgium"
+        ],
+        "place": "Brussels",
+        "title": "Where the decision was made",
+        "label_top": "BRUSSELS",
+        "label_bottom": "BELGIUM",
+        "footnote": "The European Commission is based in Brussels.",
+        "caption": "The EU's rules cover TikTok's 189 million users in Europe."
+      },
+      "why": "If TikTok has to change, millions of young people could find the app easier to put down.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  UNITED NATIONS",
+      "headline": "The UN Still Has No New Leader, After 11 Tries",
+      "deck": "A small group of countries must agree, and five of them can each say no.",
+      "body": [
+        "The United Nations is where countries meet to settle problems by talking. Its top job, Secretary-General, becomes empty at the end of December, when Antonio Guterres ends his 10-year term.",
+        "Picking a replacement is the job of the Security Council, 15 countries that meet in New York. On Wednesday they voted in secret for the 11th time. A candidate needs nine \"encourage\" votes and no \"discourage\" vote from the five permanent members: China, France, Russia, the UK and the US.",
+        "Rebeca Grynspan, the UN's trade chief, from Costa Rica, got the most \"encourage\" votes, 10, but two permanent members said \"discourage\". Lana Nusseibeh from the United Arab Emirates and Rafael Grossi from Argentina each got 8.",
+        "If nobody is picked, Mr Guterres says a caretaker will probably take over on New Year's Day. The UN would keep running, but there would be no new plans."
+      ],
+      "chart": {
+        "title": "\"Encourage\" votes in the 11th poll",
+        "subtitle": "Votes out of 15",
+        "labels": [
+          "Grynspan",
+          "Nusseibeh",
+          "Grossi"
+        ],
+        "values": [
+          10,
+          8,
+          8
+        ],
+        "max": 15,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Nine votes are needed, but one permanent member's \"discourage\" can block anyone."
+      },
+      "connect": "History: in 1950 the Soviet Union blocked a second term for Trygve Lie of Norway, so the General Assembly gave him three more years instead.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  SCHOOLS",
+      "headline": "Schools Get to Switch Off AI in Google Search",
+      "deck": "Google will pay 1 billion dollars to settle a case about children's privacy.",
+      "body": [
+        "Many students use Google at school, and its search now includes tools run by artificial intelligence, or AI: software that can write answers by itself. Some people worried children were pushed to use it.",
+        "On Wednesday the Federal Trade Commission, a US agency that protects shoppers and families, said Google had agreed to pay 1 billion dollars over children's privacy rules. The agency called it a record for that rule. Google also agreed to let schools remove AI features from search.",
+        "With the AI tools off, children still get ordinary search, with tabs for pictures, videos, news and books. Google's AI helper, Gemini, will be off by default for schools."
+      ],
+      "why": "Families and schools, not apps, get to choose how children meet new technology.",
+      "also": [
+        "Meta is adding break reminders for US teens on Instagram and Facebook after 15 minutes of nonstop use.",
+        "The US population grew by just 0.15% in the year to July, as more people left the country than arrived."
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Google agrees €935 million settlement over children's privacy, disables search features",
+          "url": "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Meta rolls out teen screen-time limits after US legal settlements",
+          "url": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+          "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Italy: At Pompeii, scientists found about 220 litres of ancient toilet waste that may show what Romans ate.",
+        "Ukraine: Hungary dropped its block, so the EU says Ukraine and Moldova's last rounds of joining talks can open by the end of the year."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "Have you ever lost track of time on a screen? What helped you stop?",
+        "Should apps, families or governments decide how long children spend online?",
+        "Why might a world group like the UN find it hard to agree on one leader?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  TRADE",
+      "headline": "India and Europe Sign a Deal to Trade More",
+      "deck": "Clothes, leather and jewellery made in India should become cheaper to sell in Europe.",
+      "body": [
+        "When a country buys goods from abroad, it often charges a tax at the border called a tariff. Tariffs make imported things cost more. On Wednesday India and the European Union signed a deal to cut many of them.",
+        "Prime Minister Narendra Modi signed in Brussels, Belgium, with EU leaders. Together, India and the EU are a market of nearly 1.92 billion people, about a quarter of the world economy.",
+        "More than 99% of what India sells to the EU, by value, gets easier entry. When the deal was agreed in January, India said the EU would cut tariffs to zero on goods such as textiles, leather, gems and jewellery. India will lower its tariffs on European cars from as high as 110% to 10% over five years.",
+        "Mr Modi wrote that history had been made in Belgium. India's trade minister, Piyush Goyal, said the deal had been in the works for over two decades. Some critics in Europe worry about India's close ties with Russia."
+      ],
+      "why": "More trade can mean more work for Indian factories and more choice in shops.",
+      "sources": [
+        {
+          "outlet": "Business Standard",
+          "title": "India, EU sign 'mother of all deals'; 93% exports to get duty-free access",
+          "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+        },
+        {
+          "outlet": "The Tribune (ANI)",
+          "title": "PM Modi concludes four-nation tour with 'historic' Belgium visit; India signs trade deals with EU, Canada, US",
+          "url": "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us"
+        },
+        {
+          "outlet": "ThePrint (Reuters)",
+          "title": "India, EU slash tariffs on autos, spirits, textiles in landmark trade deal",
+          "url": "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp="
+        }
+      ]
+    },
+    "sports": {
+      "title": "CRICKET",
+      "body": "<b>A record buy:</b> At the IPL auction in Goa, Mumbai Indians paid 28 crore rupees for Sri Lankan fast bowler Matheesha Pathirana, the highest bid in IPL history. It beat Rishabh Pant's record of 27 crore rupees from the 2025 auction.",
+      "sources": [
+        {
+          "outlet": "Business Standard",
+          "title": "IPL 2027 auction: Pathirana becomes most expensive player at Rs 28 crore",
+          "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the UN Security Council tries again on Friday, its last working day before the holidays.",
+        "Whether TikTok takes the EU to court over the fine."
+      ]
+    },
+    "quote": {
+      "text": "The best talks at breakfast happen when the phones are away.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+    "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+    "https://www.euronews.com/2026/12/17/google-agrees-935-million-settlement-over-childrens-privacy-disables-search-features",
+    "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements",
+    "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+    "https://www.tribuneindia.com/news/world/pm-modi-concludes-four-nation-tour-with-historic-belgium-visit-india-signs-trade-deals-with-eu-canada-us",
+    "https://theprint.in/world/india-eu-slash-tariffs-on-autos-spirits-textiles-in-landmark-trade-deal/2837514/?amp=",
+    "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html",
+    "https://www.euronews.com/2026/12/17/waste-worth-having-pompeii-poo-pile-discovery-may-reveal-secrets-of-ancient-mediterranean-",
+    "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
+    "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How big is the EU's fine on TikTok?",
+        "options": [
+          "1.91 billion euros",
+          "15 million euros",
+          "60 euros"
+        ],
+        "answer": 0,
+        "why": "The European Commission fined TikTok 1.91 billion euros.",
+        "story": "lead"
+      },
+      {
+        "q": "What does Europe want blocked for children on TikTok?",
+        "options": [
+          "Using it at school",
+          "Using it at night",
+          "Using it with friends"
+        ],
+        "answer": 1,
+        "why": "The EU wants children blocked from using TikTok at night.",
+        "story": "lead"
+      },
+      {
+        "q": "How many countries are on the UN Security Council?",
+        "options": [
+          "5",
+          "27",
+          "15"
+        ],
+        "answer": 2,
+        "why": "The Security Council is 15 countries that meet in New York.",
+        "story": "world"
+      },
+      {
+        "q": "What can schools now switch off in Google search?",
+        "options": [
+          "AI tools",
+          "Picture search",
+          "The news tab"
+        ],
+        "answer": 0,
+        "why": "Google agreed to let schools remove AI features from search.",
+        "story": "us"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The EU says 15% of children on TikTok spend more than four hours a day on it.",
+        "true": true,
+        "why": "That is the European Commission's figure.",
+        "story": "lead"
+      },
+      {
+        "claim": "TikTok has agreed with the fine.",
+        "true": false,
+        "why": "TikTok strongly disagrees and says it will go to court.",
+        "story": "lead"
+      },
+      {
+        "claim": "Rebeca Grynspan got the most \"encourage\" votes.",
+        "true": true,
+        "why": "She got 10, more than any other candidate.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "Belgium"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "New York",
+        "lat": 40.75,
+        "lon": -73.97,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "India",
+          "Belgium"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "What percentage of children on TikTok spend more than four hours a day on it, the EU says?",
+        "answer": 15,
+        "prefix": "",
+        "unit": "%",
+        "min": 1,
+        "max": 60,
+        "why": "The European Commission says 15% of children who use TikTok spend more than four hours a day on it."
+      },
+      {
+        "story": "india",
+        "q": "How many billion people live in India and the EU together?",
+        "answer": 1.92,
+        "prefix": "",
+        "unit": "billion",
+        "min": 0.5,
+        "max": 4,
+        "why": "Together they are a market of nearly 1.92 billion people."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Friday, 18 December 2026. Today: why Europe is telling a video app to stop the endless scroll, a hunt for the UN's next leader, and a big trade deal for India.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start in Europe. On Thursday the European Union fined TikTok 1.91 billion euros. That is the biggest fine yet under a law that tells big apps to find ways they could harm people, and then fix them.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "TikTok's big fine"
+        },
+        {
+          "who": "sam",
+          "text": "What does Europe say TikTok did wrong?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "It says the app was built to keep people watching. Infinite scrolling means the videos never run out, and autoplay means the next one starts by itself. Europe wants those changed, and it wants children blocked from using TikTok at night.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "How much time are children spending on it?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "The Commission says 15% of children who use TikTok spend more than four hours a day on it. TikTok strongly disagrees and says it will go to court. It points to its 60-minute daily limit for under-18s. It has until the end of May 2027 to send a plan.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Now to New York, where the United Nations is trying to choose a new leader. Antonio Guterres ends his 10-year term at the end of December.",
+          "section": "story",
+          "story": "world",
+          "chapter": "Who leads the UN?"
+        },
+        {
+          "who": "sam",
+          "text": "Who gets to choose?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "First, the Security Council, which is 15 countries. A candidate needs nine encourage votes. But five permanent members, China, France, Russia, the UK and the US, can each block anyone by voting discourage.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "sam",
+          "text": "And how did Wednesday's vote go?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "It was the 11th try, and still no winner. Rebeca Grynspan from Costa Rica got 10 encourage votes, but two permanent members said discourage. If nobody is picked, a caretaker will probably take over on New Year's Day, so the UN keeps running.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Finally, India. When a country buys goods from abroad, it often charges a border tax called a tariff. On Wednesday India and the European Union signed a deal to cut many of them.",
+          "section": "story",
+          "story": "india",
+          "chapter": "India and Europe"
+        },
+        {
+          "who": "sam",
+          "text": "Why is that a big deal?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Together, India and the EU are a market of nearly 1.92 billion people. More than 99% of what India sells to the EU, by value, gets easier entry. That could help Indian makers of textiles, leather and jewellery, and India will lower its tariffs on European cars.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "How big is the EU's fine on TikTok?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "1.91 billion euros The European Commission fined TikTok 1.91 billion euros.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "How many countries are on the UN Security Council?",
+          "section": "quiz_question",
+          "quiz": 2
+        },
+        {
+          "who": "maya",
+          "text": "15 The Security Council is 15 countries that meet in New York.",
+          "section": "quiz_answer",
+          "quiz": 2
+        },
+        {
+          "who": "maya",
+          "text": "Have you ever lost track of time on a screen? What helped you stop?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "That's all for today. Maybe try a phone-free breakfast and swap your own news. Have a lovely Friday, and see you tomorrow!",
+          "section": "close"
+        }
+      ]
+    }
+  }
+}
