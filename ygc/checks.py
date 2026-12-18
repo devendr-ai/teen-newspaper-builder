@@ -547,28 +547,16 @@ def check_sources(ed, issue, r, archive):
             (r.note if archive else r.err)(f"blocks.{bid}: no sources listed")
 
 
-FILL_FROM = dt.date(2026, 10, 29)       # papers from this date on must fill their story columns
-FILL_LIMIT = 6                           # empty lines a story column may end with
-
-
 def check_fit(ed, issue, r, d=None, archive=False):
-    stories = set(story_blocks(ed))
-    held = not archive and d is not None and d >= FILL_FROM
+    """An overflowing column is an error; a short one is only a note, never a reason to add detail."""
     for m in render.measure(ed, issue):
         where = f"page {m['page']} column {m['column']} ({', '.join(m['blocks'])})"
         if m["over"] > 0.5:
             r.err(f"{where} is OVER by {m['over']:.0f} pt — cut about "
                   f"{m['over_lines']:.1f} lines (~{m['over_chars']} characters)")
-        elif held and round(m["free_lines"]) > FILL_LIMIT and stories & set(m["blocks"]):
-            words = int(m["free_lines"] * m["line_chars"] / 6)
-            r.err(f"{where} ends {m['free_lines']:.0f} lines short (room for about {words} more words): "
-                  f"a printed page must not be left half empty. Add sourced detail from the research pool "
-                  f"(more of what happened, numbers, who said what, how it works, what comes next); if the "
-                  f"pool runs out, research the story further and add the facts and sources to the pool "
-                  f"first. Never invent detail to fill space")
         elif m["free_lines"] > 4:
-            r.note(f"{where} ends {m['free_lines']:.0f} lines short; add a sentence "
-                   f"or rebalance")
+            r.note(f"{where} ends {m['free_lines']:.0f} lines short; add a sourced sentence "
+                   f"or rebalance if you can, but never pad")
 
 
 ANGLES_FROM = dt.date(2026, 10, 27)     # papers from this date on are held to their own angle (docs/ANGLES.md)
@@ -637,7 +625,7 @@ def check_lead_streak(ed, issue, path, d, r):
 
 
 def check_issue(ed, issue, path, archive=False, as_of=None, require_fill=True):
-    """`require_fill=False`: a family's own paper (Design your own), where a short column is only a note."""
+    """`require_fill` is kept for callers; a short column is only ever a note."""
     r = Report()
     d = check_identity(ed, issue, path, r, archive, as_of)
     check_unfilled(ed, issue, r)
