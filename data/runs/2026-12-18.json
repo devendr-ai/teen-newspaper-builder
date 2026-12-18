@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-18",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "current-affairs-digest": {
+   "status": "passed",
+   "reason": "owner asked to refresh every paper",
+   "poster": null
+  },
+  "europe-explained": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "global-citizen-plus": {
+   "status": "passed",
+   "reason": "owner asked to refresh every paper",
+   "poster": null
+  },
+  "junior-daily": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "junior-explorer": {
+   "status": "passed",
+   "reason": "owner asked to refresh every paper",
+   "poster": null
+  },
+  "lab-notebook": {
+   "status": "passed",
+   "reason": "owner asked to refresh every paper",
+   "poster": null
+  },
+  "little-explorers": {
+   "status": "passed",
+   "reason": "owner asked to refresh every paper",
+   "poster": null
+  },
+  "young-global-citizen": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  }
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 0,
+  "status": "budget_reserved",
+  "note": "no primary-page fetches; stories use search-result facts, with sourced background added for the Current Affairs Digest"
+ }
+}

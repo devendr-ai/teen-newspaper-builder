@@ -1,0 +1,3434 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "prisoner-swap",
+    "headline": "Russia and Ukraine carry out the biggest prisoner swap of the war",
+    "what_happened": "Over two days, December 15 and 16, Russia and Ukraine each handed over 1,002 prisoners at the Ukraine-Belarus border, just over 2,000 people in all. It was the biggest exchange since Russia's full-scale invasion in February 2022, and US envoys oversaw it.",
+    "why_it_matters": "Thousands of families got soldiers back, and the swap is one of the few concrete results of US-led peace efforts, though the talks to end the war have stalled.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Russia and Ukraine exchanged 502 prisoners from each side on Wednesday, bringing the total released in two days to just over 2,000.",
+      "source_url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+     },
+     {
+      "fact": "It was the biggest such swap since Russia launched its full-scale invasion of Ukraine in February 2022.",
+      "source_url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+     },
+     {
+      "fact": "The Russian Defense Ministry said each side handed over 1,002 service members on December 15 and 16.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The handover took place at a crossing on the Ukraine-Belarus border.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The exchange was overseen by US envoys, and envoys Witkoff and Kushner attended at the border.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The swap was agreed during US-mediated talks between Russia and Ukraine in Abu Dhabi in November.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "On the first day President Zelenskyy said 500 'of our defenders' were returning home, and on the second day he said 502 more were back in Ukraine; he thanked the US for mediating.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "Zelenskyy said there will be further stages of the exchange, and Russia's ambassador to Belarus said another swap is planned before the end of the year.",
+      "source_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+     },
+     {
+      "fact": "Reports describe the swap as one of the few concrete results of US-led peace efforts, while efforts to end the war have stalled.",
+      "source_url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+     },
+     {
+      "fact": "Russian attacks on Ukraine continued while the swap was under way.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+     },
+     {
+      "fact": "Background: under the Third Geneva Convention, prisoners of war must at all times be humanely treated, and once active hostilities have ceased they must be released and repatriated without delay.",
+      "source_url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "prisoners handed over by each side",
+      "value": 1002,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     }
+    ],
+    "geography": "Russia, Ukraine and Belarus; the handover crossed the Ukraine-Belarus border",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Washington Times (AP)",
+      "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+      "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "NPR",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ABC News (Australia)",
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ICRC",
+      "title": "Prisoners of war: What you need to know",
+      "url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their free trade agreement in Brussels",
+    "what_happened": "On December 16, during Prime Minister Narendra Modi's visit to Brussels, India and the European Union signed their free trade agreement, 19 years after talks began and 11 months after negotiations ended. The deal cuts or removes tariffs on most goods traded between them.",
+    "why_it_matters": "The EU and India are huge markets; cheaper trade between them can change prices and jobs for exporters and shoppers, and both sides call it the biggest deal either has struck.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India and the European Union signed their free trade agreement on Wednesday, December 16, nineteen years after both sides first launched talks.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The signing came 11 months after the two sides concluded negotiations on what has been called the 'mother of all deals'.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal was announced at the 16th India-EU Summit on January 27, 2026, by Modi and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+     },
+     {
+      "fact": "India says 99.5% of its exports to the EU will get preferential access.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The EU estimates that more than 90% of its shipments to India will see tariffs cut or removed.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal sets up a dialogue on the EU's Carbon Border Adjustment Mechanism and recognises India's carbon credit trading scheme in the EU's draft rules.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi described the agreement as a 'new blueprint' and said it would double trade in five years.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi's two-day Brussels visit followed the G20 summit in Miami and included talks with Belgian Prime Minister Bart De Wever, meetings with EU leaders and a business roundtable.",
+      "source_url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+     },
+     {
+      "fact": "Some coverage calls it the largest deal either side has struck.",
+      "source_url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Indian exports to the EU getting preferential access",
+      "value": 99.5,
+      "unit": "%",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "label": "years since talks began",
+      "value": 19,
+      "unit": "years",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     }
+    ],
+    "geography": "Brussels, Belgium; India and the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "bhutan-malaria-free",
+    "headline": "Bhutan is certified free of malaria",
+    "what_happened": "On December 16 the World Health Organization certified Bhutan, India's Himalayan neighbour, as malaria-free after six decades of work. The country has had no locally caught case since November 2021.",
+    "why_it_matters": "Malaria is spread by mosquitoes and still makes millions of people ill; Bhutan shows it can be beaten, with help from neighbours such as India along a shared border.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The World Health Organization certified Bhutan as malaria-free on December 16, 2026.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "Bhutan is now one of 48 countries and one territory worldwide to have received malaria-free certification.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan recorded its last indigenous (locally caught) malaria case in November 2021.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan reported nearly 40,000 malaria cases in 1994, when the disease was at its peak there.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "fact": "WHO grants malaria-free certification when a country has stopped local transmission nationwide for at least three consecutive years.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan is the fourth country in WHO's South-East Asia region to become malaria-free, after the Maldives, Sri Lanka and Timor-Leste.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Since 2019, Bhutan has worked closely with India to reduce the risk of malaria spreading across their shared border.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "WHO Director-General Tedros Adhanom Ghebreyesus praised the country's sustained commitment.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "The government's priority now is keeping malaria out by watching for and quickly responding to cases brought in from abroad.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "The certification came after six decades of sustained efforts.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "malaria cases in Bhutan at the 1994 peak",
+      "value": 40000,
+      "unit": "cases (nearly)",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "label": "countries certified malaria-free",
+      "value": 48,
+      "unit": "countries",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     }
+    ],
+    "geography": "Bhutan, a Himalayan country bordered by India and China",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "tiktok-eu-fine",
+    "headline": "EU fines TikTok 1.91 billion euros over its 'addictive' design",
+    "what_happened": "The European Commission fined TikTok 1.91 billion euros, about 2 billion dollars, under the Digital Services Act, saying features such as infinite scroll and autoplay encourage compulsive use, especially by young people. TikTok must change the app and says it will appeal.",
+    "why_it_matters": "It is the biggest fine yet under the EU's online-safety law and the first big test of whether a law can make apps less addictive for children and teenagers.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The European Commission fined TikTok 1.91 billion euros for breaching the Digital Services Act.",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     },
+     {
+      "fact": "The fine is about 2 billion US dollars and is the largest penalty issued under the Digital Services Act so far.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission found TikTok failed to assess and reduce risks from its addictive design, which it said harms users' physical and mental well-being.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "Regulators said the design encourages compulsive use, especially among minors and vulnerable adults.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission singled out the app's infinite scroll of auto-playing videos targeted at each user by an algorithm.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "TikTok, owned by ByteDance, has until the end of May 2027 to send the Commission a plan to fix the breaches, or face further penalty payments.",
+      "source_url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+     },
+     {
+      "fact": "TikTok said it strongly disagrees with the decision and will appeal to the EU courts.",
+      "source_url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+     },
+     {
+      "fact": "TikTok has argued that the Digital Services Act contains no category of 'addictive design'.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "In July, the Commission made preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, breaks the law.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "EU lawmakers are discussing two proposals that specifically address addictive design: the EU KIDS Act and the Digital Fairness Act.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "fine",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     }
+    ],
+    "geography": "Brussels, Belgium (European Commission); the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "eu-sanctions-22",
+    "headline": "EU adopts its 22nd package of sanctions against Russia",
+    "what_happened": "On December 17 EU governments formally adopted a 22nd package of sanctions on Russia over its war in Ukraine. It adds 163 people and companies, 74 more 'shadow fleet' tankers, bans for Russian fighters' visas and extends economic sanctions to the end of 2029.",
+    "why_it_matters": "Sanctions are the EU's main way to squeeze the money Russia uses for the war without fighting itself; extending them for three years signals the pressure will last.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The EU formally adopted its 22nd sanctions package against Russia on Thursday, December 17, 2026, after political agreement on December 14.",
+      "source_url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+     },
+     {
+      "fact": "The Council extended the validity of economic sanctions by 36 months, to the end of December 2029.",
+      "source_url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+     },
+     {
+      "fact": "The Council listed 163 new entries.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "fact": "The package lists 74 more shadow-fleet vessels, bringing the EU's shadow-fleet list to 735.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "fact": "It adds 20 energy-sector actors and bans services to tankers insured in Russia.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "It activates a visa ban on current and former Russian combatants and restricts Russian athletes at EU sporting events.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "The package also targets crypto platforms in Kyrgyzstan.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "The EU said the sanctions aim to press Russia to end its war against Ukraine and engage in meaningful peace negotiations.",
+      "source_url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "new listings",
+      "value": 163,
+      "unit": "people and entities",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "label": "shadow-fleet vessels now listed",
+      "value": 735,
+      "unit": "ships",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     }
+    ],
+    "geography": "European Union (Brussels) and Russia",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Moscow Times",
+      "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Eunews",
+      "title": "EU Council formally approves 22nd sanctions package against Moscow",
+      "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "EU Council Formally Adopts 22nd Russia Sanctions Package With 163 New Listings and Shadow-Fleet List at 735",
+      "url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Interfax-Ukraine",
+      "title": "EU formally adopts 22nd sanctions package against Russia",
+      "url": "https://en.interfax.com.ua/news/general/1253876.html",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "tb-antibiotic-soil",
+    "headline": "A soil sample from a Canadian farm gives a powerful new antibiotic against TB",
+    "what_happened": "Researchers at McMaster University in Canada reported in Nature on December 16 a new antibiotic, saskemycin, made by bacteria in soil from a farm field near Regina, Saskatchewan. In lab dishes it quickly kills the bacteria that cause tuberculosis while leaving most gut microbes alone.",
+    "why_it_matters": "Tuberculosis is hard to treat and some strains resist today's drugs; a drug that works in a new way could one day shorten treatment, though it is still far from use in people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The antibiotic is called saskemycin, named for its discovery in soil from near Regina, Saskatchewan.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "Researchers reported it on December 16 in the journal Nature.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "It kills TB-causing bacteria quickly and at vanishingly small concentrations in a lab dish, while leaving most gut microbes untouched.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The McMaster University team was led by Gerry Wright.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It is a natural product made by Streptomyces bacteria found in soil from a farm field.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics don't use.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "That site is missing or blocked in most bacteria other than mycobacteria, which is why it targets TB and its relatives.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance, but researchers first need to tame its toxicity problem.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The team has made a version with a shorter tail that they hope will be safer.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The results so far come from lab work, not trials in people.",
+      "source_url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+     }
+    ],
+    "numbers": [],
+    "geography": "Regina, Saskatchewan, and Hamilton, Ontario (McMaster University), Canada",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "epstein-veto-override",
+    "headline": "Congress overrides Trump's veto of a second Epstein files law",
+    "what_happened": "President Trump vetoed a bill meant to force the Justice Department to release its remaining Jeffrey Epstein files, moments before it would have become law at midnight. Within a day, the House voted 415-5 and the Senate 98-1 to override the veto, so the bill became law without his signature.",
+    "why_it_matters": "Overriding a veto needs a two-thirds majority in both chambers, which is rare; it shows Congress acting against the president on an issue that has drawn bipartisan support.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Trump vetoed the Epstein Files Transparency Act II late on Wednesday, moments before it was due to become law at midnight.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The House voted 415-5 to override the veto, easily meeting the two-thirds majority required.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The Senate then voted 98-1 to override; Sen. Tommy Tuberville of Alabama was the only senator to back Trump.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The second override vote made the bill law without the president's signature.",
+      "source_url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+     },
+     {
+      "fact": "The override votes took place within a day of the veto, on Thursday, December 17, 2026.",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+     },
+     {
+      "fact": "Trump said he would veto the bill 'again and again if it is resubmitted.'",
+      "source_url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     },
+     {
+      "fact": "The bill had first passed the House 419 to 4 and was approved unanimously by the Senate.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The new law does not set a new release date; it lets members of Congress, state attorneys general and Epstein survivors sue the Justice Department if they believe it broke the original 2025 release requirement.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The first Epstein Files Transparency Act was signed on November 19, 2025, and gave the Justice Department 30 days to release its unclassified Epstein records.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The Justice Department says it has already released every document required under the first law, and the bill's sponsors say the release was never complete.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "Background: a vetoed bill becomes law only if two-thirds of the members voting in each chamber of Congress agree to pass it over the president's objections.",
+      "source_url": "https://www.congress.gov/crs-product/RS22654",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "House votes to override",
+      "value": 415,
+      "unit": "votes",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "label": "Senate votes to override",
+      "value": 98,
+      "unit": "votes",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     }
+    ],
+    "geography": "Washington, D.C., United States",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "NBC News",
+      "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "The Washington Post",
+      "title": "Senate joins House in voting to override Trump's veto of Epstein bill",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "ABC News",
+      "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "KVUE",
+      "title": "What is the new Epstein files law?",
+      "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Congressional Research Service",
+      "title": "Veto Override Procedure in the House and Senate",
+      "url": "https://www.congress.gov/crs-product/RS22654",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "us-net-migration-loss",
+    "headline": "More people left the US than arrived, for the first time in 72 years",
+    "what_happened": "New Census Bureau estimates released on December 17 show that from mid-2025 to mid-2026 more people left the United States than moved in, the first net migration loss since 1954. The population grew only about 0.15%.",
+    "why_it_matters": "Migration has long been a big part of how the US population grows; a Census scientist linked the change to the government's immigration crackdown.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "More people left the United States than entered the country for the first time in 72 years, according to Census Bureau figures released on Thursday.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "From mid-2025 to mid-2026 the number of people leaving the country exceeded those arriving by 28,344.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "US population growth was only about 0.15% from mid-2025 to mid-2026.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "In the year before, growth was 0.52%, when the country had a net gain of 1.3 million immigrants.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Census senior research scientist Eric Jensen said the last time the US had negative net migration was in 1954.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Jensen linked the trend to President Trump's immigration crackdown, which has driven up deportations and deterred would-be immigrants.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Seventeen states and the District of Columbia lost population in 2026, the most states to see declines since 1945.",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "more people left than arrived",
+      "value": 28344,
+      "unit": "people",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "label": "population growth mid-2025 to mid-2026",
+      "value": 0.15,
+      "unit": "%",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "label": "population growth the year before",
+      "value": 0.52,
+      "unit": "%",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     }
+    ],
+    "geography": "United States",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "GMA News (Reuters)",
+      "title": "More people left US than entered for first time in 72 years — Census Bureau",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their free trade agreement in Brussels",
+    "what_happened": "On December 16, during Prime Minister Narendra Modi's visit to Brussels, India and the European Union signed their free trade agreement, 19 years after talks began and 11 months after negotiations ended. The deal cuts or removes tariffs on most goods traded between them.",
+    "why_it_matters": "The EU and India are huge markets; cheaper trade between them can change prices and jobs for exporters and shoppers, and both sides call it the biggest deal either has struck.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India and the European Union signed their free trade agreement on Wednesday, December 16, nineteen years after both sides first launched talks.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The signing came 11 months after the two sides concluded negotiations on what has been called the 'mother of all deals'.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal was announced at the 16th India-EU Summit on January 27, 2026, by Modi and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+     },
+     {
+      "fact": "India says 99.5% of its exports to the EU will get preferential access.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The EU estimates that more than 90% of its shipments to India will see tariffs cut or removed.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal sets up a dialogue on the EU's Carbon Border Adjustment Mechanism and recognises India's carbon credit trading scheme in the EU's draft rules.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi described the agreement as a 'new blueprint' and said it would double trade in five years.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi's two-day Brussels visit followed the G20 summit in Miami and included talks with Belgian Prime Minister Bart De Wever, meetings with EU leaders and a business roundtable.",
+      "source_url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+     },
+     {
+      "fact": "Some coverage calls it the largest deal either side has struck.",
+      "source_url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Indian exports to the EU getting preferential access",
+      "value": 99.5,
+      "unit": "%",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "label": "years since talks began",
+      "value": 19,
+      "unit": "years",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     }
+    ],
+    "geography": "Brussels, Belgium; India and the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-belgium-partnership",
+    "headline": "India and Belgium raise their ties to a Strategic Partnership",
+    "what_happened": "After talks in Brussels on December 16, Prime Minister Modi and Belgian Prime Minister Bart De Wever agreed to raise relations between India and Belgium to a Strategic Partnership, covering trade, defence, clean energy and more.",
+    "why_it_matters": "A strategic partnership is a promise of closer, long-term cooperation; it comes as India and Belgium prepare to mark 80 years of diplomatic relations in 2027.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Modi and Belgian Prime Minister Bart De Wever agreed in Brussels to elevate the India-Belgium relationship to the level of Strategic Partnership.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "The cooperation covers trade, investment, defence, security, technology, renewable energy, counter-terrorism and people-to-people ties.",
+      "source_url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/"
+     },
+     {
+      "fact": "It also covers food security, life sciences, and research and innovation.",
+      "source_url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html"
+     },
+     {
+      "fact": "A migration and mobility agreement was signed during the visit.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "The joint statement welcomed an investment partnership between Belgium's Federal Holding and Investment Company (SFPIM) and India's National Investment and Infrastructure Fund (NIIF).",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "India and Belgium will mark the 80th anniversary of their diplomatic relations in 2027.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "anniversary of India-Belgium diplomatic relations in 2027",
+      "value": 80,
+      "unit": "years",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     }
+    ],
+    "geography": "Brussels, Belgium, and India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate bilateral ties to 'Strategic Partnership' after PM Modi-De Wever talks in Brussels",
+      "url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate ties to Strategic Partnership; agree to deepen cooperation in trade, defence, clean energy",
+      "url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Manorama Yearbook",
+      "title": "India, Belgium elevate relations to 'Strategic Partnership'",
+      "url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "bhutan-malaria-free",
+    "headline": "Bhutan is certified free of malaria",
+    "what_happened": "On December 16 the World Health Organization certified Bhutan, India's Himalayan neighbour, as malaria-free after six decades of work. The country has had no locally caught case since November 2021.",
+    "why_it_matters": "Malaria is spread by mosquitoes and still makes millions of people ill; Bhutan shows it can be beaten, with help from neighbours such as India along a shared border.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The World Health Organization certified Bhutan as malaria-free on December 16, 2026.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "Bhutan is now one of 48 countries and one territory worldwide to have received malaria-free certification.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan recorded its last indigenous (locally caught) malaria case in November 2021.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan reported nearly 40,000 malaria cases in 1994, when the disease was at its peak there.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "fact": "WHO grants malaria-free certification when a country has stopped local transmission nationwide for at least three consecutive years.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan is the fourth country in WHO's South-East Asia region to become malaria-free, after the Maldives, Sri Lanka and Timor-Leste.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Since 2019, Bhutan has worked closely with India to reduce the risk of malaria spreading across their shared border.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "WHO Director-General Tedros Adhanom Ghebreyesus praised the country's sustained commitment.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "The government's priority now is keeping malaria out by watching for and quickly responding to cases brought in from abroad.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "The certification came after six decades of sustained efforts.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "malaria cases in Bhutan at the 1994 peak",
+      "value": 40000,
+      "unit": "cases (nearly)",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "label": "countries certified malaria-free",
+      "value": 48,
+      "unit": "countries",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     }
+    ],
+    "geography": "Bhutan, a Himalayan country bordered by India and China",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "politics & civics": {
+  "label": "POLITICS & CIVICS",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "epstein-veto-override",
+    "headline": "Congress overrides Trump's veto of a second Epstein files law",
+    "what_happened": "President Trump vetoed a bill meant to force the Justice Department to release its remaining Jeffrey Epstein files, moments before it would have become law at midnight. Within a day, the House voted 415-5 and the Senate 98-1 to override the veto, so the bill became law without his signature.",
+    "why_it_matters": "Overriding a veto needs a two-thirds majority in both chambers, which is rare; it shows Congress acting against the president on an issue that has drawn bipartisan support.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Trump vetoed the Epstein Files Transparency Act II late on Wednesday, moments before it was due to become law at midnight.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The House voted 415-5 to override the veto, easily meeting the two-thirds majority required.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The Senate then voted 98-1 to override; Sen. Tommy Tuberville of Alabama was the only senator to back Trump.",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "fact": "The second override vote made the bill law without the president's signature.",
+      "source_url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+     },
+     {
+      "fact": "The override votes took place within a day of the veto, on Thursday, December 17, 2026.",
+      "source_url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+     },
+     {
+      "fact": "Trump said he would veto the bill 'again and again if it is resubmitted.'",
+      "source_url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+     },
+     {
+      "fact": "The bill had first passed the House 419 to 4 and was approved unanimously by the Senate.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The new law does not set a new release date; it lets members of Congress, state attorneys general and Epstein survivors sue the Justice Department if they believe it broke the original 2025 release requirement.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The first Epstein Files Transparency Act was signed on November 19, 2025, and gave the Justice Department 30 days to release its unclassified Epstein records.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "The Justice Department says it has already released every document required under the first law, and the bill's sponsors say the release was never complete.",
+      "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "Background: a vetoed bill becomes law only if two-thirds of the members voting in each chamber of Congress agree to pass it over the president's objections.",
+      "source_url": "https://www.congress.gov/crs-product/RS22654",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "House votes to override",
+      "value": 415,
+      "unit": "votes",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     },
+     {
+      "label": "Senate votes to override",
+      "value": 98,
+      "unit": "votes",
+      "source_url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+     }
+    ],
+    "geography": "Washington, D.C., United States",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "NBC News",
+      "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "The Washington Post",
+      "title": "Senate joins House in voting to override Trump's veto of Epstein bill",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "ABC News",
+      "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "KVUE",
+      "title": "What is the new Epstein files law?",
+      "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Congressional Research Service",
+      "title": "Veto Override Procedure in the House and Senate",
+      "url": "https://www.congress.gov/crs-product/RS22654",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "burnham-ten-year-plan",
+    "headline": "Prime Minister Burnham sets out a 10-year plan for Britain",
+    "what_happened": "On December 17 UK Prime Minister Andy Burnham published a 10-year plan for Britain. It includes free bus travel for 16- and 17-year-olds in England from April 2028, bringing buses back under public control, a cap on long-distance rail fares, and public or not-for-profit ownership for water companies that keep failing.",
+    "why_it_matters": "It is the government's big plan for the next decade and touches everyday things like bus fares, trains and water bills; Burnham called it the biggest overhaul of British government in living memory.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Andy Burnham replaced Keir Starmer as prime minister in July 2026 without facing a general election.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Burnham's 10-year plan for Britain was due to be published on Thursday, December 17.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "16- and 17-year-olds will be eligible for free bus travel in England from April 2028, the prime minister said.",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "Burnham said all buses in England would be brought back under public control within the plan's timeline.",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "Water companies that seriously and persistently fail customers or the environment could be brought into public or not-for-profit ownership.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Cabinet minister Heidi Alexander said: 'We're not suggesting the renationalisation of every water company in the country.'",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "The plan includes a cap on long-distance rail fares.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Burnham described the plan as the biggest overhaul of British government in living memory.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "One report says the plan would replace the House of Lords with an elected senate.",
+      "source_url": "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate"
+     },
+     {
+      "fact": "Conservative leader Kemi Badenoch attacked a spelling error in the document, and critics questioned who would really benefit from the rail fare cap.",
+      "source_url": "https://dailysceptic.org/2026/12/18/news-round-up-2100/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "length of the plan",
+      "value": 10,
+      "unit": "years",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     }
+    ],
+    "geography": "United Kingdom; England for the bus policy",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "LBC",
+      "title": "What has Burnham announced in his 10-year Plan for Britain?",
+      "url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "MoneyWeek",
+      "title": "Live: Andy Burnham sets out his 10-year plan",
+      "url": "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "UK's Burnham to Unveil Sweeping 10-Year Plan to Reshape Britain",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "New Straits Times",
+      "title": "UK PM plans to replace House of Lords with elected senate",
+      "url": "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "The Daily Sceptic",
+      "title": "News Round-Up",
+      "url": "https://dailysceptic.org/2026/12/18/news-round-up-2100/",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-belgium-partnership",
+    "headline": "India and Belgium raise their ties to a Strategic Partnership",
+    "what_happened": "After talks in Brussels on December 16, Prime Minister Modi and Belgian Prime Minister Bart De Wever agreed to raise relations between India and Belgium to a Strategic Partnership, covering trade, defence, clean energy and more.",
+    "why_it_matters": "A strategic partnership is a promise of closer, long-term cooperation; it comes as India and Belgium prepare to mark 80 years of diplomatic relations in 2027.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Modi and Belgian Prime Minister Bart De Wever agreed in Brussels to elevate the India-Belgium relationship to the level of Strategic Partnership.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "The cooperation covers trade, investment, defence, security, technology, renewable energy, counter-terrorism and people-to-people ties.",
+      "source_url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/"
+     },
+     {
+      "fact": "It also covers food security, life sciences, and research and innovation.",
+      "source_url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html"
+     },
+     {
+      "fact": "A migration and mobility agreement was signed during the visit.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "The joint statement welcomed an investment partnership between Belgium's Federal Holding and Investment Company (SFPIM) and India's National Investment and Infrastructure Fund (NIIF).",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     },
+     {
+      "fact": "India and Belgium will mark the 80th anniversary of their diplomatic relations in 2027.",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "anniversary of India-Belgium diplomatic relations in 2027",
+      "value": 80,
+      "unit": "years",
+      "source_url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+     }
+    ],
+    "geography": "Brussels, Belgium, and India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate bilateral ties to 'Strategic Partnership' after PM Modi-De Wever talks in Brussels",
+      "url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate ties to Strategic Partnership; agree to deepen cooperation in trade, defence, clean energy",
+      "url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Manorama Yearbook",
+      "title": "India, Belgium elevate relations to 'Strategic Partnership'",
+      "url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "economy": {
+  "label": "ECONOMY",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their free trade agreement in Brussels",
+    "what_happened": "On December 16, during Prime Minister Narendra Modi's visit to Brussels, India and the European Union signed their free trade agreement, 19 years after talks began and 11 months after negotiations ended. The deal cuts or removes tariffs on most goods traded between them.",
+    "why_it_matters": "The EU and India are huge markets; cheaper trade between them can change prices and jobs for exporters and shoppers, and both sides call it the biggest deal either has struck.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India and the European Union signed their free trade agreement on Wednesday, December 16, nineteen years after both sides first launched talks.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The signing came 11 months after the two sides concluded negotiations on what has been called the 'mother of all deals'.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal was announced at the 16th India-EU Summit on January 27, 2026, by Modi and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+     },
+     {
+      "fact": "India says 99.5% of its exports to the EU will get preferential access.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The EU estimates that more than 90% of its shipments to India will see tariffs cut or removed.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal sets up a dialogue on the EU's Carbon Border Adjustment Mechanism and recognises India's carbon credit trading scheme in the EU's draft rules.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi described the agreement as a 'new blueprint' and said it would double trade in five years.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi's two-day Brussels visit followed the G20 summit in Miami and included talks with Belgian Prime Minister Bart De Wever, meetings with EU leaders and a business roundtable.",
+      "source_url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+     },
+     {
+      "fact": "Some coverage calls it the largest deal either side has struck.",
+      "source_url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Indian exports to the EU getting preferential access",
+      "value": 99.5,
+      "unit": "%",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "label": "years since talks began",
+      "value": 19,
+      "unit": "years",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     }
+    ],
+    "geography": "Brussels, Belgium; India and the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "tiktok-eu-fine",
+    "headline": "EU fines TikTok 1.91 billion euros over its 'addictive' design",
+    "what_happened": "The European Commission fined TikTok 1.91 billion euros, about 2 billion dollars, under the Digital Services Act, saying features such as infinite scroll and autoplay encourage compulsive use, especially by young people. TikTok must change the app and says it will appeal.",
+    "why_it_matters": "It is the biggest fine yet under the EU's online-safety law and the first big test of whether a law can make apps less addictive for children and teenagers.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The European Commission fined TikTok 1.91 billion euros for breaching the Digital Services Act.",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     },
+     {
+      "fact": "The fine is about 2 billion US dollars and is the largest penalty issued under the Digital Services Act so far.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission found TikTok failed to assess and reduce risks from its addictive design, which it said harms users' physical and mental well-being.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "Regulators said the design encourages compulsive use, especially among minors and vulnerable adults.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission singled out the app's infinite scroll of auto-playing videos targeted at each user by an algorithm.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "TikTok, owned by ByteDance, has until the end of May 2027 to send the Commission a plan to fix the breaches, or face further penalty payments.",
+      "source_url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+     },
+     {
+      "fact": "TikTok said it strongly disagrees with the decision and will appeal to the EU courts.",
+      "source_url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+     },
+     {
+      "fact": "TikTok has argued that the Digital Services Act contains no category of 'addictive design'.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "In July, the Commission made preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, breaks the law.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "EU lawmakers are discussing two proposals that specifically address addictive design: the EU KIDS Act and the Digital Fairness Act.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "fine",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     }
+    ],
+    "geography": "Brussels, Belgium (European Commission); the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "boe-holds-rates",
+    "headline": "Bank of England keeps interest rates at 4% by a single vote",
+    "what_happened": "On December 17 the Bank of England held its main interest rate at 4% in a 5-4 vote, though four members wanted a rise and markets had mostly expected one. It warned a rise could still come in February.",
+    "why_it_matters": "The Bank Rate affects what families pay on mortgages and loans and what savers earn; the Bank is trying to bring inflation of 3.6% back down.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Bank of England held Bank Rate at 4% on 17 December 2026.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "The Monetary Policy Committee voted 5-4; four members wanted a rise to 4.25%.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "Markets had mostly expected an increase.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "The Bank had raised rates by a quarter of a point at its November meeting.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "Falling energy prices eased some inflation worries, and the Bank said there had been 'limited evidence of knock-on effects from the energy shock'.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "Governor Andrew Bailey, who voted in the majority, called it a 'close decision'.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "The Bank warned that a further rise could come in February.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "UK inflation stayed at 3.6% in November and is projected to reach about 4% by mid-2027.",
+      "source_url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Bank Rate",
+      "value": 4,
+      "unit": "%",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "label": "UK inflation in November",
+      "value": 3.6,
+      "unit": "%",
+      "source_url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+     }
+    ],
+    "geography": "London, United Kingdom",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Stock Analysis",
+      "title": "Bank of England holds rates at 4% as four members vote for an increase",
+      "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Yahoo News UK",
+      "title": "Bank of England holds interest rates at 4% but warns of possible rises ahead",
+      "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Newshub",
+      "title": "Bank of England holds rates at 4% in split vote",
+      "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "us-net-migration-loss",
+    "headline": "More people left the US than arrived, for the first time in 72 years",
+    "what_happened": "New Census Bureau estimates released on December 17 show that from mid-2025 to mid-2026 more people left the United States than moved in, the first net migration loss since 1954. The population grew only about 0.15%.",
+    "why_it_matters": "Migration has long been a big part of how the US population grows; a Census scientist linked the change to the government's immigration crackdown.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "More people left the United States than entered the country for the first time in 72 years, according to Census Bureau figures released on Thursday.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "From mid-2025 to mid-2026 the number of people leaving the country exceeded those arriving by 28,344.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "US population growth was only about 0.15% from mid-2025 to mid-2026.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "In the year before, growth was 0.52%, when the country had a net gain of 1.3 million immigrants.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Census senior research scientist Eric Jensen said the last time the US had negative net migration was in 1954.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Jensen linked the trend to President Trump's immigration crackdown, which has driven up deportations and deterred would-be immigrants.",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "fact": "Seventeen states and the District of Columbia lost population in 2026, the most states to see declines since 1945.",
+      "source_url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "more people left than arrived",
+      "value": 28344,
+      "unit": "people",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "label": "population growth mid-2025 to mid-2026",
+      "value": 0.15,
+      "unit": "%",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     },
+     {
+      "label": "population growth the year before",
+      "value": 0.52,
+      "unit": "%",
+      "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+     }
+    ],
+    "geography": "United States",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "GMA News (Reuters)",
+      "title": "More people left US than entered for first time in 72 years — Census Bureau",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "science & tech": {
+  "label": "SCIENCE & TECH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "tb-antibiotic-soil",
+    "headline": "A soil sample from a Canadian farm gives a powerful new antibiotic against TB",
+    "what_happened": "Researchers at McMaster University in Canada reported in Nature on December 16 a new antibiotic, saskemycin, made by bacteria in soil from a farm field near Regina, Saskatchewan. In lab dishes it quickly kills the bacteria that cause tuberculosis while leaving most gut microbes alone.",
+    "why_it_matters": "Tuberculosis is hard to treat and some strains resist today's drugs; a drug that works in a new way could one day shorten treatment, though it is still far from use in people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The antibiotic is called saskemycin, named for its discovery in soil from near Regina, Saskatchewan.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "Researchers reported it on December 16 in the journal Nature.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "It kills TB-causing bacteria quickly and at vanishingly small concentrations in a lab dish, while leaving most gut microbes untouched.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The McMaster University team was led by Gerry Wright.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It is a natural product made by Streptomyces bacteria found in soil from a farm field.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics don't use.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "That site is missing or blocked in most bacteria other than mycobacteria, which is why it targets TB and its relatives.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance, but researchers first need to tame its toxicity problem.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The team has made a version with a shorter tail that they hope will be safer.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The results so far come from lab work, not trials in people.",
+      "source_url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+     }
+    ],
+    "numbers": [],
+    "geography": "Regina, Saskatchewan, and Hamilton, Ontario (McMaster University), Canada",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "superconductor-near-freezing",
+    "headline": "A new superconductor works near the freezing point of water",
+    "what_happened": "Three independent teams reported in Nature on December 16 that a material made of lanthanum, scandium and hydrogen carries electricity with no resistance at about minus 3 degrees Celsius, close to the freezing point of water, when squeezed between two diamonds at enormous pressure.",
+    "why_it_matters": "Superconductors waste no energy as electricity flows; most only work when cooled far below freezing, so getting closer to everyday temperatures is a big step, though the huge pressure keeps it from practical use for now.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A material made of lanthanum, scandium and hydrogen is superconducting near the freezing point of water when squeezed at high pressure between two diamonds.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Three independent teams each reported similar results on December 16 in Nature.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The material superconducts up to about 270 kelvins, about minus 3 degrees Celsius.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "One team's samples superconducted at 258 to 267 kelvins at pressures above 200 gigapascals.",
+      "source_url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+     },
+     {
+      "fact": "The previous record was a lanthanum-hydrogen compound at about 250 kelvins, about minus 23 degrees Celsius.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Adding scandium was predicted by theory in 2024.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The search for room-temperature superconductors has been troubled by high-profile claims that didn't hold up.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Another study failed to reach the superconducting state, so the result is not yet reproduced everywhere.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The extreme pressure needed keeps the breakthrough from practical use.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "One of the papers came from the Max Planck Institute for Chemistry in Germany.",
+      "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+     },
+     {
+      "fact": "Background: in conventional superconductors, electrons form Cooper pairs bound together by vibrations of the material's atoms; hydrogen's light atoms vibrate at high frequencies, which is why hydrides are studied as high-temperature superconductors.",
+      "source_url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "background": true
+     },
+     {
+      "fact": "Background: hospital MRI scanners use superconducting magnets cooled with liquid helium.",
+      "source_url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "highest superconducting temperature reported",
+      "value": 270,
+      "unit": "kelvins",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "label": "previous record",
+      "value": 250,
+      "unit": "kelvins",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     }
+    ],
+    "geography": "Laboratories including the Max Planck Institute for Chemistry, Mainz, Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A new superconductor works near zero degrees Celsius",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "Phys.org",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Max Planck Institute for Chemistry",
+      "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "Physics Today",
+      "title": "The quest for room-temperature superconductivity in hydrides",
+      "url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Siemens Healthineers",
+      "title": "Helium and MRI technology",
+      "url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "tiktok-eu-fine",
+    "headline": "EU fines TikTok 1.91 billion euros over its 'addictive' design",
+    "what_happened": "The European Commission fined TikTok 1.91 billion euros, about 2 billion dollars, under the Digital Services Act, saying features such as infinite scroll and autoplay encourage compulsive use, especially by young people. TikTok must change the app and says it will appeal.",
+    "why_it_matters": "It is the biggest fine yet under the EU's online-safety law and the first big test of whether a law can make apps less addictive for children and teenagers.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The European Commission fined TikTok 1.91 billion euros for breaching the Digital Services Act.",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     },
+     {
+      "fact": "The fine is about 2 billion US dollars and is the largest penalty issued under the Digital Services Act so far.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission found TikTok failed to assess and reduce risks from its addictive design, which it said harms users' physical and mental well-being.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "Regulators said the design encourages compulsive use, especially among minors and vulnerable adults.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission singled out the app's infinite scroll of auto-playing videos targeted at each user by an algorithm.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "TikTok, owned by ByteDance, has until the end of May 2027 to send the Commission a plan to fix the breaches, or face further penalty payments.",
+      "source_url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+     },
+     {
+      "fact": "TikTok said it strongly disagrees with the decision and will appeal to the EU courts.",
+      "source_url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+     },
+     {
+      "fact": "TikTok has argued that the Digital Services Act contains no category of 'addictive design'.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "In July, the Commission made preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, breaks the law.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "EU lawmakers are discussing two proposals that specifically address addictive design: the EU KIDS Act and the Digital Fairness Act.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "fine",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     }
+    ],
+    "geography": "Brussels, Belgium (European Commission); the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "united kingdom": {
+  "label": "UNITED KINGDOM",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "burnham-ten-year-plan",
+    "headline": "Prime Minister Burnham sets out a 10-year plan for Britain",
+    "what_happened": "On December 17 UK Prime Minister Andy Burnham published a 10-year plan for Britain. It includes free bus travel for 16- and 17-year-olds in England from April 2028, bringing buses back under public control, a cap on long-distance rail fares, and public or not-for-profit ownership for water companies that keep failing.",
+    "why_it_matters": "It is the government's big plan for the next decade and touches everyday things like bus fares, trains and water bills; Burnham called it the biggest overhaul of British government in living memory.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Andy Burnham replaced Keir Starmer as prime minister in July 2026 without facing a general election.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Burnham's 10-year plan for Britain was due to be published on Thursday, December 17.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "16- and 17-year-olds will be eligible for free bus travel in England from April 2028, the prime minister said.",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "Burnham said all buses in England would be brought back under public control within the plan's timeline.",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "Water companies that seriously and persistently fail customers or the environment could be brought into public or not-for-profit ownership.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Cabinet minister Heidi Alexander said: 'We're not suggesting the renationalisation of every water company in the country.'",
+      "source_url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+     },
+     {
+      "fact": "The plan includes a cap on long-distance rail fares.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "Burnham described the plan as the biggest overhaul of British government in living memory.",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     },
+     {
+      "fact": "One report says the plan would replace the House of Lords with an elected senate.",
+      "source_url": "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate"
+     },
+     {
+      "fact": "Conservative leader Kemi Badenoch attacked a spelling error in the document, and critics questioned who would really benefit from the rail fare cap.",
+      "source_url": "https://dailysceptic.org/2026/12/18/news-round-up-2100/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "length of the plan",
+      "value": 10,
+      "unit": "years",
+      "source_url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+     }
+    ],
+    "geography": "United Kingdom; England for the bus policy",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "LBC",
+      "title": "What has Burnham announced in his 10-year Plan for Britain?",
+      "url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "MoneyWeek",
+      "title": "Live: Andy Burnham sets out his 10-year plan",
+      "url": "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "UK's Burnham to Unveil Sweeping 10-Year Plan to Reshape Britain",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "New Straits Times",
+      "title": "UK PM plans to replace House of Lords with elected senate",
+      "url": "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "The Daily Sceptic",
+      "title": "News Round-Up",
+      "url": "https://dailysceptic.org/2026/12/18/news-round-up-2100/",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "boe-holds-rates",
+    "headline": "Bank of England keeps interest rates at 4% by a single vote",
+    "what_happened": "On December 17 the Bank of England held its main interest rate at 4% in a 5-4 vote, though four members wanted a rise and markets had mostly expected one. It warned a rise could still come in February.",
+    "why_it_matters": "The Bank Rate affects what families pay on mortgages and loans and what savers earn; the Bank is trying to bring inflation of 3.6% back down.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Bank of England held Bank Rate at 4% on 17 December 2026.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "The Monetary Policy Committee voted 5-4; four members wanted a rise to 4.25%.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "Markets had mostly expected an increase.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "The Bank had raised rates by a quarter of a point at its November meeting.",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "fact": "Falling energy prices eased some inflation worries, and the Bank said there had been 'limited evidence of knock-on effects from the energy shock'.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "Governor Andrew Bailey, who voted in the majority, called it a 'close decision'.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "The Bank warned that a further rise could come in February.",
+      "source_url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+     },
+     {
+      "fact": "UK inflation stayed at 3.6% in November and is projected to reach about 4% by mid-2027.",
+      "source_url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Bank Rate",
+      "value": 4,
+      "unit": "%",
+      "source_url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "label": "UK inflation in November",
+      "value": 3.6,
+      "unit": "%",
+      "source_url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+     }
+    ],
+    "geography": "London, United Kingdom",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Stock Analysis",
+      "title": "Bank of England holds rates at 4% as four members vote for an increase",
+      "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Yahoo News UK",
+      "title": "Bank of England holds interest rates at 4% but warns of possible rises ahead",
+      "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Newshub",
+      "title": "Bank of England holds rates at 4% in split vote",
+      "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "europe": {
+  "label": "EUROPE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "tiktok-eu-fine",
+    "headline": "EU fines TikTok 1.91 billion euros over its 'addictive' design",
+    "what_happened": "The European Commission fined TikTok 1.91 billion euros, about 2 billion dollars, under the Digital Services Act, saying features such as infinite scroll and autoplay encourage compulsive use, especially by young people. TikTok must change the app and says it will appeal.",
+    "why_it_matters": "It is the biggest fine yet under the EU's online-safety law and the first big test of whether a law can make apps less addictive for children and teenagers.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The European Commission fined TikTok 1.91 billion euros for breaching the Digital Services Act.",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     },
+     {
+      "fact": "The fine is about 2 billion US dollars and is the largest penalty issued under the Digital Services Act so far.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission found TikTok failed to assess and reduce risks from its addictive design, which it said harms users' physical and mental well-being.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "Regulators said the design encourages compulsive use, especially among minors and vulnerable adults.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "The Commission singled out the app's infinite scroll of auto-playing videos targeted at each user by an algorithm.",
+      "source_url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+     },
+     {
+      "fact": "TikTok, owned by ByteDance, has until the end of May 2027 to send the Commission a plan to fix the breaches, or face further penalty payments.",
+      "source_url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+     },
+     {
+      "fact": "TikTok said it strongly disagrees with the decision and will appeal to the EU courts.",
+      "source_url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+     },
+     {
+      "fact": "TikTok has argued that the Digital Services Act contains no category of 'addictive design'.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "In July, the Commission made preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, breaks the law.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     },
+     {
+      "fact": "EU lawmakers are discussing two proposals that specifically address addictive design: the EU KIDS Act and the Digital Fairness Act.",
+      "source_url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "fine",
+      "value": 1.91,
+      "unit": "billion euros",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+     }
+    ],
+    "geography": "Brussels, Belgium (European Commission); the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "eu-sanctions-22",
+    "headline": "EU adopts its 22nd package of sanctions against Russia",
+    "what_happened": "On December 17 EU governments formally adopted a 22nd package of sanctions on Russia over its war in Ukraine. It adds 163 people and companies, 74 more 'shadow fleet' tankers, bans for Russian fighters' visas and extends economic sanctions to the end of 2029.",
+    "why_it_matters": "Sanctions are the EU's main way to squeeze the money Russia uses for the war without fighting itself; extending them for three years signals the pressure will last.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The EU formally adopted its 22nd sanctions package against Russia on Thursday, December 17, 2026, after political agreement on December 14.",
+      "source_url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+     },
+     {
+      "fact": "The Council extended the validity of economic sanctions by 36 months, to the end of December 2029.",
+      "source_url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+     },
+     {
+      "fact": "The Council listed 163 new entries.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "fact": "The package lists 74 more shadow-fleet vessels, bringing the EU's shadow-fleet list to 735.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "fact": "It adds 20 energy-sector actors and bans services to tankers insured in Russia.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "It activates a visa ban on current and former Russian combatants and restricts Russian athletes at EU sporting events.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "The package also targets crypto platforms in Kyrgyzstan.",
+      "source_url": "https://en.interfax.com.ua/news/general/1253876.html"
+     },
+     {
+      "fact": "The EU said the sanctions aim to press Russia to end its war against Ukraine and engage in meaningful peace negotiations.",
+      "source_url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "new listings",
+      "value": 163,
+      "unit": "people and entities",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     },
+     {
+      "label": "shadow-fleet vessels now listed",
+      "value": 735,
+      "unit": "ships",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+     }
+    ],
+    "geography": "European Union (Brussels) and Russia",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Moscow Times",
+      "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Eunews",
+      "title": "EU Council formally approves 22nd sanctions package against Moscow",
+      "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "EU Council Formally Adopts 22nd Russia Sanctions Package With 163 New Listings and Shadow-Fleet List at 735",
+      "url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Interfax-Ukraine",
+      "title": "EU formally adopts 22nd sanctions package against Russia",
+      "url": "https://en.interfax.com.ua/news/general/1253876.html",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-eu-trade-deal",
+    "headline": "India and the EU sign their free trade agreement in Brussels",
+    "what_happened": "On December 16, during Prime Minister Narendra Modi's visit to Brussels, India and the European Union signed their free trade agreement, 19 years after talks began and 11 months after negotiations ended. The deal cuts or removes tariffs on most goods traded between them.",
+    "why_it_matters": "The EU and India are huge markets; cheaper trade between them can change prices and jobs for exporters and shoppers, and both sides call it the biggest deal either has struck.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India and the European Union signed their free trade agreement on Wednesday, December 16, nineteen years after both sides first launched talks.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The signing came 11 months after the two sides concluded negotiations on what has been called the 'mother of all deals'.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal was announced at the 16th India-EU Summit on January 27, 2026, by Modi and European Commission President Ursula von der Leyen.",
+      "source_url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+     },
+     {
+      "fact": "India says 99.5% of its exports to the EU will get preferential access.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The EU estimates that more than 90% of its shipments to India will see tariffs cut or removed.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "The deal sets up a dialogue on the EU's Carbon Border Adjustment Mechanism and recognises India's carbon credit trading scheme in the EU's draft rules.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi described the agreement as a 'new blueprint' and said it would double trade in five years.",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "fact": "Modi's two-day Brussels visit followed the G20 summit in Miami and included talks with Belgian Prime Minister Bart De Wever, meetings with EU leaders and a business roundtable.",
+      "source_url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+     },
+     {
+      "fact": "Some coverage calls it the largest deal either side has struck.",
+      "source_url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Indian exports to the EU getting preferential access",
+      "value": 99.5,
+      "unit": "%",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     },
+     {
+      "label": "years since talks began",
+      "value": 19,
+      "unit": "years",
+      "source_url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+     }
+    ],
+    "geography": "Brussels, Belgium; India and the 27-country European Union",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "prisoner-swap",
+    "headline": "Russia and Ukraine carry out the biggest prisoner swap of the war",
+    "what_happened": "Over two days, December 15 and 16, Russia and Ukraine each handed over 1,002 prisoners at the Ukraine-Belarus border, just over 2,000 people in all. It was the biggest exchange since Russia's full-scale invasion in February 2022, and US envoys oversaw it.",
+    "why_it_matters": "Thousands of families got soldiers back, and the swap is one of the few concrete results of US-led peace efforts, though the talks to end the war have stalled.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Russia and Ukraine exchanged 502 prisoners from each side on Wednesday, bringing the total released in two days to just over 2,000.",
+      "source_url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+     },
+     {
+      "fact": "It was the biggest such swap since Russia launched its full-scale invasion of Ukraine in February 2022.",
+      "source_url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+     },
+     {
+      "fact": "The Russian Defense Ministry said each side handed over 1,002 service members on December 15 and 16.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The handover took place at a crossing on the Ukraine-Belarus border.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The exchange was overseen by US envoys, and envoys Witkoff and Kushner attended at the border.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "The swap was agreed during US-mediated talks between Russia and Ukraine in Abu Dhabi in November.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "On the first day President Zelenskyy said 500 'of our defenders' were returning home, and on the second day he said 502 more were back in Ukraine; he thanked the US for mediating.",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     },
+     {
+      "fact": "Zelenskyy said there will be further stages of the exchange, and Russia's ambassador to Belarus said another swap is planned before the end of the year.",
+      "source_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+     },
+     {
+      "fact": "Reports describe the swap as one of the few concrete results of US-led peace efforts, while efforts to end the war have stalled.",
+      "source_url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+     },
+     {
+      "fact": "Russian attacks on Ukraine continued while the swap was under way.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+     },
+     {
+      "fact": "Background: under the Third Geneva Convention, prisoners of war must at all times be humanely treated, and once active hostilities have ceased they must be released and repatriated without delay.",
+      "source_url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "prisoners handed over by each side",
+      "value": 1002,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+     }
+    ],
+    "geography": "Russia, Ukraine and Belarus; the handover crossed the Ukraine-Belarus border",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Washington Times (AP)",
+      "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+      "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "NPR",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ABC News (Australia)",
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ICRC",
+      "title": "Prisoners of war: What you need to know",
+      "url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "science": {
+  "label": "SCIENCE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "tb-antibiotic-soil",
+    "headline": "A soil sample from a Canadian farm gives a powerful new antibiotic against TB",
+    "what_happened": "Researchers at McMaster University in Canada reported in Nature on December 16 a new antibiotic, saskemycin, made by bacteria in soil from a farm field near Regina, Saskatchewan. In lab dishes it quickly kills the bacteria that cause tuberculosis while leaving most gut microbes alone.",
+    "why_it_matters": "Tuberculosis is hard to treat and some strains resist today's drugs; a drug that works in a new way could one day shorten treatment, though it is still far from use in people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The antibiotic is called saskemycin, named for its discovery in soil from near Regina, Saskatchewan.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "Researchers reported it on December 16 in the journal Nature.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "It kills TB-causing bacteria quickly and at vanishingly small concentrations in a lab dish, while leaving most gut microbes untouched.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The McMaster University team was led by Gerry Wright.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It is a natural product made by Streptomyces bacteria found in soil from a farm field.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics don't use.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "That site is missing or blocked in most bacteria other than mycobacteria, which is why it targets TB and its relatives.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance, but researchers first need to tame its toxicity problem.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The team has made a version with a shorter tail that they hope will be safer.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The results so far come from lab work, not trials in people.",
+      "source_url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+     }
+    ],
+    "numbers": [],
+    "geography": "Regina, Saskatchewan, and Hamilton, Ontario (McMaster University), Canada",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "superconductor-near-freezing",
+    "headline": "A new superconductor works near the freezing point of water",
+    "what_happened": "Three independent teams reported in Nature on December 16 that a material made of lanthanum, scandium and hydrogen carries electricity with no resistance at about minus 3 degrees Celsius, close to the freezing point of water, when squeezed between two diamonds at enormous pressure.",
+    "why_it_matters": "Superconductors waste no energy as electricity flows; most only work when cooled far below freezing, so getting closer to everyday temperatures is a big step, though the huge pressure keeps it from practical use for now.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A material made of lanthanum, scandium and hydrogen is superconducting near the freezing point of water when squeezed at high pressure between two diamonds.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Three independent teams each reported similar results on December 16 in Nature.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The material superconducts up to about 270 kelvins, about minus 3 degrees Celsius.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "One team's samples superconducted at 258 to 267 kelvins at pressures above 200 gigapascals.",
+      "source_url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+     },
+     {
+      "fact": "The previous record was a lanthanum-hydrogen compound at about 250 kelvins, about minus 23 degrees Celsius.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Adding scandium was predicted by theory in 2024.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The search for room-temperature superconductors has been troubled by high-profile claims that didn't hold up.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "Another study failed to reach the superconducting state, so the result is not yet reproduced everywhere.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "The extreme pressure needed keeps the breakthrough from practical use.",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "fact": "One of the papers came from the Max Planck Institute for Chemistry in Germany.",
+      "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+     },
+     {
+      "fact": "Background: in conventional superconductors, electrons form Cooper pairs bound together by vibrations of the material's atoms; hydrogen's light atoms vibrate at high frequencies, which is why hydrides are studied as high-temperature superconductors.",
+      "source_url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "background": true
+     },
+     {
+      "fact": "Background: hospital MRI scanners use superconducting magnets cooled with liquid helium.",
+      "source_url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "highest superconducting temperature reported",
+      "value": 270,
+      "unit": "kelvins",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     },
+     {
+      "label": "previous record",
+      "value": 250,
+      "unit": "kelvins",
+      "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+     }
+    ],
+    "geography": "Laboratories including the Max Planck Institute for Chemistry, Mainz, Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A new superconductor works near zero degrees Celsius",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "Phys.org",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "Max Planck Institute for Chemistry",
+      "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "Physics Today",
+      "title": "The quest for room-temperature superconductivity in hydrides",
+      "url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Siemens Healthineers",
+      "title": "Helium and MRI technology",
+      "url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "teti-nefer-tomb",
+    "headline": "An untouched 3,500-year-old tomb of a governor is found in Luxor",
+    "what_happened": "Egypt announced on December 12 the discovery of the intact tomb of Teti-Nefer, a local governor who lived more than 3,500 years ago, near Queen Hatshepsut's temple on the West Bank of Luxor. Inside were his coffin, a chest with four canopic jars, a chair and an offering table.",
+    "why_it_matters": "Most ancient Egyptian tombs were robbed long ago; an untouched one lets archaeologists see a burial just as it was left.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Egypt announced the discovery of an intact tomb belonging to Teti-Nefer, a local governor, dating to more than 3,500 years ago.",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     },
+     {
+      "fact": "The tomb is in East Assasif at Deir el-Bahari, near Hatshepsut's temple on Luxor's West Bank.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "A joint mission from Egypt's Supreme Council of Antiquities and the Zahi Hawass Foundation made the find.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "Objects bear the title haty-a, which marks him as a local governor.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "The burial dates to Egypt's 17th Dynasty.",
+      "source_url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+     },
+     {
+      "fact": "Finds include a coffin, a wooden chest holding four canopic jars, a chair, a wooden bathing seat and an offering table.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "Canopic jars held a person's organs after mummification.",
+      "source_url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+     },
+     {
+      "fact": "The objects will go on display in a dedicated exhibition at the Egyptian Museum in Cairo, but no date has been announced.",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "age of the tomb",
+      "value": 3500,
+      "unit": "years (more than)",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     }
+    ],
+    "geography": "Luxor, on the River Nile in southern Egypt; Deir el-Bahari on the West Bank",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "3News",
+      "title": "Egypt unveils intact 3,500-year-old tomb of governor Teti Nefer in Luxor",
+      "url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb",
+      "published": "2026-12-12",
+      "primary": false
+     },
+     {
+      "outlet": "Archaeology Wiki",
+      "title": "Intact tomb of a 17th Dynasty official discovered",
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+      "published": "2026-12-14",
+      "primary": false
+     },
+     {
+      "outlet": "The Archaeologist",
+      "title": "Tomb of Teti-Nefer: Intact 17th Dynasty Burial Found in Luxor",
+      "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty",
+      "published": "2026-12-13",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "bhutan-malaria-free",
+    "headline": "Bhutan is certified free of malaria",
+    "what_happened": "On December 16 the World Health Organization certified Bhutan, India's Himalayan neighbour, as malaria-free after six decades of work. The country has had no locally caught case since November 2021.",
+    "why_it_matters": "Malaria is spread by mosquitoes and still makes millions of people ill; Bhutan shows it can be beaten, with help from neighbours such as India along a shared border.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The World Health Organization certified Bhutan as malaria-free on December 16, 2026.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "Bhutan is now one of 48 countries and one territory worldwide to have received malaria-free certification.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan recorded its last indigenous (locally caught) malaria case in November 2021.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan reported nearly 40,000 malaria cases in 1994, when the disease was at its peak there.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "fact": "WHO grants malaria-free certification when a country has stopped local transmission nationwide for at least three consecutive years.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan is the fourth country in WHO's South-East Asia region to become malaria-free, after the Maldives, Sri Lanka and Timor-Leste.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Since 2019, Bhutan has worked closely with India to reduce the risk of malaria spreading across their shared border.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "WHO Director-General Tedros Adhanom Ghebreyesus praised the country's sustained commitment.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "The government's priority now is keeping malaria out by watching for and quickly responding to cases brought in from abroad.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "The certification came after six decades of sustained efforts.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "malaria cases in Bhutan at the 1994 peak",
+      "value": 40000,
+      "unit": "cases (nearly)",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "label": "countries certified malaria-free",
+      "value": 48,
+      "unit": "countries",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     }
+    ],
+    "geography": "Bhutan, a Himalayan country bordered by India and China",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "climate & environment": {
+  "label": "CLIMATE & ENVIRONMENT",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "loss-damage-fund",
+    "headline": "New climate fund approves its first payouts for five countries",
+    "what_happened": "The world's new fund for climate-related loss and damage approved its first money on December 17: 83.6 million dollars for five developing countries. Campaigners say that is under 3% of what has been asked for, and the money has not yet been paid.",
+    "why_it_matters": "Poorer countries that did least to cause climate change are often hit hardest by its storms, floods and droughts; this fund is meant to help them recover.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The world's dedicated new fund for climate-related loss and damage approved its first funding tranche of $83.6m for five developing countries.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     },
+     {
+      "fact": "Campaigners say the money covers under 3% of what has been requested.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     },
+     {
+      "fact": "That money has not yet been paid.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     },
+     {
+      "fact": "UN climate talks (COP31) in Antalya in November ended without an overarching agreement on fossil fuels.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     },
+     {
+      "fact": "Carbon Brief reported that the Brazilian Amazon had its worst November for fire hotspots since 2004.",
+      "source_url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+     },
+     {
+      "fact": "Countries met for a rare UN water conference in Abu Dhabi.",
+      "source_url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "first payouts approved",
+      "value": 83.6,
+      "unit": "million dollars",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+     }
+    ],
+    "geography": "Five developing countries; the fund is run under the UN climate process",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries",
+      "published": "2026-12-17",
+      "primary": true
+     },
+     {
+      "outlet": "Carbon Brief",
+      "title": "Cropped 16 December 2026: Amazon fire 'hotspots'",
+      "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "amazon-fire-hotspots",
+    "headline": "Brazil's Amazon has its worst November for fires since 2004",
+    "what_happened": "Satellite fire counts showed the Brazilian Amazon had its worst November for fire 'hotspots' since 2004, Carbon Brief reported on December 16.",
+    "why_it_matters": "The Amazon rainforest stores huge amounts of carbon and is home to countless species; more fires release carbon and damage the forest.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Brazilian Amazon had its worst November for fire hotspots since 2004.",
+      "source_url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+     },
+     {
+      "fact": "Carbon Brief also reported on the Democratic Republic of the Congo's pledge to cut its emissions by 21% by 2035, part of which depends on climate finance from developed countries.",
+      "source_url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+     }
+    ],
+    "numbers": [],
+    "geography": "The Brazilian Amazon, South America",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Carbon Brief",
+      "title": "Cropped 16 December 2026: Amazon fire 'hotspots'",
+      "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch",
+      "published": "2026-12-16",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "label": "HEALTH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "bhutan-malaria-free",
+    "headline": "Bhutan is certified free of malaria",
+    "what_happened": "On December 16 the World Health Organization certified Bhutan, India's Himalayan neighbour, as malaria-free after six decades of work. The country has had no locally caught case since November 2021.",
+    "why_it_matters": "Malaria is spread by mosquitoes and still makes millions of people ill; Bhutan shows it can be beaten, with help from neighbours such as India along a shared border.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The World Health Organization certified Bhutan as malaria-free on December 16, 2026.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "Bhutan is now one of 48 countries and one territory worldwide to have received malaria-free certification.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan recorded its last indigenous (locally caught) malaria case in November 2021.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan reported nearly 40,000 malaria cases in 1994, when the disease was at its peak there.",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "fact": "WHO grants malaria-free certification when a country has stopped local transmission nationwide for at least three consecutive years.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Bhutan is the fourth country in WHO's South-East Asia region to become malaria-free, after the Maldives, Sri Lanka and Timor-Leste.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     },
+     {
+      "fact": "Since 2019, Bhutan has worked closely with India to reduce the risk of malaria spreading across their shared border.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "WHO Director-General Tedros Adhanom Ghebreyesus praised the country's sustained commitment.",
+      "source_url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+     },
+     {
+      "fact": "The government's priority now is keeping malaria out by watching for and quickly responding to cases brought in from abroad.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "The certification came after six decades of sustained efforts.",
+      "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
+     }
+    ],
+    "numbers": [
+     {
+      "label": "malaria cases in Bhutan at the 1994 peak",
+      "value": 40000,
+      "unit": "cases (nearly)",
+      "source_url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+     },
+     {
+      "label": "countries certified malaria-free",
+      "value": 48,
+      "unit": "countries",
+      "source_url": "https://news.un.org/en/story/2026/12/1169011"
+     }
+    ],
+    "geography": "Bhutan, a Himalayan country bordered by India and China",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+      "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "tb-antibiotic-soil",
+    "headline": "A soil sample from a Canadian farm gives a powerful new antibiotic against TB",
+    "what_happened": "Researchers at McMaster University in Canada reported in Nature on December 16 a new antibiotic, saskemycin, made by bacteria in soil from a farm field near Regina, Saskatchewan. In lab dishes it quickly kills the bacteria that cause tuberculosis while leaving most gut microbes alone.",
+    "why_it_matters": "Tuberculosis is hard to treat and some strains resist today's drugs; a drug that works in a new way could one day shorten treatment, though it is still far from use in people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The antibiotic is called saskemycin, named for its discovery in soil from near Regina, Saskatchewan.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "Researchers reported it on December 16 in the journal Nature.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "It kills TB-causing bacteria quickly and at vanishingly small concentrations in a lab dish, while leaving most gut microbes untouched.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The McMaster University team was led by Gerry Wright.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It is a natural product made by Streptomyces bacteria found in soil from a farm field.",
+      "source_url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+     },
+     {
+      "fact": "It acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics don't use.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "That site is missing or blocked in most bacteria other than mycobacteria, which is why it targets TB and its relatives.",
+      "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+     },
+     {
+      "fact": "The antibiotic could shorten treatment and potentially thwart antibiotic resistance, but researchers first need to tame its toxicity problem.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The team has made a version with a shorter tail that they hope will be safer.",
+      "source_url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+     },
+     {
+      "fact": "The results so far come from lab work, not trials in people.",
+      "source_url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+     }
+    ],
+    "numbers": [],
+    "geography": "Regina, Saskatchewan, and Hamilton, Ontario (McMaster University), Canada",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+      "published": "2026-12-16",
+      "primary": true
+     },
+     {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+      "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+      "published": "2026-12-17",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "history & geography": {
+  "label": "HISTORY & GEOGRAPHY",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "teti-nefer-tomb",
+    "headline": "An untouched 3,500-year-old tomb of a governor is found in Luxor",
+    "what_happened": "Egypt announced on December 12 the discovery of the intact tomb of Teti-Nefer, a local governor who lived more than 3,500 years ago, near Queen Hatshepsut's temple on the West Bank of Luxor. Inside were his coffin, a chest with four canopic jars, a chair and an offering table.",
+    "why_it_matters": "Most ancient Egyptian tombs were robbed long ago; an untouched one lets archaeologists see a burial just as it was left.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Egypt announced the discovery of an intact tomb belonging to Teti-Nefer, a local governor, dating to more than 3,500 years ago.",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     },
+     {
+      "fact": "The tomb is in East Assasif at Deir el-Bahari, near Hatshepsut's temple on Luxor's West Bank.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "A joint mission from Egypt's Supreme Council of Antiquities and the Zahi Hawass Foundation made the find.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "Objects bear the title haty-a, which marks him as a local governor.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "The burial dates to Egypt's 17th Dynasty.",
+      "source_url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+     },
+     {
+      "fact": "Finds include a coffin, a wooden chest holding four canopic jars, a chair, a wooden bathing seat and an offering table.",
+      "source_url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+     },
+     {
+      "fact": "Canopic jars held a person's organs after mummification.",
+      "source_url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+     },
+     {
+      "fact": "The objects will go on display in a dedicated exhibition at the Egyptian Museum in Cairo, but no date has been announced.",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "age of the tomb",
+      "value": 3500,
+      "unit": "years (more than)",
+      "source_url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+     }
+    ],
+    "geography": "Luxor, on the River Nile in southern Egypt; Deir el-Bahari on the West Bank",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "3News",
+      "title": "Egypt unveils intact 3,500-year-old tomb of governor Teti Nefer in Luxor",
+      "url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb",
+      "published": "2026-12-12",
+      "primary": false
+     },
+     {
+      "outlet": "Archaeology Wiki",
+      "title": "Intact tomb of a 17th Dynasty official discovered",
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+      "published": "2026-12-14",
+      "primary": false
+     },
+     {
+      "outlet": "The Archaeologist",
+      "title": "Tomb of Teti-Nefer: Intact 17th Dynasty Burial Found in Luxor",
+      "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty",
+      "published": "2026-12-13",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ }
+}

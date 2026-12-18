@@ -1,0 +1,290 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 37,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  BHUTAN",
+      "headline": "A Mountain Country Says Goodbye to Malaria",
+      "deck": "Bhutan, a small mountain country next to India, has been declared free of malaria.",
+      "body": [
+        "Bhutan is a small country in the Himalayas, the tallest mountains on Earth, with India to the south and China to the north. On December 16, the World Health Organization, or WHO, declared Bhutan free of malaria.",
+        "Malaria is a disease spread by mosquito bites, and it can make people very ill. In 1994, its worst year, Bhutan reported nearly 40,000 cases. The last case caught inside the country was in November 2021.",
+        "Beating it took six decades of steady work. WHO only gives its certificate when a country has had no locally caught cases for at least three years in a row. WHO's leader, Tedros Adhanom Ghebreyesus, praised Bhutan for sticking with it.",
+        "Bhutan had help, too. Since 2019 it has worked closely with India to stop malaria crossing the border they share. Now Bhutan's job is to keep malaria out, by watching for cases brought in from abroad."
+      ],
+      "map": {
+        "title": "Bhutan, between India and China",
+        "label_top": "BHUTAN",
+        "label_bottom": "INDIA",
+        "footnote": "Bhutan sits in the Himalayas and shares a border with India.",
+        "caption": "Bhutan worked with India to stop malaria crossing their shared border.",
+        "countries": [
+          "Bhutan",
+          "India",
+          "China"
+        ]
+      },
+      "why": "Malaria still makes millions of people ill. Bhutan shows it can be beaten.",
+      "sources": [
+        {
+          "outlet": "World Health Organization",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/en/story/2026/12/1169011"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+          "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  UKRAINE",
+      "headline": "Over 2,000 Prisoners Go Home in a Border Swap",
+      "deck": "Russia and Ukraine each handed over 1,002 prisoners in two days.",
+      "body": [
+        "Russia and Ukraine have been at war since Russia's full invasion in February 2022. On December 15 and 16, they swapped prisoners at a crossing on Ukraine's border with Belarus.",
+        "Ukraine's President Zelenskyy said 500 soldiers came home on the first day and 502 on the second. It was the biggest swap since the invasion. But the fighting has not stopped."
+      ],
+      "chart": {
+        "title": "Ukrainians coming home, day by day",
+        "subtitle": "People, as counted by Zelenskyy",
+        "labels": [
+          "Day 1 (Dec 15)",
+          "Day 2 (Dec 16)"
+        ],
+        "values": [
+          500,
+          502
+        ],
+        "max": 600,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "500 came home on day 1 and 502 on day 2."
+      },
+      "why": "Families got soldiers back, though talks to end the war have stalled.",
+      "sources": [
+        {
+          "outlet": "The Washington Times (AP)",
+          "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "United States: More people left than moved in from mid-2025 to mid-2026, the first time since 1954.",
+        "Climate: A new fund approved 83.6 million dollars for five countries hurt by climate change."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Another Russia-Ukraine prisoner swap, planned before the year ends.",
+        "How Bhutan keeps malaria out."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+    },
+    {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011"
+    },
+    {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+    },
+    {
+      "outlet": "The Washington Times (AP)",
+      "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+      "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+    },
+    {
+      "outlet": "NPR",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+    },
+    {
+      "outlet": "ABC News (Australia)",
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+    }
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Which two big neighbours does Bhutan sit between?",
+        "options": [
+          "India and China",
+          "Russia and Belarus",
+          "Sri Lanka and the Maldives"
+        ],
+        "answer": 0,
+        "why": "The paper says Bhutan sits between India to the south and China to the north.",
+        "story": "lead"
+      },
+      {
+        "q": "How does malaria spread?",
+        "options": [
+          "Through drinking water",
+          "Through mosquito bites",
+          "Through cold air"
+        ],
+        "answer": 1,
+        "why": "The paper says malaria is spread by mosquito bites.",
+        "story": "lead"
+      },
+      {
+        "q": "Where did the prisoner swap take place?",
+        "options": [
+          "In Abu Dhabi",
+          "In Moscow",
+          "On the Ukraine-Belarus border"
+        ],
+        "answer": 2,
+        "why": "The handover was at a crossing on the Ukraine-Belarus border.",
+        "story": "world"
+      },
+      {
+        "q": "How many Ukrainians did Zelenskyy say came home on the second day?",
+        "options": [
+          "500",
+          "502",
+          "1,002"
+        ],
+        "answer": 1,
+        "why": "He said 502 more were back in Ukraine on the second day.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Bhutan has worked with India since 2019 to stop malaria crossing their border.",
+        "true": true,
+        "why": "The paper says the two countries have worked closely together since 2019.",
+        "story": "lead"
+      },
+      {
+        "claim": "Bhutan's last locally caught malaria case was in November 2021.",
+        "true": true,
+        "why": "The paper says the last case caught inside Bhutan was in November 2021.",
+        "story": "lead"
+      },
+      {
+        "claim": "Zelenskyy said 900 soldiers came home on the first day of the swap.",
+        "true": false,
+        "why": "He said 500 came home on the first day and 502 on the second.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Bhutan",
+        "lat": 27.5,
+        "lon": 90.4,
+        "countries": [
+          "Bhutan",
+          "India",
+          "China"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Ukraine-Belarus border",
+        "lat": 51.5,
+        "lon": 30.5,
+        "countries": [
+          "Ukraine",
+          "Russia",
+          "Belarus"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "About how many malaria cases did Bhutan report in 1994, its worst year?",
+        "answer": 40000,
+        "prefix": "",
+        "unit": "cases",
+        "min": 1000,
+        "max": 100000,
+        "why": "Bhutan reported nearly 40,000 cases in 1994."
+      },
+      {
+        "story": "world",
+        "q": "How many prisoners did each side hand over in the two-day swap?",
+        "answer": 1002,
+        "prefix": "",
+        "unit": "prisoners",
+        "min": 100,
+        "max": 3000,
+        "why": "The paper says each side handed over 1,002 prisoners in two days."
+      }
+    ]
+  }
+}

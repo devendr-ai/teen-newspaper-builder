@@ -1,0 +1,914 @@
+{
+  "edition": "global-citizen-plus",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 19,
+  "threads": {
+    "world": "russia-ukraine"
+  },
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  GEOGRAPHY, HISTORY AND SCIENCE",
+      "headline": "From 40,000 Cases to None: How Bhutan Drove Out Malaria",
+      "deck": "WHO certified the Himalayan country malaria-free on December 16, after six decades of work and help from India along their shared border.",
+      "body": [
+        "On December 16 the World Health Organization (WHO) certified Bhutan as free of malaria. The small Himalayan country, bordered by India and China, reached that goal after six decades of sustained effort, and WHO Director-General Tedros Adhanom Ghebreyesus praised its commitment.",
+        "Those decades began from a hard starting point: in 1994, at the disease's peak in Bhutan, the country reported nearly 40,000 malaria cases. Malaria is spread by mosquitoes.",
+        "Getting from that peak to zero is what WHO measures. A country is certified only when it has stopped local transmission, meaning people catching malaria inside its own borders, nationwide for at least three consecutive years. Bhutan recorded its last locally caught case in November 2021.",
+        "That word, locally, is where geography comes in, because mosquitoes and travellers ignore national borders. Since 2019 Bhutan has worked closely with India, its southern neighbour, to reduce the risk of malaria spreading across their shared border.",
+        "Bhutan is now one of 48 countries and one territory worldwide to hold malaria-free certification, and the fourth country in WHO's South-East Asia region to earn it, after the Maldives, Sri Lanka and Timor-Leste.",
+        "The work is not over. The government says its priority now is keeping malaria out: watching for cases brought in from abroad and responding quickly whenever one appears."
+      ],
+      "map": {
+        "title": "WHERE BHUTAN IS",
+        "label_top": "BHUTAN: CERTIFIED MALARIA-FREE",
+        "label_bottom": "INDIA: BORDER PARTNER SINCE 2019",
+        "footnote": "Last locally caught case: November 2021",
+        "caption": "Bhutan sits in the Himalayas, bordered by India and China. Since 2019 it has worked with India on malaria along their shared border.",
+        "countries": [
+          "Bhutan",
+          "India"
+        ]
+      },
+      "why": "Malaria still makes millions of people ill, and Bhutan shows a mosquito-borne disease can be beaten when neighbours such as India work together along a shared border.",
+      "sources": [
+        {
+          "outlet": "World Health Organization",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/en/story/2026/12/1169011"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+          "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  HISTORY AND GEOGRAPHY",
+      "headline": "Freedom at the Belarus Crossing: 1,002 Prisoners Each Way",
+      "deck": "The largest prisoner swap since Russia's 2022 invasion was agreed in Abu Dhabi and overseen by US envoys, while talks to end the war stall.",
+      "body": [
+        "Geography helps explain this week's exchange of captured troops. Belarus shares borders with both Russia and Ukraine, and the handover on December 15 and 16 took place at a crossing point where Ukrainian and Belarusian territory meet.",
+        "Across those two days, each army got back 1,002 of its people, according to Moscow's defence ministry. That adds up to slightly more than 2,000 service members regaining their freedom.",
+        "History gives the number its weight. No exchange this large had happened since February 2022, when Russia began its full-scale invasion of its neighbour. Ukraine's leader, Zelenskyy, announced the returns in two batches, 500 on the first day and 502 on the second, calling them “our defenders”.",
+        "The arrangement itself was settled weeks earlier and far away. Negotiators for Moscow and Kyiv met in Abu Dhabi in November with the United States acting as go-between, and American envoys, among them Witkoff and Kushner, stood at the border to supervise. Zelenskyy publicly thanked Washington for its help.",
+        "Diplomats call that role mediation: an outside country helping enemies agree on something specific. Reports single out the exchange as one of very few tangible achievements of the American-led peace push, because the wider negotiations to stop the war are stuck.",
+        "Nor did the fighting pause. Russia kept attacking Ukraine while prisoners were crossing. Still, more releases are expected: Zelenskyy promised further stages, and Moscow's ambassador in Belarus said another exchange should come before the year is out."
+      ],
+      "illustration": {
+        "title": "A HANDOVER AT THE BORDER",
+        "subtitle": "15-16 December",
+        "motif": "border",
+        "caption": "Each side handed over 1,002 service members at a crossing on the Ukraine-Belarus border, with US envoys overseeing."
+      },
+      "connect": "Geography: Belarus borders both Russia and Ukraine, and the handover took place on its border with Ukraine. History: the swap was arranged in Abu Dhabi through a US go-between, a reminder that steps towards peace are often brokered by outside countries long before any war ends.",
+      "sources": [
+        {
+          "outlet": "The Washington Times (AP)",
+          "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    "india": {
+      "kicker": "INDIA  •  ECONOMICS AND HISTORY",
+      "headline": "Nineteen Years in the Making: India and the EU Sign Their Trade Deal",
+      "deck": "In Brussels, Modi signed a pact that cuts or removes tariffs on most goods traded with the EU, and raised ties with Belgium to a Strategic Partnership.",
+      "body": [
+        "Tariffs, taxes on goods arriving from abroad, work like a toll at a country's border. On December 16 in Brussels, India and the European Union signed a free trade agreement that lowers or scraps that toll on most products moving between them.",
+        "History shows how hard such a pact is to finish. The negotiations opened 19 years ago, and the two sides completed their bargaining only 11 months before the signing. Narendra Modi and Ursula von der Leyen, head of the European Commission, first unveiled the finished deal on January 27, 2026, at the 16th India-EU Summit, and it has been nicknamed the “mother of all deals”.",
+        "Each side has put a figure on its gains. By India's count, 99.5% of the goods it sells to the EU will enjoy preferential access, meaning better terms than ordinary imports get. The EU, for its part, expects more than 90% of its shipments heading to India to face lower tariffs or none. Modi described the pact as a “new blueprint” and said trade between them would double within five years, a forecast that only time can test.",
+        "Even climate science has a place in the text. The EU runs a Carbon Border Adjustment Mechanism, which charges certain imports according to the carbon released in making them. The agreement creates a dialogue about that system, while the EU's draft rules accept India's own carbon credit trading scheme.",
+        "Brussels is also Belgium's capital, and Modi used the same two-day visit, which came after the G20 summit in Miami, to deepen ties with his hosts. After talks with Belgian Prime Minister Bart De Wever, the two countries raised their relationship to a Strategic Partnership, a promise of closer, long-term cooperation stretching from trade, defence and renewable energy to food security and research.",
+        "The two governments also signed a migration and mobility agreement, ahead of a milestone: in 2027 India and Belgium will mark 80 years of diplomatic relations. As for the EU pact, some coverage calls it the largest deal either side has struck."
+      ],
+      "illustration": {
+        "title": "A TRADE DEAL SIGNED",
+        "subtitle": "Brussels, 16 December",
+        "motif": "ship",
+        "caption": "India says 99.5% of its exports to the EU will get preferential access; the EU says more than 90% of its shipments to India will see tariffs cut or removed."
+      },
+      "why": "Cheaper trade between two huge markets can change prices for shoppers and open new chances for exporters, and for the jobs that depend on them, in India and Europe.",
+      "sources": [
+        {
+          "outlet": "The Wire",
+          "title": "India, EU Sign Free Trade Deal",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "outlet": "ANI",
+          "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+          "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+          "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+        },
+        {
+          "outlet": "Deccan Chronicle",
+          "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+          "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+        },
+        {
+          "outlet": "ANI",
+          "title": "India, Belgium elevate bilateral ties to 'Strategic Partnership' after PM Modi-De Wever talks in Brussels",
+          "url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "India, Belgium elevate ties to Strategic Partnership; agree to deepen cooperation in trade, defence, clean energy",
+          "url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/"
+        },
+        {
+          "outlet": "Manorama Yearbook",
+          "title": "India, Belgium elevate relations to 'Strategic Partnership'",
+          "url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  CIVICS AND HISTORY",
+      "headline": "Two-Thirds and Then Some: Congress Overrides Trump on the Epstein Files",
+      "deck": "Within a day of the president's veto, the House voted 415-5 and the Senate 98-1, so the bill became law without his signature.",
+      "body": [
+        "The US Constitution gives the president a veto, the power to reject a bill that Congress has passed. It also gives Congress a way to answer back: if two-thirds of both the House and the Senate vote to override, the bill becomes law anyway.",
+        "That check on presidential power was used this week. Late on Wednesday, moments before it was due to take effect at midnight, President Trump vetoed the Epstein Files Transparency Act II, a bill about the Justice Department's remaining records on Jeffrey Epstein.",
+        "Lawmakers answered within a day. On Thursday, December 17, the House voted 415-5 to override the veto, far above the two-thirds it needed, and the Senate followed 98-1. Senator Tommy Tuberville of Alabama was the only senator on Trump's side. With the second vote, the bill became law without the president's signature.",
+        "The dispute goes back to an earlier law. The first Epstein Files Transparency Act, signed on November 19, 2025, gave the Justice Department 30 days to publish its unclassified Epstein records. The department says it has released every document that law required; the sponsors of the new bill say the release was never complete.",
+        "The new law does not set a fresh deadline. Instead, it allows members of Congress, state attorneys general and Epstein survivors to take the Justice Department to court if they believe it broke the 2025 requirement.",
+        "Support for the bill had been wide from the start: it first passed the House 419 to 4 and cleared the Senate unanimously. Trump, however, said he would veto it “again and again if it is resubmitted.”"
+      ],
+      "chart": {
+        "title": "THE HOUSE OVERRIDE VOTE",
+        "subtitle": "House of Representatives, 17 December",
+        "labels": [
+          "For override",
+          "Against"
+        ],
+        "values": [
+          415,
+          5
+        ],
+        "max": 450,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "An override needs a two-thirds majority in both chambers. The House cleared it 415-5, and the Senate then voted 98-1."
+      },
+      "why": "A veto override is Congress using the Constitution's checks and balances against a president, and this one gives Epstein survivors and others a way to take the Justice Department to court.",
+      "analyst": "Why might the Constitution set the bar for an override at two-thirds rather than a simple majority? The Justice Department and the bill's sponsors disagree about whether the first release was complete: what evidence would settle that? What does a 415-5 vote tell you, and what does it not tell you?",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
+          "outlet": "The Washington Post",
+          "title": "Senate joins House in voting to override Trump's veto of Epstein bill",
+          "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "outlet": "KVUE",
+          "title": "What is the new Epstein files law?",
+          "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+        }
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  BIOLOGY AND CHEMISTRY",
+      "headline": "From a Saskatchewan Farm Field, a New Antibiotic Aimed at TB",
+      "deck": "Saskemycin, made by soil bacteria, jams the TB germ's protein-making machine at a spot no existing antibiotic uses.",
+      "body": [
+        "Every living cell, a germ's included, depends on ribosomes, tiny machines that read genetic instructions and build proteins. Jam them, and the cell cannot make what it needs to survive. A newly described antibiotic called saskemycin attacks exactly that machinery in the bacteria behind tuberculosis (TB).",
+        "Its story starts underground. Scientists at Canada's McMaster University, in a team led by Gerry Wright, found the compound being made by Streptomyces, a type of soil bacteria, in a sample taken from a farm field near Regina, Saskatchewan. The name honours the province. They described the discovery on December 16 in the scientific journal Nature.",
+        "In laboratory dishes the results were striking. Tiny amounts of saskemycin killed TB bacteria fast, yet most of the microbes that normally live in the human gut came through unharmed. McMaster's own announcement put it this way: the drug “just has to look at mycobacteria and they die”.",
+        "The reason for that precision lies in where the drug grips. It latches onto a spot on the ribosome that no existing antibiotic uses. In most bacteria that spot is absent or covered, but in mycobacteria, the family that includes the TB germ and its relatives, it is open, so they are the ones hit.",
+        "That could matter for patients one day. TB is difficult to cure, and some strains no longer respond to the drugs doctors use now. Because saskemycin works differently, its discoverers say it might shorten treatment and help get around resistance; the university calls it a first-of-its-kind antibiotic.",
+        "There is a long road ahead. Everything so far has happened in the lab, with no tests in patients, and the compound has a toxicity problem. To fix that, the team has built a version with a shorter tail that they hope will be safer."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "FROM SOIL TO A TB TARGET",
+        "caption": "How saskemycin was found and why it hits TB bacteria, as reported from lab work. It has not yet been tested in patients.",
+        "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+        "items": [
+          {
+            "label": "Streptomyces bacteria in Saskatchewan farm soil make saskemycin",
+            "evidence": "found the compound being made by Streptomyces, a type of soil bacteria"
+          },
+          {
+            "label": "It grips a spot on the ribosome that no existing antibiotic uses",
+            "evidence": "It latches onto a spot on the ribosome that no existing antibiotic uses."
+          },
+          {
+            "label": "That spot is open in mycobacteria, the TB germ's family",
+            "evidence": "in mycobacteria, the family that includes the TB germ and its relatives, it is open"
+          },
+          {
+            "label": "In lab dishes TB bacteria die; most gut microbes are unharmed",
+            "evidence": "Tiny amounts of saskemycin killed TB bacteria fast, yet most of the microbes that normally live in the human gut came through unharmed."
+          }
+        ]
+      },
+      "why": "Some TB strains resist today's drugs, so a medicine that attacks the germ in a new way gives scientists a fresh target, even though it is still far from use in people.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        },
+        {
+          "outlet": "McMaster Faculty of Health Sciences",
+          "title": "From Saskatchewan soil to McMaster labs",
+          "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+        },
+        {
+          "outlet": "CP24",
+          "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+          "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+        }
+      ]
+    },
+    "economics": {
+      "kicker": "ECONOMY  •  ECONOMICS AND CIVICS",
+      "headline": "The Price of Endless Scrolling: Europe Fines TikTok 1.91 Billion Euros",
+      "deck": "Regulators say the app's design pushes young people towards compulsive use; TikTok says the law has no such category and will appeal.",
+      "body": [
+        "The European Union has a law, the Digital Services Act, that requires big online platforms to check whether their services could harm users and to reduce those risks. This week the EU used it to punish TikTok, the video-sharing app.",
+        "The European Commission, which enforces the law, fined TikTok 1.91 billion euros, about 2 billion US dollars. It is the largest penalty issued under the Digital Services Act so far.",
+        "The complaint is about the app's design, not about any particular video. The Commission found that TikTok had failed to properly assess and reduce the risks of what regulators call addictive features, which they say harm users' physical and mental well-being. They pointed above all to the endless scroll of videos that play automatically, each one picked for the user by an algorithm, the set of rules a computer follows to choose what comes next, and said the design pushes people, especially minors and vulnerable adults, towards compulsive use.",
+        "TikTok, which is owned by ByteDance, rejects that view. It says it strongly disagrees with the decision and will appeal to the EU's courts, and it has argued that the law contains no category of “addictive design” at all.",
+        "Unless the appeal succeeds, the app will have to change. TikTok has until the end of May 2027 to send the Commission a plan to fix the breaches, or it could face further penalty payments on top of the fine. Penalty payments are extra charges that can keep adding up until a company complies.",
+        "TikTok is not the only company in the spotlight. In July the Commission said in preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, also breaks the law. Preliminary findings are the Commission's early conclusions, which a company can answer before any final decision. EU lawmakers are now debating two proposals aimed squarely at addictive design: the EU KIDS Act and the Digital Fairness Act."
+      ],
+      "visual": {
+        "type": "positions",
+        "title": "TWO VIEWS OF TIKTOK'S DESIGN",
+        "caption": "The European Commission's finding and TikTok's reply. TikTok will appeal, so EU courts may have the final word.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "items": [
+          {
+            "label": "Commission: TikTok failed to assess and cut risks of addictive features",
+            "evidence": "The Commission found that TikTok had failed to properly assess and reduce the risks of what regulators call addictive features"
+          },
+          {
+            "label": "TikTok: the law contains no category of addictive design",
+            "evidence": "it has argued that the law contains no category of “addictive design” at all"
+          }
+        ]
+      },
+      "why": "Rules about how apps are built can change how young people spend their time online, and a fine this size shows regulators treating design itself as something the law can punish.",
+      "sources": [
+        {
+          "outlet": "European Commission",
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "outlet": "Tech Policy Press",
+          "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+          "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+        },
+        {
+          "outlet": "Stock Analysis",
+          "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+          "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+        },
+        {
+          "outlet": "Engadget",
+          "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+          "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Egypt: Officials announced the discovery of the intact tomb of Teti-Nefer, a local governor who lived more than 3,500 years ago, near Queen Hatshepsut's temple in Luxor; inside were his coffin and a chest holding four canopic jars.",
+        "Britain: The Bank of England held its main interest rate at 4% on December 17 by a 5-4 vote, with four members wanting a rise to 4.25%, and warned that a further increase could come in February.",
+        "United States: Census Bureau estimates show 28,344 more people left the country than arrived between mid-2025 and mid-2026, the first net migration loss since 1954, which a Census scientist linked to the immigration crackdown.",
+        "Physics: Three independent teams reported in Nature that a material made of lanthanum, scandium and hydrogen carries electricity with no resistance at about minus 3 degrees Celsius, but only when squeezed between two diamonds at enormous pressure."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Transmission",
+          "def": "The passing of a disease from one living thing to another. Today: Bhutan has had no local malaria transmission since November 2021."
+        },
+        {
+          "word": "Tariff",
+          "def": "A tax charged on goods brought in from another country. Today: the India-EU deal cuts or removes tariffs on most goods traded between them."
+        },
+        {
+          "word": "Veto",
+          "def": "A leader's power to reject a law that lawmakers have passed. Today: Congress overrode President Trump's veto of a second Epstein files law."
+        },
+        {
+          "word": "Ribosome",
+          "def": "The tiny machine inside a cell that builds proteins. Today: the new antibiotic saskemycin attacks the TB germ's ribosome at a new site."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "Only female Anopheles mosquitoes spread malaria. They need a meal of blood to make their eggs, while male mosquitoes feed only on plant juices such as nectar."
+    },
+    "explainer": {
+      "title": "How a country gets rid of malaria",
+      "body": [
+        "Malaria is caused by a tiny parasite called Plasmodium, not by the mosquito itself. When an infected female Anopheles mosquito bites a person, it passes the parasite into their blood. When another mosquito bites that person, it picks the parasite up and can carry it to someone else. Each new infection depends on that chain of person, mosquito and person.",
+        "Countries beat malaria by breaking the chain at every link. Bed nets treated with insecticide and spraying inside homes cut the number of bites. Fast testing and treatment clear the parasite from sick people before mosquitoes can spread it further. Once local cases stop, the job becomes watching for infections brought in from abroad, which is exactly Bhutan's priority now.",
+        "That is also why WHO asks for at least three years in a row without local cases: one quiet season could be luck, but several in a row show that the chain has been broken across the whole country."
+      ],
+      "sources": [
+        {
+          "outlet": "World Health Organization",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/en/story/2026/12/1169011"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        }
+      ]
+    },
+    "quiz": {
+      "title": "Five questions on this issue",
+      "body": [
+        "<b>1.</b> About how many malaria cases did Bhutan report at its 1994 peak?",
+        "(a) 4,000  (b) 40,000  (c) 400,000",
+        "<b>2.</b> Where did Russia and Ukraine hand over their prisoners?",
+        "(a) The Ukraine-Belarus border  (b) Abu Dhabi  (c) Brussels",
+        "<b>3.</b> How many years after talks began did India and the EU sign their trade deal?",
+        "(a) 5  (b) 11  (c) 19",
+        "<b>4.</b> What share of both chambers of Congress is needed to override a veto?",
+        "(a) Half  (b) Two-thirds  (c) Three-quarters",
+        "<b>5.</b> Which part of a cell does the new antibiotic saskemycin attack?",
+        "(a) The ribosome  (b) The nucleus  (c) The cell wall",
+        "<b>Answers:</b> 1-b: nearly 40,000 cases, at the disease's peak in Bhutan. 2-a: a crossing on the Ukraine-Belarus border; the deal itself was agreed in Abu Dhabi. 3-c: 19 years, and 11 months after negotiations ended. 4-b: two-thirds of both the House and the Senate. 5-a: the ribosome, at a spot no existing antibiotic uses."
+      ],
+      "sources": [
+        {
+          "outlet": "GSM Global News",
+          "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+          "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "The Wire",
+          "title": "India, EU Sign Free Trade Deal",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        }
+      ]
+    },
+    "discussion": {
+      "title": "DISCUSS",
+      "body": [
+        "Bhutan went from nearly 40,000 malaria cases in 1994 to none caught locally since November 2021, but it still needed India's help to keep the disease from crossing their shared border. What other problems, from disease to air pollution, can no country solve inside its own borders? How should neighbours share the cost of tackling them when one is much bigger or richer than the other?",
+        "EU regulators say TikTok's endless scroll of auto-playing videos pushes young people towards compulsive use, while TikTok says the law has no category of “addictive design” and will appeal. Who should decide when an app is too hard to put down: governments, the companies that build it, or users and their families? Which features make it hardest for you to stop scrolling, and would you want them changed?",
+        "Congress can overrule a president only if two-thirds of both the House and the Senate agree, and this week both chambers cleared that bar within a day. Why might the Constitution make an override so hard? Would the country be better or worse off if a simple majority were enough, and who would gain or lose power?"
+      ],
+      "sources": [
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        },
+        {
+          "outlet": "European Commission",
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Mosquitoes ignore borders, so the fight against them has to cross borders too.",
+      "by": ""
+    }
+  },
+  "sources": [
+    {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+    },
+    {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011"
+    },
+    {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+    },
+    {
+      "outlet": "The Washington Times (AP)",
+      "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+      "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+    },
+    {
+      "outlet": "NPR",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+    },
+    {
+      "outlet": "ABC News (Australia)",
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+    },
+    {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+    },
+    {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+    },
+    {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+    },
+    {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate bilateral ties to 'Strategic Partnership' after PM Modi-De Wever talks in Brussels",
+      "url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+    },
+    {
+      "outlet": "ANI",
+      "title": "India, Belgium elevate ties to Strategic Partnership; agree to deepen cooperation in trade, defence, clean energy",
+      "url": "https://www.aninews.in/news/world/europe/india-belgium-elevate-ties-to-strategic-partnership-agree-to-deepen-cooperation-in-trade-defence-clean-energy20261216211751/"
+    },
+    {
+      "outlet": "Manorama Yearbook",
+      "title": "India, Belgium elevate relations to 'Strategic Partnership'",
+      "url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/17/india-belgium-relations-strategic-partnership.html"
+    },
+    {
+      "outlet": "NBC News",
+      "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+      "outlet": "The Washington Post",
+      "title": "Senate joins House in voting to override Trump's veto of Epstein bill",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+    },
+    {
+      "outlet": "ABC News",
+      "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+      "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+    },
+    {
+      "outlet": "KVUE",
+      "title": "What is the new Epstein files law?",
+      "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+    },
+    {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+    },
+    {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+    },
+    {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+    },
+    {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+    },
+    {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    },
+    {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+    },
+    {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+    },
+    {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+    },
+    {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+    },
+    {
+      "outlet": "3News",
+      "title": "Egypt unveils intact 3,500-year-old tomb of governor Teti Nefer in Luxor",
+      "url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+    },
+    {
+      "outlet": "The Archaeologist",
+      "title": "Tomb of Teti-Nefer: Intact 17th Dynasty Burial Found in Luxor",
+      "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+    },
+    {
+      "outlet": "Archaeology Wiki",
+      "title": "Intact tomb of a 17th Dynasty official discovered",
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+    },
+    {
+      "outlet": "Stock Analysis",
+      "title": "Bank of England holds rates at 4% as four members vote for an increase",
+      "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+    },
+    {
+      "outlet": "Yahoo News UK",
+      "title": "Bank of England holds interest rates at 4% but warns of possible rises ahead",
+      "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+    },
+    {
+      "outlet": "Newshub",
+      "title": "Bank of England holds rates at 4% in split vote",
+      "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+    },
+    {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+    },
+    {
+      "outlet": "GMA News (Reuters)",
+      "title": "More people left US than entered for first time in 72 years — Census Bureau",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+    },
+    {
+      "outlet": "Science News",
+      "title": "A new superconductor works near zero degrees Celsius",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+    }
+  ],
+  "play": {
+    "analyst": {
+      "domino": {
+        "story": "science_and_technology",
+        "question": "Why does saskemycin kill TB bacteria but leave most gut microbes alone?",
+        "qualification": "These are lab-dish results, not tests in patients, and the compound still has a toxicity problem. The researchers say it might shorten treatment; that is a hope, not a confirmed outcome.",
+        "steps": [
+          {
+            "text": "Soil bacteria from a Saskatchewan farm make saskemycin",
+            "evidence": "found the compound being made by Streptomyces, a type of soil bacteria, in a sample taken from a farm field near Regina, Saskatchewan."
+          },
+          {
+            "text": "Saskemycin grips a ribosome spot no other antibiotic uses",
+            "evidence": "It latches onto a spot on the ribosome that no existing antibiotic uses."
+          },
+          {
+            "text": "That spot is open only in mycobacteria, the TB germ's family",
+            "evidence": "In most bacteria that spot is absent or covered, but in mycobacteria, the family that includes the TB germ and its relatives, it is open, so they are the ones hit."
+          },
+          {
+            "text": "TB bacteria die while most gut microbes survive",
+            "evidence": "Tiny amounts of saskemycin killed TB bacteria fast, yet most of the microbes that normally live in the human gut came through unharmed."
+          }
+        ],
+        "links": [
+          {
+            "why": "The drug the soil bacteria make works by attacking the ribosome, at a site no existing antibiotic uses.",
+            "evidence": "It latches onto a spot on the ribosome that no existing antibiotic uses."
+          },
+          {
+            "why": "The drug can only act where that spot is exposed, and in most bacteria it is missing or covered.",
+            "evidence": "In most bacteria that spot is absent or covered, but in mycobacteria, the family that includes the TB germ and its relatives, it is open"
+          },
+          {
+            "why": "Because only mycobacteria have the open spot, they are hit while other microbes, such as those in the gut, are spared.",
+            "evidence": "The reason for that precision lies in where the drug grips."
+          }
+        ]
+      },
+      "call": {
+        "story": "lead",
+        "question": "Now that malaria is gone, should Bhutan keep a strong watch for imported cases, or move some of that effort to other health needs?",
+        "premise": "Bhutan has had no locally caught malaria case since November 2021, and its government says the priority now is keeping malaria out.",
+        "evidence": "The government says its priority now is keeping malaria out: watching for cases brought in from abroad and responding quickly whenever one appears.",
+        "framing": "Hypothetical decision based on this story. Neither option is reported as an official proposal.",
+        "options": [
+          {
+            "label": "Keep a strong watch",
+            "benefit": "Any case brought in from abroad is found and treated quickly, protecting six decades of work.",
+            "cost": "Health workers and money stay tied up watching for a disease that rarely appears."
+          },
+          {
+            "label": "Shift some effort elsewhere",
+            "benefit": "Staff and money can go to other illnesses that are making people sick now.",
+            "cost": "An imported case could be missed, and malaria could start spreading locally again."
+          }
+        ],
+        "reflection": "What evidence, such as how many cases arrive from abroad each year, would change your choice?"
+      }
+    },
+    "quiz": [
+      {
+        "q": "Which organisation certified Bhutan as malaria-free?",
+        "options": [
+          "The World Health Organization",
+          "The European Union",
+          "The Census Bureau"
+        ],
+        "answer": 0,
+        "why": "The World Health Organization certified Bhutan on December 16.",
+        "story": "lead"
+      },
+      {
+        "q": "How many prisoners did each side hand over in the swap?",
+        "options": [
+          "500",
+          "2,000",
+          "1,002"
+        ],
+        "answer": 2,
+        "why": "Each side handed over 1,002 service members.",
+        "story": "world"
+      },
+      {
+        "q": "In which city did India and the EU sign their trade deal?",
+        "options": [
+          "Miami",
+          "Brussels",
+          "Abu Dhabi"
+        ],
+        "answer": 1,
+        "why": "The deal was signed in Brussels during Modi's visit.",
+        "story": "india"
+      },
+      {
+        "q": "Near which city was the soil with the new antibiotic found?",
+        "options": [
+          "Regina",
+          "Luxor",
+          "London"
+        ],
+        "answer": 0,
+        "why": "The soil came from a farm field near Regina, Saskatchewan.",
+        "story": "science_and_technology"
+      },
+      {
+        "q": "How much did the European Commission fine TikTok?",
+        "options": [
+          "19 million euros",
+          "1.91 billion euros",
+          "191 billion euros"
+        ],
+        "answer": 1,
+        "why": "The fine was 1.91 billion euros, about 2 billion US dollars.",
+        "story": "economics"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Bhutan recorded its last locally caught malaria case in November 2021.",
+        "true": true,
+        "why": "That is when Bhutan recorded its last locally caught case.",
+        "story": "lead"
+      },
+      {
+        "claim": "The prisoner swap was agreed during talks in Brussels.",
+        "true": false,
+        "why": "It was agreed during US-mediated talks in Abu Dhabi in November.",
+        "story": "world"
+      },
+      {
+        "claim": "The House voted 415-5 to override the president's veto.",
+        "true": true,
+        "why": "The House voted 415-5, and the Senate followed 98-1.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Bhutan",
+        "lat": 27.5,
+        "lon": 90.4,
+        "countries": [
+          "Bhutan",
+          "India"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Ukraine-Belarus border",
+        "lat": 51.5,
+        "lon": 30.5,
+        "countries": [
+          "Russia",
+          "Ukraine",
+          "Belarus"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "India",
+          "Belgium"
+        ]
+      },
+      {
+        "story": "science_and_technology",
+        "place": "Regina, Saskatchewan",
+        "lat": 50.45,
+        "lon": -104.61,
+        "countries": [
+          "Canada"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "About how many malaria cases did Bhutan report in 1994, at the disease's peak there?",
+        "answer": 40000,
+        "prefix": "",
+        "unit": "cases",
+        "min": 0,
+        "max": 100000,
+        "why": "Bhutan reported nearly 40,000 cases in 1994; it has had no local case since November 2021."
+      },
+      {
+        "story": "world",
+        "q": "How many prisoners did each side hand over in the two-day swap?",
+        "answer": 1002,
+        "prefix": "",
+        "unit": "prisoners",
+        "min": 0,
+        "max": 3000,
+        "why": "Each side handed back 1,002 service members, slightly more than 2,000 in all."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "Bhutan Beats Malaria",
+        "body": [
+          "Bhutan is a small country in the Himalaya mountains. It sits between India and China. On December 16 the World Health Organization said Bhutan is now free of malaria.",
+          "Malaria is an illness spread by mosquitoes. In 1994 Bhutan had nearly 40,000 cases. Its last case caught inside the country was in November 2021.",
+          "Mosquitoes and travellers can cross borders. So since 2019 Bhutan has worked with India to stop malaria crossing their shared border. Now Bhutan watches for cases from abroad and acts fast when one appears."
+        ]
+      },
+      "world": {
+        "headline": "A Big Prisoner Swap",
+        "body": [
+          "Russia and Ukraine are at war. On December 15 and 16 they swapped prisoners at the border between Ukraine and Belarus.",
+          "Each side handed over 1,002 soldiers. That is just over 2,000 people going home. It was the biggest swap since the full war began in 2022.",
+          "The United States helped the two sides agree. US officials watched over the handover. But the fighting did not stop, and talks to end the war are stuck."
+        ]
+      },
+      "india": {
+        "headline": "India and Europe Sign a Trade Deal",
+        "body": [
+          "A tariff is a tax on goods from another country. India and the European Union signed a deal in Brussels on December 16. It cuts or removes tariffs on most goods they sell each other.",
+          "The two sides first started talking 19 years ago. India says almost all its exports to the EU will get better terms. Prime Minister Modi says trade could double in five years.",
+          "On the same trip, India and Belgium agreed to work more closely together."
+        ]
+      },
+      "us": {
+        "headline": "Congress Overrules the President",
+        "body": [
+          "In the US, the president can say no to a new law. This is called a veto. But Congress can overrule him if two-thirds of both its parts agree.",
+          "President Trump vetoed a law about the government's files on Jeffrey Epstein. Within a day, the House voted 415 to 5 against him. The Senate voted 98 to 1.",
+          "So the bill became a law without the president's signature. It lets some people take the Justice Department to court over the files."
+        ]
+      },
+      "science_and_technology": {
+        "headline": "A New Germ Fighter From Farm Soil",
+        "body": [
+          "Scientists in Canada found a new medicine in soil from a farm field. Tiny bacteria in the soil make it. It is called saskemycin.",
+          "In lab dishes it quickly killed the germs that cause TB. It attacks the part of the germ that builds proteins, at a spot other medicines do not use.",
+          "It left most of the helpful gut germs alone. But it is not ready for people yet. Scientists first need to make it safer."
+        ]
+      },
+      "economics": {
+        "headline": "Europe Fines TikTok Over Endless Scrolling",
+        "body": [
+          "The European Union has fined TikTok 1.91 billion euros. That is about 2 billion US dollars.",
+          "EU officials say the app is built to be hard to stop using. Videos play one after another without end. They say this is bad for users, especially young people.",
+          "TikTok disagrees and says it will appeal. It has until the end of May 2027 to send a plan to fix the problems."
+        ]
+      }
+    }
+  }
+}

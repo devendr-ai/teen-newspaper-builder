@@ -1,363 +1,398 @@
 {
-  "id": "russia-ukraine",
-  "title": "Russia and Ukraine",
-  "opened": "2026-10-12",
-  "where": {
-    "place": "Ukraine",
-    "lat": 49.0,
-    "lon": 31.5,
-    "countries": [
-      "Ukraine",
-      "Russia"
-    ]
-  },
-  "younger": {
-    "one_minute": "Russia and Ukraine are at war, and Russian forces hold about a fifth of Ukraine. Lately both sides have been attacking each other's power plants and oil sites from far away. On 11 October, US President Trump said they had agreed to stop hitting energy sites, but the attacks did not stop.",
-    "who": [
-      {
-        "name": "Ukraine",
-        "about": "Its president is Volodymyr Zelenskyy."
-      },
-      {
-        "name": "Russia",
-        "about": "Its forces hold about a fifth of Ukraine."
-      },
-      {
-        "name": "The United States",
-        "about": "President Trump announced the pause on hitting energy sites."
-      }
-    ],
-    "questions": [
-      {
-        "q": "What is an \"energy ceasefire\"?",
-        "a": "A promise to stop attacking power plants, power lines and oil refineries, even if other fighting goes on."
-      },
-      {
-        "q": "Did it work?",
-        "a": "Not yet. Ukraine says Russia kept hitting its power sites, and Russia's foreign minister said no to it."
-      },
-      {
-        "q": "Why did the lights go out in Ukraine?",
-        "a": "Strikes on power sites left at least 600,000 people without electricity, Ukraine's president said."
-      }
-    ],
-    "worry": "It's okay to feel worried when you read about war. Leaders in many countries are talking about how to make the fighting stop. If something you read upsets you, tell a grown-up you trust. Talking about it helps."
-  },
-  "older": {
-    "one_minute": "Russia's war in Ukraine is increasingly fought from the air: the armies are largely deadlocked on the ground, and about a fifth of Ukraine is under Russian occupation. On 11 October President Trump announced an \"energy ceasefire\". Ukraine said it would comply if Russia did; Russia's foreign minister rejected it, and Russian strikes on Ukraine's power system went on, cutting electricity to 600,000 people.",
-    "who": [
-      {
-        "name": "Volodymyr Zelenskyy",
-        "about": "Ukraine's president; backs an energy truce if Russia complies."
-      },
-      {
-        "name": "Vladimir Putin",
-        "about": "Russia's president; US envoys say he is not ready to negotiate an end."
-      },
-      {
-        "name": "Sergey Lavrov",
-        "about": "Russia's foreign minister; rejected the energy pause."
-      },
-      {
-        "name": "Donald Trump",
-        "about": "US president; announced the pause and eased sanctions on Russian diesel."
-      },
-      {
-        "name": "The EU",
-        "about": "Approved its largest set of sanctions on Russia since 2022."
-      }
-    ],
-    "questions": [
-      {
-        "q": "Why energy?",
-        "a": "Each side has been striking the other's energy system: Russia hits Ukraine's power plants and grid, and Ukraine hits Russian oil refineries with long-range drones."
-      },
-      {
-        "q": "What is the diesel deal?",
-        "a": "Two days before the announcement, the US eased sanctions so Russia could supply it with diesel. Ukrainian and European officials said this helps fund Russia's war, and US senators from both parties objected."
-      },
-      {
-        "q": "Will Ukraine hold elections?",
-        "a": "Ukraine's constitution bars elections under martial law, in force since February 2022. Mr Zelenskyy says he would organise one if Russia agreed to a 60-day full ceasefire."
-      }
-    ],
-    "worry": "News of war can feel heavy. Diplomats are still talking: Ukraine says it would accept an energy truce if Russia does, and the Kremlin says contacts are continuing. If the news is upsetting you, it's fine to take a break from it and talk to someone you trust."
-  },
-  "timeline": [
-    {
-      "date": "2022-02-01",
-      "when": "February 2022",
-      "younger": "Ukraine began living under special wartime rules because of the war with Russia.",
-      "older": "Ukraine comes under martial law, still in force, during the war with Russia."
-    },
-    {
-      "date": "2026-10-09",
-      "younger": "The US agreed a deal for Russia to supply it with diesel fuel.",
-      "older": "The US eases sanctions so Russia can supply it with diesel; Ukrainian and European officials criticise the deal.",
-      "reported": "2026-10-12"
-    },
-    {
-      "date": "2026-10-11",
-      "younger": "President Trump said Russia and Ukraine had agreed to stop attacking energy sites.",
-      "older": "Mr Trump announces an \"energy ceasefire\", effective immediately. Neither Moscow nor Kyiv confirms it.",
-      "reported": "2026-10-12"
-    },
-    {
-      "date": "2026-10-12",
-      "younger": "Ukraine said Russia was still attacking its power sites. Russia's foreign minister said no to the pause.",
-      "older": "Ukraine reports fresh strikes on energy sites, including a power plant in Kharkiv; Foreign Minister Lavrov rejects the idea.",
-      "reported": "2026-10-13"
-    },
-    {
-      "date": "2026-10-14",
-      "when": "By 14 Oct",
-      "younger": "Strikes left at least 600,000 people in Ukraine without electricity.",
-      "older": "Overnight strikes leave at least 600,000 Ukrainians without power; the EU approves its largest sanctions package since 2022.",
-      "reported": "2026-10-15"
-    },
-    {
-      "date": "2026-10-14",
-      "younger": "Russia hit power plants again. Ukraine said it would start hitting Russian oil sites again.",
-      "older": "Russian strikes kill at least nine and cut power to over half a million; on 15 October Zelenskyy says Kyiv is done with the energy pause and refinery strikes will resume.",
-      "reported": "2026-10-16"
-    },
-    {
-      "date": "2026-10-16",
-      "younger": "European leaders said they would keep backing Ukraine. Ukraine's president asked for more money.",
-      "older": "At a Brussels summit EU leaders keep sanctions on Russia; Zelenskyy asks for an extra 70 billion euros for next year and the Commission is asked how to fill the gap.",
-      "reported": "2026-10-18"
-    },
-    {
-      "date": "2026-10-18",
-      "reported": "2026-10-20",
-      "younger": "Ukraine sent more than 1,000 drones at Russia, and an oil port in St Petersburg caught fire. Russia hit Kyiv overnight.",
-      "older": "Ukraine launches more than 1,000 drones at Russia, setting an oil terminal and depot ablaze in St Petersburg; Russia says it destroyed 1,015. A Russian strike kills a woman in Kyiv."
-    },
-    {
-      "date": "2026-10-20",
-      "reported": "2026-10-24",
-      "younger": "A US envoy met Ukraine's leader in Norway, and the US president asked him to make a deal.",
-      "older": "Witkoff meets Zelenskyy and European leaders in Oslo; at the White House Trump presses Zelenskyy to make a deal with Russia, saying the US has got “absolutely nothing back” from Ukraine."
-    },
-    {
-      "date": "2026-10-21",
-      "reported": "2026-10-23",
-      "younger": "Russia's leader met a US envoy. A Russian adviser said Putin agreed to restart three-way talks after 10 November.",
-      "older": "Putin meets US envoy Witkoff in St Petersburg; the Kremlin says he agreed in principle to resume three-way talks with the US and Ukraine after 10 November."
-    },
-    {
-      "date": "2026-10-26",
-      "reported": "2026-10-28",
-      "younger": "Ukraine's leader said Ukraine, Russia and the US agreed to hold three-way talks next month.",
-      "older": "Zelenskyy says Ukraine, Russia and the US have agreed to trilateral talks next month and renews his call to meet Putin on territory; Russia says it will not halt hostilities during the talks."
-    },
-    {
-      "date": "2026-11-10",
-      "reported": "2026-11-11",
-      "younger": "Teams from Russia, Ukraine and the US met in Abu Dhabi for two days of talks, the first face-to-face meeting since February.",
-      "older": "Russia, Ukraine and the US open two days of US-brokered talks in Abu Dhabi, the first face-to-face meeting since February; a US official says security guarantees come first and territory most likely last, while European officials meet Ukraine's team separately."
-    },
-    {
-      "date": "2026-11-11",
-      "reported": "2026-11-12",
-      "younger": "The Abu Dhabi talks ended. Russia and Ukraine agreed to exchange prisoners of war, but not to stop the fighting.",
-      "older": "The Abu Dhabi round ends with an agreement in principle on a major prisoner exchange and no breakthrough on a ceasefire or territory; US envoys Kushner and Witkoff head to Moscow to meet Putin, then to Dublin to brief Zelenskyy."
-    },
-    {
-      "date": "2026-11-12",
-      "reported": "2026-11-13",
-      "younger": "Two American envoys met Russia's president in Moscow, then flew to Dublin to report to Ukraine's president. Russia said the talks will continue.",
-      "older": "US envoys Witkoff and Kushner meet Putin at the Kremlin; Moscow says three-way talks will continue but does not soften its territorial demands, and the envoys fly to Dublin to brief Zelenskyy."
-    },
-    {
-      "date": "2026-11-16",
-      "reported": "2026-11-17",
-      "younger": "The EU put new limits on Russian banks and companies, and sent Ukraine nearly 8 billion euros. It said a ceasefire must come first.",
-      "older": "EU ministers add 113 sanctions listings, including nearly 50 Russian banks and financial institutions, and approve a payment of nearly 8 billion euros to Ukraine; Kaja Kallas says a ceasefire must come first."
-    },
-    {
-      "date": "2026-11-17",
-      "reported": "2026-11-18",
-      "younger": "Ukrainian drones and missiles knocked down part of the Kerch Bridge, which joins Russia to Crimea.",
-      "older": "Ukraine brings down a steel arch and road span of the Kerch Bridge linking Russia to occupied Crimea; the Kremlin calls the damage minor, and rail traffic resumes on one track, two days before Putin is due in Shenzhen."
-    },
-    {
-      "date": "2026-11-19",
-      "reported": "2026-11-20",
-      "younger": "The leaders of the US, China and Russia met in China without Ukraine, and Russia said it would not talk with Ukraine for now.",
-      "older": "Trump, Xi and Putin hold their first three-way meeting in Shenzhen; their joint statement does not mention Ukraine, and Putin rules out negotiating with Kyiv after the strikes on the Crimean Bridge."
-    },
-    {
-      "date": "2026-11-20",
-      "reported": "2026-11-20",
-      "younger": "Russia fired many missiles and drones at Ukraine overnight, and two missiles came down in Poland without hurting anyone.",
-      "older": "Overnight into 20 November Russia launches one of the war's biggest attacks on Ukraine, damaging three Kyiv bridges; two missiles and a drone land in Poland, which calls it a provocation."
-    },
-    {
-      "date": "2026-11-20",
-      "reported": "2026-11-21",
-      "younger": "In Berlin, European leaders said Europe must not be divided up by big powers, and promised more help for Ukraine.",
-      "older": "In Berlin, Merz rejects a 'new Yalta' after the Shenzhen summit, and the 36-country Coalition of the Willing pledges more support for Ukraine, including GBP 10 billion from the UK; Putin invites European leaders to Moscow for talks."
-    }
-  ],
-  "stories": [
-    {
-      "paper": "breakfast-table",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "breakfast-table",
-      "date": "2026-10-13",
-      "block": "world"
-    },
-    {
-      "paper": "breakfast-table",
-      "date": "2026-10-14",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-13",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-14",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-15",
-      "block": "world"
-    },
-    {
-      "paper": "europe-explained",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "europe-explained",
-      "date": "2026-10-14",
-      "block": "world"
-    },
-    {
-      "paper": "global-citizen-plus",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "global-citizen-plus",
-      "date": "2026-10-14",
-      "block": "world"
-    },
-    {
-      "paper": "junior-daily",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "junior-daily",
-      "date": "2026-10-13",
-      "block": "world"
-    },
-    {
-      "paper": "junior-daily",
-      "date": "2026-10-14",
-      "block": "world"
-    },
-    {
-      "paper": "young-global-citizen",
-      "date": "2026-10-12",
-      "block": "world"
-    },
-    {
-      "paper": "young-global-citizen",
-      "date": "2026-10-15",
-      "block": "world"
-    },
-    {
-      "paper": "breakfast-table",
-      "date": "2026-10-16",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-16",
-      "block": "world"
-    },
-    {
-      "paper": "europe-explained",
-      "date": "2026-10-16",
-      "block": "world"
-    },
-    {
-      "paper": "global-citizen-plus",
-      "date": "2026-10-16",
-      "block": "world"
-    },
-    {
-      "paper": "current-affairs-digest",
-      "date": "2026-10-28",
-      "block": "world"
-    },
-    {
-      "paper": "europe-explained",
-      "date": "2026-10-28",
-      "block": "world"
-    },
-    {
-      "paper": "global-citizen-plus",
-      "date": "2026-10-28",
-      "block": "world"
-    }
-  ],
-  "sources": [
-    "https://www.fox13news.com/news/trump-russia-ukraine-agree-immediate-energy-ceasefire",
-    "https://www.axios.com/2026/10/11/russia-ukraine-oil-energy-ceasefire-trump-putin-zelensky",
-    "https://www.cbsnews.com/live-updates/iran-war-trump-us-elections-saudi-arabia-yemen-houthis/",
-    "https://www.aljazeera.com/news/2026/10/11/trump-says-ukraine-russia-agree-to-energy-ceasefire-2",
-    "https://www.npr.org/2026/10/12/nx-s1-5998614/trump-russia-ukraine-energy-ceasefire",
-    "https://financefeeds.com/brent-crude-oil-price-104-houthi-riyadh-airport-tanker-oman-bull-112-bear-96/",
-    "https://www.justsecurity.org/160525/early-edition-october-13-2026/",
-    "https://www.democracynow.org/2026/10/13/headlines",
-    "https://keyt.com/politics/cnn-us-politics/2026/10/11/trump-claims-ukraine-and-russia-have-agreed-to-energy-ceasefire",
-    "https://www.businesstoday.in/world/story/do-not-break-it-trump-announces-immediate-energy-ceasefire-between-russia-and-ukraine-560887-2026-10-11",
-    "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes",
-    "https://www.justsecurity.org/160738/early-edition-october-14-2026/",
-    "https://www.democracynow.org/2026/10/14/headlines",
-    "https://www.aljazeera.com/news/2026/10/14/massive-russian-attack-on-ukraine-kills-at-least-six-cuts-power-in-kyiv",
-    "https://aljazeera.com/news/2026/10/15/russia-says-ukraine-resumes-attacks-on-oil-refineries",
-    "https://www.aljazeera.com/news/2026/10/16/eu-rallies-in-support-of-ukraine-amid-trump-standoff",
-    "https://news.cgtn.com/news/2026-10-17/EU-summit-ends-with-mounting-bills-and-unresolved-divisions-1Rj3f0YKAxy/p.html",
-    "https://cbc.ca/news/world/fire-russian-oil-sites-ukrain-drone-attacks-9.7385770",
-    "https://www.aljazeera.com/news/2026/10/19/ukrainian-drone-attack-on-russias-st-petersburg-kills-1-hits-energy-sites",
-    "https://www.rte.ie/news/world/2026/1021/1596208-ukraine-russia/",
-    "https://www.pbs.org/newshour/world/putin-agrees-to-resume-trilateral-russia-ukraine-u-s-talks-next-month",
-    "https://www.aljazeera.com/video/newsfeed/2026/10/26/zelenskyy-says-peace-talks-with-russia-us-to-restart",
-    "https://www.pravda.com.ua/eng/news/2026/10/26/8059753/",
-    "https://www.aljazeera.com/news/2026/11/10/russia-ukraine-and-us-to-meet-as-zelenskyy-claims-battlefield-successes",
-    "https://www.rferl.org/a/russia-ukraine-abu-dhabi-war-peace-talks/33894644.html",
-    "https://www.euronews.com/2026/11/11/abu-dhabi-peace-talks-end-with-prisoner-exchange-agreement-as-us-envoys-prepare-to-meet-pu",
-    "https://www.thejournal.ie/kushner-witkoff-zelensky-dublin-7222270-Nov2026/",
-    "https://tass.com/politics/2217455",
-    "https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/",
-    "https://www.thejournal.ie/zelenskyy-kushner-baldonnel-meeting-7224099-Nov2026/",
-    "https://euperspectives.eu/2026/11/eu-russia-sanctions-113-listings-kallas/",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-facility-council-approves-largest-ever-payment-of-8-billion-to-kyiv/",
-    "https://www.aljazeera.com/news/2026/11/16/russian-attacks-kill-three-in-ukraine-eu-accuses-moscow-of-prolonging-war",
-    "https://www.military.com/ukraine-strikes-section-of-russias-crimean-bridge-two-days-before-putin-meets-trump-xi",
-    "https://www.pbs.org/newshour/world/the-symbol-of-the-occupation-ukraine-destroys-span-of-kerch-bridge-linking-russia-with-crimea",
-    "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/",
-    "https://www.cnbc.com/2026/11/20/putin-xi-china-trump-russia-ukraine-.html",
-    "https://kyivindependent.com/russia-launches-mass-missile-attack-against-ukraine-after-putin-vows-revenge/",
-    "https://euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine",
-    "https://www.irishtimes.com/world/europe/2026/11/20/putin-invites-european-leaders-to-moscow-for-peace-talks-as-russia-pounds-kyiv/",
-    "https://www.kyivpost.com/post/90652"
+ "id": "russia-ukraine",
+ "title": "Russia and Ukraine",
+ "opened": "2026-10-12",
+ "where": {
+  "place": "Ukraine",
+  "lat": 49.0,
+  "lon": 31.5,
+  "countries": [
+   "Ukraine",
+   "Russia"
   ]
+ },
+ "younger": {
+  "one_minute": "Russia and Ukraine are at war, and Russian forces hold about a fifth of Ukraine. Lately both sides have been attacking each other's power plants and oil sites from far away. On 11 October, US President Trump said they had agreed to stop hitting energy sites, but the attacks did not stop.",
+  "who": [
+   {
+    "name": "Ukraine",
+    "about": "Its president is Volodymyr Zelenskyy."
+   },
+   {
+    "name": "Russia",
+    "about": "Its forces hold about a fifth of Ukraine."
+   },
+   {
+    "name": "The United States",
+    "about": "President Trump announced the pause on hitting energy sites."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is an \"energy ceasefire\"?",
+    "a": "A promise to stop attacking power plants, power lines and oil refineries, even if other fighting goes on."
+   },
+   {
+    "q": "Did it work?",
+    "a": "Not yet. Ukraine says Russia kept hitting its power sites, and Russia's foreign minister said no to it."
+   },
+   {
+    "q": "Why did the lights go out in Ukraine?",
+    "a": "Strikes on power sites left at least 600,000 people without electricity, Ukraine's president said."
+   }
+  ],
+  "worry": "It's okay to feel worried when you read about war. Leaders in many countries are talking about how to make the fighting stop. If something you read upsets you, tell a grown-up you trust. Talking about it helps."
+ },
+ "older": {
+  "one_minute": "Russia's war in Ukraine is increasingly fought from the air: the armies are largely deadlocked on the ground, and about a fifth of Ukraine is under Russian occupation. On 11 October President Trump announced an \"energy ceasefire\". Ukraine said it would comply if Russia did; Russia's foreign minister rejected it, and Russian strikes on Ukraine's power system went on, cutting electricity to 600,000 people.",
+  "who": [
+   {
+    "name": "Volodymyr Zelenskyy",
+    "about": "Ukraine's president; backs an energy truce if Russia complies."
+   },
+   {
+    "name": "Vladimir Putin",
+    "about": "Russia's president; US envoys say he is not ready to negotiate an end."
+   },
+   {
+    "name": "Sergey Lavrov",
+    "about": "Russia's foreign minister; rejected the energy pause."
+   },
+   {
+    "name": "Donald Trump",
+    "about": "US president; announced the pause and eased sanctions on Russian diesel."
+   },
+   {
+    "name": "The EU",
+    "about": "Approved its largest set of sanctions on Russia since 2022."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why energy?",
+    "a": "Each side has been striking the other's energy system: Russia hits Ukraine's power plants and grid, and Ukraine hits Russian oil refineries with long-range drones."
+   },
+   {
+    "q": "What is the diesel deal?",
+    "a": "Two days before the announcement, the US eased sanctions so Russia could supply it with diesel. Ukrainian and European officials said this helps fund Russia's war, and US senators from both parties objected."
+   },
+   {
+    "q": "Will Ukraine hold elections?",
+    "a": "Ukraine's constitution bars elections under martial law, in force since February 2022. Mr Zelenskyy says he would organise one if Russia agreed to a 60-day full ceasefire."
+   }
+  ],
+  "worry": "News of war can feel heavy. Diplomats are still talking: Ukraine says it would accept an energy truce if Russia does, and the Kremlin says contacts are continuing. If the news is upsetting you, it's fine to take a break from it and talk to someone you trust."
+ },
+ "timeline": [
+  {
+   "date": "2022-02-01",
+   "when": "February 2022",
+   "younger": "Ukraine began living under special wartime rules because of the war with Russia.",
+   "older": "Ukraine comes under martial law, still in force, during the war with Russia."
+  },
+  {
+   "date": "2026-10-09",
+   "younger": "The US agreed a deal for Russia to supply it with diesel fuel.",
+   "older": "The US eases sanctions so Russia can supply it with diesel; Ukrainian and European officials criticise the deal.",
+   "reported": "2026-10-12"
+  },
+  {
+   "date": "2026-10-11",
+   "younger": "President Trump said Russia and Ukraine had agreed to stop attacking energy sites.",
+   "older": "Mr Trump announces an \"energy ceasefire\", effective immediately. Neither Moscow nor Kyiv confirms it.",
+   "reported": "2026-10-12"
+  },
+  {
+   "date": "2026-10-12",
+   "younger": "Ukraine said Russia was still attacking its power sites. Russia's foreign minister said no to the pause.",
+   "older": "Ukraine reports fresh strikes on energy sites, including a power plant in Kharkiv; Foreign Minister Lavrov rejects the idea.",
+   "reported": "2026-10-13"
+  },
+  {
+   "date": "2026-10-14",
+   "when": "By 14 Oct",
+   "younger": "Strikes left at least 600,000 people in Ukraine without electricity.",
+   "older": "Overnight strikes leave at least 600,000 Ukrainians without power; the EU approves its largest sanctions package since 2022.",
+   "reported": "2026-10-15"
+  },
+  {
+   "date": "2026-10-14",
+   "younger": "Russia hit power plants again. Ukraine said it would start hitting Russian oil sites again.",
+   "older": "Russian strikes kill at least nine and cut power to over half a million; on 15 October Zelenskyy says Kyiv is done with the energy pause and refinery strikes will resume.",
+   "reported": "2026-10-16"
+  },
+  {
+   "date": "2026-10-16",
+   "younger": "European leaders said they would keep backing Ukraine. Ukraine's president asked for more money.",
+   "older": "At a Brussels summit EU leaders keep sanctions on Russia; Zelenskyy asks for an extra 70 billion euros for next year and the Commission is asked how to fill the gap.",
+   "reported": "2026-10-18"
+  },
+  {
+   "date": "2026-10-18",
+   "reported": "2026-10-20",
+   "younger": "Ukraine sent more than 1,000 drones at Russia, and an oil port in St Petersburg caught fire. Russia hit Kyiv overnight.",
+   "older": "Ukraine launches more than 1,000 drones at Russia, setting an oil terminal and depot ablaze in St Petersburg; Russia says it destroyed 1,015. A Russian strike kills a woman in Kyiv."
+  },
+  {
+   "date": "2026-10-20",
+   "reported": "2026-10-24",
+   "younger": "A US envoy met Ukraine's leader in Norway, and the US president asked him to make a deal.",
+   "older": "Witkoff meets Zelenskyy and European leaders in Oslo; at the White House Trump presses Zelenskyy to make a deal with Russia, saying the US has got “absolutely nothing back” from Ukraine."
+  },
+  {
+   "date": "2026-10-21",
+   "reported": "2026-10-23",
+   "younger": "Russia's leader met a US envoy. A Russian adviser said Putin agreed to restart three-way talks after 10 November.",
+   "older": "Putin meets US envoy Witkoff in St Petersburg; the Kremlin says he agreed in principle to resume three-way talks with the US and Ukraine after 10 November."
+  },
+  {
+   "date": "2026-10-26",
+   "reported": "2026-10-28",
+   "younger": "Ukraine's leader said Ukraine, Russia and the US agreed to hold three-way talks next month.",
+   "older": "Zelenskyy says Ukraine, Russia and the US have agreed to trilateral talks next month and renews his call to meet Putin on territory; Russia says it will not halt hostilities during the talks."
+  },
+  {
+   "date": "2026-11-10",
+   "reported": "2026-11-11",
+   "younger": "Teams from Russia, Ukraine and the US met in Abu Dhabi for two days of talks, the first face-to-face meeting since February.",
+   "older": "Russia, Ukraine and the US open two days of US-brokered talks in Abu Dhabi, the first face-to-face meeting since February; a US official says security guarantees come first and territory most likely last, while European officials meet Ukraine's team separately."
+  },
+  {
+   "date": "2026-11-11",
+   "reported": "2026-11-12",
+   "younger": "The Abu Dhabi talks ended. Russia and Ukraine agreed to exchange prisoners of war, but not to stop the fighting.",
+   "older": "The Abu Dhabi round ends with an agreement in principle on a major prisoner exchange and no breakthrough on a ceasefire or territory; US envoys Kushner and Witkoff head to Moscow to meet Putin, then to Dublin to brief Zelenskyy."
+  },
+  {
+   "date": "2026-11-12",
+   "reported": "2026-11-13",
+   "younger": "Two American envoys met Russia's president in Moscow, then flew to Dublin to report to Ukraine's president. Russia said the talks will continue.",
+   "older": "US envoys Witkoff and Kushner meet Putin at the Kremlin; Moscow says three-way talks will continue but does not soften its territorial demands, and the envoys fly to Dublin to brief Zelenskyy."
+  },
+  {
+   "date": "2026-11-16",
+   "reported": "2026-11-17",
+   "younger": "The EU put new limits on Russian banks and companies, and sent Ukraine nearly 8 billion euros. It said a ceasefire must come first.",
+   "older": "EU ministers add 113 sanctions listings, including nearly 50 Russian banks and financial institutions, and approve a payment of nearly 8 billion euros to Ukraine; Kaja Kallas says a ceasefire must come first."
+  },
+  {
+   "date": "2026-11-17",
+   "reported": "2026-11-18",
+   "younger": "Ukrainian drones and missiles knocked down part of the Kerch Bridge, which joins Russia to Crimea.",
+   "older": "Ukraine brings down a steel arch and road span of the Kerch Bridge linking Russia to occupied Crimea; the Kremlin calls the damage minor, and rail traffic resumes on one track, two days before Putin is due in Shenzhen."
+  },
+  {
+   "date": "2026-11-19",
+   "reported": "2026-11-20",
+   "younger": "The leaders of the US, China and Russia met in China without Ukraine, and Russia said it would not talk with Ukraine for now.",
+   "older": "Trump, Xi and Putin hold their first three-way meeting in Shenzhen; their joint statement does not mention Ukraine, and Putin rules out negotiating with Kyiv after the strikes on the Crimean Bridge."
+  },
+  {
+   "date": "2026-11-20",
+   "reported": "2026-11-20",
+   "younger": "Russia fired many missiles and drones at Ukraine overnight, and two missiles came down in Poland without hurting anyone.",
+   "older": "Overnight into 20 November Russia launches one of the war's biggest attacks on Ukraine, damaging three Kyiv bridges; two missiles and a drone land in Poland, which calls it a provocation."
+  },
+  {
+   "date": "2026-11-20",
+   "reported": "2026-11-21",
+   "younger": "In Berlin, European leaders said Europe must not be divided up by big powers, and promised more help for Ukraine.",
+   "older": "In Berlin, Merz rejects a 'new Yalta' after the Shenzhen summit, and the 36-country Coalition of the Willing pledges more support for Ukraine, including GBP 10 billion from the UK; Putin invites European leaders to Moscow for talks."
+  },
+  {
+   "date": "2026-12-16",
+   "reported": "2026-12-18",
+   "younger": "Russia and Ukraine let more than 2,000 soldiers they had captured go home, in the biggest swap of the war.",
+   "older": "Over 15-16 December Russia and Ukraine each hand over 1,002 prisoners at the Ukraine-Belarus border, the biggest exchange since the 2022 invasion, overseen by US envoys; peace talks remain stalled."
+  },
+  {
+   "date": "2026-12-17",
+   "reported": "2026-12-18",
+   "younger": "European countries agreed new rules to put more pressure on Russia to stop the war.",
+   "older": "The EU formally adopts its 22nd sanctions package against Russia, listing 163 more people and companies and 74 more shadow-fleet ships, and extends economic sanctions to the end of 2029."
+  }
+ ],
+ "stories": [
+  {
+   "paper": "breakfast-table",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "breakfast-table",
+   "date": "2026-10-13",
+   "block": "world"
+  },
+  {
+   "paper": "breakfast-table",
+   "date": "2026-10-14",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-13",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-14",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-15",
+   "block": "world"
+  },
+  {
+   "paper": "europe-explained",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "europe-explained",
+   "date": "2026-10-14",
+   "block": "world"
+  },
+  {
+   "paper": "global-citizen-plus",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "global-citizen-plus",
+   "date": "2026-10-14",
+   "block": "world"
+  },
+  {
+   "paper": "junior-daily",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "junior-daily",
+   "date": "2026-10-13",
+   "block": "world"
+  },
+  {
+   "paper": "junior-daily",
+   "date": "2026-10-14",
+   "block": "world"
+  },
+  {
+   "paper": "young-global-citizen",
+   "date": "2026-10-12",
+   "block": "world"
+  },
+  {
+   "paper": "young-global-citizen",
+   "date": "2026-10-15",
+   "block": "world"
+  },
+  {
+   "paper": "breakfast-table",
+   "date": "2026-10-16",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-16",
+   "block": "world"
+  },
+  {
+   "paper": "europe-explained",
+   "date": "2026-10-16",
+   "block": "world"
+  },
+  {
+   "paper": "global-citizen-plus",
+   "date": "2026-10-16",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-10-28",
+   "block": "world"
+  },
+  {
+   "paper": "europe-explained",
+   "date": "2026-10-28",
+   "block": "world"
+  },
+  {
+   "paper": "global-citizen-plus",
+   "date": "2026-10-28",
+   "block": "world"
+  },
+  {
+   "paper": "current-affairs-digest",
+   "date": "2026-12-18",
+   "block": "world"
+  },
+  {
+   "paper": "global-citizen-plus",
+   "date": "2026-12-18",
+   "block": "world"
+  },
+  {
+   "paper": "lab-notebook",
+   "date": "2026-12-18",
+   "block": "world"
+  },
+  {
+   "paper": "young-global-citizen",
+   "date": "2026-12-18",
+   "block": "world"
+  }
+ ],
+ "sources": [
+  "https://www.fox13news.com/news/trump-russia-ukraine-agree-immediate-energy-ceasefire",
+  "https://www.axios.com/2026/10/11/russia-ukraine-oil-energy-ceasefire-trump-putin-zelensky",
+  "https://www.cbsnews.com/live-updates/iran-war-trump-us-elections-saudi-arabia-yemen-houthis/",
+  "https://www.aljazeera.com/news/2026/10/11/trump-says-ukraine-russia-agree-to-energy-ceasefire-2",
+  "https://www.npr.org/2026/10/12/nx-s1-5998614/trump-russia-ukraine-energy-ceasefire",
+  "https://financefeeds.com/brent-crude-oil-price-104-houthi-riyadh-airport-tanker-oman-bull-112-bear-96/",
+  "https://www.justsecurity.org/160525/early-edition-october-13-2026/",
+  "https://www.democracynow.org/2026/10/13/headlines",
+  "https://keyt.com/politics/cnn-us-politics/2026/10/11/trump-claims-ukraine-and-russia-have-agreed-to-energy-ceasefire",
+  "https://www.businesstoday.in/world/story/do-not-break-it-trump-announces-immediate-energy-ceasefire-between-russia-and-ukraine-560887-2026-10-11",
+  "https://www.aljazeera.com/economy/2026/10/13/trump-insists-energy-ceasefire-holds-as-ukraine-reports-new-russian-strikes",
+  "https://www.justsecurity.org/160738/early-edition-october-14-2026/",
+  "https://www.democracynow.org/2026/10/14/headlines",
+  "https://www.aljazeera.com/news/2026/10/14/massive-russian-attack-on-ukraine-kills-at-least-six-cuts-power-in-kyiv",
+  "https://aljazeera.com/news/2026/10/15/russia-says-ukraine-resumes-attacks-on-oil-refineries",
+  "https://www.aljazeera.com/news/2026/10/16/eu-rallies-in-support-of-ukraine-amid-trump-standoff",
+  "https://news.cgtn.com/news/2026-10-17/EU-summit-ends-with-mounting-bills-and-unresolved-divisions-1Rj3f0YKAxy/p.html",
+  "https://cbc.ca/news/world/fire-russian-oil-sites-ukrain-drone-attacks-9.7385770",
+  "https://www.aljazeera.com/news/2026/10/19/ukrainian-drone-attack-on-russias-st-petersburg-kills-1-hits-energy-sites",
+  "https://www.rte.ie/news/world/2026/1021/1596208-ukraine-russia/",
+  "https://www.pbs.org/newshour/world/putin-agrees-to-resume-trilateral-russia-ukraine-u-s-talks-next-month",
+  "https://www.aljazeera.com/video/newsfeed/2026/10/26/zelenskyy-says-peace-talks-with-russia-us-to-restart",
+  "https://www.pravda.com.ua/eng/news/2026/10/26/8059753/",
+  "https://www.aljazeera.com/news/2026/11/10/russia-ukraine-and-us-to-meet-as-zelenskyy-claims-battlefield-successes",
+  "https://www.rferl.org/a/russia-ukraine-abu-dhabi-war-peace-talks/33894644.html",
+  "https://www.euronews.com/2026/11/11/abu-dhabi-peace-talks-end-with-prisoner-exchange-agreement-as-us-envoys-prepare-to-meet-pu",
+  "https://www.thejournal.ie/kushner-witkoff-zelensky-dublin-7222270-Nov2026/",
+  "https://tass.com/politics/2217455",
+  "https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/",
+  "https://www.thejournal.ie/zelenskyy-kushner-baldonnel-meeting-7224099-Nov2026/",
+  "https://euperspectives.eu/2026/11/eu-russia-sanctions-113-listings-kallas/",
+  "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-facility-council-approves-largest-ever-payment-of-8-billion-to-kyiv/",
+  "https://www.aljazeera.com/news/2026/11/16/russian-attacks-kill-three-in-ukraine-eu-accuses-moscow-of-prolonging-war",
+  "https://www.military.com/ukraine-strikes-section-of-russias-crimean-bridge-two-days-before-putin-meets-trump-xi",
+  "https://www.pbs.org/newshour/world/the-symbol-of-the-occupation-ukraine-destroys-span-of-kerch-bridge-linking-russia-with-crimea",
+  "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/",
+  "https://www.cnbc.com/2026/11/20/putin-xi-china-trump-russia-ukraine-.html",
+  "https://kyivindependent.com/russia-launches-mass-missile-attack-against-ukraine-after-putin-vows-revenge/",
+  "https://euronews.com/2026/11/20/unidentified-object-falls-in-eastern-poland-amid-major-russian-attack-on-ukraine",
+  "https://www.irishtimes.com/world/europe/2026/11/20/putin-invites-european-leaders-to-moscow-for-peace-talks-as-russia-pounds-kyiv/",
+  "https://www.kyivpost.com/post/90652",
+  "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+  "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+  "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+ ]
 }

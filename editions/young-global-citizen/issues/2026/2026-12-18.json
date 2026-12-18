@@ -1,0 +1,464 @@
+{
+  "edition": "young-global-citizen",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 187,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UNITED STATES",
+      "headline": "More People Left the US Than Moved In, for the First Time in 72 Years",
+      "deck": "New Census Bureau numbers show the country barely grew, and a government scientist links the change to the immigration crackdown.",
+      "body": [
+        "For most of its history, the United States has grown partly because people from other countries keep arriving. New estimates from the Census Bureau, released on Thursday 17 December, show that pattern flipped. Between mid-2025 and mid-2026, more people left the country than moved into it.",
+        "That flip has a name: net migration. You take everyone who arrived and subtract everyone who left. In the year to mid-2026 the answer was below zero, because the number leaving was 28,344 higher than the number arriving. Eric Jensen, a senior research scientist at the Census Bureau, said the last time the US had negative net migration was in 1954.",
+        "A year earlier the story looked very different. The country then had a net gain of 1.3 million immigrants, and the population grew by 0.52%. In the latest year, growth slowed to only about 0.15%, a little over a quarter of the year before.",
+        "Jensen linked the change to President Trump's immigration crackdown. He said it has driven up deportations, which are removals of people from the country, and has put off people who might otherwise have moved to the US.",
+        "The slowdown shows up on the map too. Seventeen states and the District of Columbia lost population in 2026, the most states to see declines since 1945."
+      ],
+      "map": {
+        "countries": [
+          "United States"
+        ],
+        "title": "A country that barely grew",
+        "label_top": "UNITED STATES",
+        "label_bottom": "17 STATES + DC SHRANK",
+        "footnote": "Net migration fell below zero in mid-2025 to mid-2026.",
+        "caption": "Census Bureau estimates cover the whole country; 17 states and DC lost people in 2026."
+      },
+      "why": "Who moves to the US affects schools, workplaces and families on both sides of the world. A country that grows more slowly may have fewer new workers and students, which is why leaders argue about how open the door should be.",
+      "sources": [
+        {
+          "outlet": "U.S. News & World Report (Reuters)",
+          "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+        },
+        {
+          "outlet": "GMA News (Reuters)",
+          "title": "More people left US than entered for first time in 72 years — Census Bureau",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  RUSSIA AND UKRAINE",
+      "headline": "2,000 Soldiers Go Home in the War's Biggest Prisoner Swap",
+      "deck": "Russia and Ukraine each handed over 1,002 captives at the Belarus border, with American envoys watching.",
+      "body": [
+        "For thousands of families in Russia and Ukraine, the war's grimmest waiting game paused this week. Over two days, 15 and 16 December, each side handed over 1,002 prisoners at a crossing on the Ukraine-Belarus border, just over 2,000 people in all, according to Russia's Defence Ministry.",
+        "That total made it the biggest swap since Russia launched its full-scale invasion of Ukraine in February 2022. On the first day, President Volodymyr Zelenskyy said 500 of Ukraine's defenders were coming home. On the second, he said 502 more were back, and he thanked the US for mediating.",
+        "The American role was hands-on. The swap was agreed during US-mediated talks between Russia and Ukraine in Abu Dhabi in November, and US envoys Witkoff and Kushner were at the border to oversee it.",
+        "Even so, the fighting did not stop. Russian attacks on Ukraine continued while the exchange was under way, and reports describe the swap as one of the few concrete results of US-led peace efforts, while efforts to end the war have stalled.",
+        "More may follow. Zelenskyy said there will be further stages, and Russia's ambassador to Belarus said another swap is planned before the end of the year.",
+        "Europe is pressing too. On 17 December, EU governments formally adopted a 22nd package of sanctions on Russia, adding 163 new listings and 74 more 'shadow fleet' tankers, and extending economic sanctions to the end of December 2029. The EU said the aim is to press Russia to end its war and engage in meaningful peace negotiations."
+      ],
+      "illustration": {
+        "title": "Handover at the border",
+        "subtitle": "1,002 from each side",
+        "motif": "border",
+        "caption": "Prisoners crossed at the Ukraine-Belarus border over two days."
+      },
+      "connect": "Geography explains the meeting point. Belarus borders both Russia and Ukraine, so a crossing there lets each side bring prisoners to one spot. Prisoner swaps are also an old tool of war: even enemies who cannot agree on peace can sometimes agree to trade captives.",
+      "sources": [
+        {
+          "outlet": "The Washington Times (AP)",
+          "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        },
+        {
+          "outlet": "Eunews",
+          "title": "EU Council formally approves 22nd sanctions package against Moscow",
+          "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "EU Council Formally Adopts 22nd Russia Sanctions Package With 163 New Listings and Shadow-Fleet List at 735",
+          "url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+        },
+        {
+          "outlet": "The Moscow Times",
+          "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+          "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+        }
+      ]
+    },
+    "india": {
+      "kicker": "INDIA  •  TRADE",
+      "headline": "After 19 Years of Talks, India and the EU Sign Their Trade Deal",
+      "deck": "For Indian sellers and European buyers, border taxes on most goods are set to shrink or vanish.",
+      "body": [
+        "Imagine a family business in India that makes clothes or spices and wants to sell them in Paris or Berlin. Every box it ships to Europe can face a tariff, a tax charged when goods cross a border. On 16 December, a deal signed in Brussels set out to shrink most of those charges.",
+        "The pact between India and the 27-country European Union was a long time coming. Negotiators began 19 years ago, finished 11 months ago, and Prime Minister Narendra Modi was in Brussels for the signing. Some coverage calls it the largest deal either side has struck.",
+        "By India's count, 99.5% of what it sells to the EU will get preferential access, meaning lower or zero tariffs. Going the other way, the EU expects tariffs to be cut or scrapped on more than 90% of what it ships to India.",
+        "Climate is part of the bargain: the deal opens a dialogue on the EU's Carbon Border Adjustment Mechanism, a climate rule for imports. Modi called the pact a 'new blueprint' and predicted trade between the two would double within five years."
+      ],
+      "why": "Cheaper trade can change what Indian exporters earn and what shoppers in India and Europe pay. American firms selling to both markets now compete on new terms.",
+      "also": [
+        "India and Belgium raised their ties to a Strategic Partnership, covering trade, defence and clean energy.",
+        "Bhutan, which has worked with India since 2019 on border malaria risks, was certified malaria-free."
+      ],
+      "sources": [
+        {
+          "outlet": "The Wire",
+          "title": "India, EU Sign Free Trade Deal",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "outlet": "ANI",
+          "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+          "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+          "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+        },
+        {
+          "outlet": "Deccan Chronicle",
+          "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+          "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+        },
+        {
+          "outlet": "ANI",
+          "title": "India, Belgium elevate bilateral ties to 'Strategic Partnership' after PM Modi-De Wever talks in Brussels",
+          "url": "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "United Kingdom: The Bank of England held interest rates at 4% by a 5-4 vote.",
+        "Europe: The EU fined TikTok 1.91 billion euros over 'addictive' design; TikTok will appeal."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Net migration",
+          "def": "People moving into a country minus people leaving. Today: US net migration fell below zero."
+        },
+        {
+          "word": "Veto",
+          "def": "A leader's power to reject a bill. Today: Trump vetoed an Epstein files bill."
+        },
+        {
+          "word": "Tariff",
+          "def": "A tax on imported goods. Today: The India-EU deal cuts most tariffs."
+        },
+        {
+          "word": "Envoy",
+          "def": "An official sent to represent a government abroad. Today: US envoys oversaw the Russia-Ukraine prisoner swap."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "The US Constitution requires a count of everyone in the country every 10 years."
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  CONGRESS",
+      "headline": "Congress Overrides Trump's Veto of the Second Epstein Files Law",
+      "deck": "Lawmakers from both parties voted to turn the bill into law without the president's signature, within a day of his veto.",
+      "body": [
+        "A president can block a bill with a veto, but Congress can overturn it if two-thirds of both the House and the Senate agree. This week it did, over the Justice Department's files on Jeffrey Epstein.",
+        "President Trump vetoed the Epstein Files Transparency Act II late on Wednesday, moments before it was due to become law at midnight. On Thursday 17 December, the House voted 415-5 to override him, easily clearing the two-thirds bar. The Senate followed, 98-1. Only Senator Tommy Tuberville of Alabama backed Trump.",
+        "That made the bill law without his signature. Trump had said he would veto it 'again and again if it is resubmitted.' The law sets no new release date. Instead it lets members of Congress, state attorneys general and Epstein survivors sue the Justice Department if they believe it broke the first law, signed on 19 November 2025, which gave the department 30 days to release its unclassified Epstein records.",
+        "The Justice Department says it already released every document the first law required; the bill's sponsors say it never did."
+      ],
+      "chart": {
+        "title": "How Congress voted to override",
+        "subtitle": "Votes; H = House, S = Senate",
+        "labels": [
+          "H: yes",
+          "H: no",
+          "S: yes",
+          "S: no"
+        ],
+        "values": [
+          415,
+          5,
+          98,
+          1
+        ],
+        "max": 450,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "The House is much bigger than the Senate, so compare yes and no within each chamber."
+      },
+      "why": "When lawmakers from both parties overrule a president, checks and balances stop being a textbook idea.",
+      "analyst": "Why might a president's usual allies vote against him? What evidence would show whether the first release was complete?",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        },
+        {
+          "outlet": "The Washington Post",
+          "title": "Senate joins House in voting to override Trump's veto of Epstein bill",
+          "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+        },
+        {
+          "outlet": "KVUE",
+          "title": "What is the new Epstein files law?",
+          "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+        }
+      ]
+    },
+    "sports": {
+      "title": "SPORT AND SANCTIONS",
+      "body": "<b>Russian athletes</b> face new limits at sporting events in the EU under the bloc's 22nd sanctions package, which also bans visas for current and former Russian fighters.",
+      "sources": [
+        {
+          "outlet": "Interfax-Ukraine",
+          "title": "EU formally adopts 22nd sanctions package against Russia",
+          "url": "https://en.interfax.com.ua/news/general/1253876.html"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia and Ukraine hold another prisoner swap before the end of the year.",
+        "Whether anyone sues the Justice Department under the new Epstein files law."
+      ]
+    },
+    "quote": {
+      "text": "A country's story is written by who arrives, who leaves and who stays.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+    "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+    "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+    "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+    "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+    "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+    "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
+    "https://gsmglobalnews.com/article/d20261217-eusanctions22.html",
+    "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+    "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+    "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+    "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+    "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+    "https://www.aninews.in/news/world/asia/india-belgium-elevate-bilateral-ties-to-strategic-partnership-after-pm-modi-de-wever-talks-in-brussels20261216214149/",
+    "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+    "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+    "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+    "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
+    "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+    "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
+    "https://en.interfax.com.ua/news/general/1253876.html",
+    "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+  ],
+  "play": {
+    "analyst": {
+      "domino": null,
+      "call": null
+    },
+    "quiz": [
+      {
+        "q": "By how many people did those leaving the US outnumber those arriving?",
+        "options": [
+          "28,344",
+          "1.3 million",
+          "2,000"
+        ],
+        "answer": 0,
+        "why": "Leavers exceeded arrivals by 28,344 from mid-2025 to mid-2026.",
+        "story": "lead"
+      },
+      {
+        "q": "Where did the Russia-Ukraine prisoner handover take place?",
+        "options": [
+          "In Abu Dhabi",
+          "At the Ukraine-Belarus border",
+          "In Brussels"
+        ],
+        "answer": 1,
+        "why": "The prisoners crossed at the Ukraine-Belarus border.",
+        "story": "world"
+      },
+      {
+        "q": "How long ago did India and the EU first launch trade talks?",
+        "options": [
+          "11 months",
+          "5 years",
+          "19 years"
+        ],
+        "answer": 2,
+        "why": "The deal was signed 19 years after talks began.",
+        "story": "india"
+      },
+      {
+        "q": "What was the House vote to override Trump's veto?",
+        "options": [
+          "415-5",
+          "98-1",
+          "419-4"
+        ],
+        "answer": 0,
+        "why": "The House voted 415-5; the Senate voted 98-1.",
+        "story": "us"
+      },
+      {
+        "q": "When did the US last have negative net migration, before now?",
+        "options": [
+          "1945",
+          "1954",
+          "2022"
+        ],
+        "answer": 1,
+        "why": "A Census scientist said the last time was 1954.",
+        "story": "lead"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Each side in the swap handed over 1,002 prisoners.",
+        "true": true,
+        "why": "Russia's Defence Ministry said each side handed over 1,002.",
+        "story": "world"
+      },
+      {
+        "claim": "The new Epstein law sets a new date for releasing the files.",
+        "true": false,
+        "why": "It sets no new date; it lets some people sue the Justice Department.",
+        "story": "us"
+      },
+      {
+        "claim": "India says 99.5% of its exports to the EU will get preferential access.",
+        "true": true,
+        "why": "That is India's figure for the new deal.",
+        "story": "india"
+      }
+    ],
+    "where": [
+      {
+        "story": "world",
+        "place": "Ukraine-Belarus border",
+        "lat": 51.5,
+        "lon": 30.5,
+        "countries": [
+          "Ukraine",
+          "Belarus",
+          "Russia"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "India",
+          "Belgium"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "Washington, D.C.",
+        "lat": 38.9,
+        "lon": -77.04,
+        "countries": [
+          "United States"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "By how many people did those leaving the US outnumber those arriving, mid-2025 to mid-2026?",
+        "answer": 28344,
+        "prefix": "",
+        "unit": "people",
+        "min": 0,
+        "max": 100000,
+        "why": "That gap made US net migration negative for the first time in 72 years."
+      },
+      {
+        "story": "world",
+        "q": "How many prisoners did each side hand over in the Russia-Ukraine swap?",
+        "answer": 1002,
+        "prefix": "",
+        "unit": "prisoners",
+        "min": 100,
+        "max": 5000,
+        "why": "Each side handed over 1,002, just over 2,000 people in all."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "More people left the US than came in",
+        "body": [
+          "The United States usually grows because people move there from other countries. But new numbers from the Census Bureau show something different.",
+          "From mid-2025 to mid-2026, more people left the country than arrived. The gap was 28,344 people. A Census scientist said this last happened in 1954, 72 years ago.",
+          "The population grew by only about 0.15%. The year before, it grew by 0.52%. The scientist linked the change to President Trump's crackdown on immigration. That means more people were sent out of the country, and fewer people chose to move in."
+        ]
+      },
+      "world": {
+        "headline": "Russia and Ukraine swap 2,000 prisoners",
+        "body": [
+          "Russia and Ukraine are at war. This week they swapped prisoners, which means each side sent captured soldiers back home.",
+          "Over two days, each side handed over 1,002 prisoners. That is just over 2,000 people. It was the biggest swap since Russia invaded Ukraine in February 2022.",
+          "It happened at the border between Ukraine and Belarus. American officials helped arrange it and watched it happen. But the fighting did not stop, and talks to end the war have stalled."
+        ]
+      },
+      "india": {
+        "headline": "India and Europe sign a big trade deal",
+        "body": [
+          "India and the European Union signed a trade deal in Brussels. They first started talking about it 19 years ago.",
+          "The deal cuts tariffs. A tariff is a tax on goods that cross a border. India says 99.5% of what it sells to the EU will get easier access. The EU says more than 90% of what it sends to India will have tariffs cut or removed.",
+          "Prime Minister Modi said the deal would double trade between them in five years."
+        ]
+      },
+      "us": {
+        "headline": "Congress says no to the president's veto",
+        "body": [
+          "A veto is when a president blocks a law. Congress can undo a veto, but two-thirds of both the House and the Senate must agree. That is rare.",
+          "President Trump vetoed a law about files on Jeffrey Epstein. The next day, the House voted 415 to 5 against him. The Senate voted 98 to 1. So the bill became law anyway.",
+          "The new law lets some people take the Justice Department to court if they think it did not share all the files it was supposed to."
+        ]
+      }
+    }
+  },
+  "threads": {
+    "world": "russia-ukraine"
+  }
+}
