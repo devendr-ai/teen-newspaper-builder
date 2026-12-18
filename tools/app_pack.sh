@@ -6,7 +6,7 @@ set -euo pipefail
 tmp=_app_build
 rm -rf "$tmp"
 python -m ygc site --kids --keep 7 --out "$tmp"
-python -u -m ygc.narration --site "$tmp" --latest-only
+python -u -m ygc.narration --site "$tmp" ${NARRATION_ARGS:---latest-only}
 python -m ygc app-pack --site "$tmp"
 rm -rf _site/app
 mv "$tmp" _site/app

@@ -243,6 +243,12 @@ without blocking the page. An online listen saves the complete recording for
 offline replay when browser storage is available; merely opening the issue does
 not download every audio file. Browser storage may be evicted by the device.
 
+The website deploy (`.github/workflows/pages.yml`) runs in two parts. `publish` puts the
+papers live within minutes, attaching only recordings already in the cache
+(`python -m ygc.narration --site _site --cache-only`), so a brand-new story reads with the
+device voice at first. `narrate` then records the new stories (an hour or more) and deploys
+the site again with their audio.
+
 Only recordings referenced by current pages are copied into the published site;
 the larger intermediate WAVs and model remain in the build cache. Never commit
 `.cache/` or `_site/`. To disable narration, remove the narration steps from both

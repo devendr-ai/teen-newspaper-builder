@@ -133,3 +133,29 @@ def test_latest_only_publishes_each_paper_and_preserves_cached_archives(tmp_path
     run(True)
     assert len(engine.calls) == 3
     assert manifest(pages['Old news.'].read_text())['0']['original']['src']
+
+
+def test_cache_only_attaches_saved_audio_and_never_loads_the_engine(tmp_path, encoder):
+    """The quick publish before narration: saved recordings stay on their pages, nothing new is made."""
+    site, cache = tmp_path / 'site', tmp_path / 'cache'
+    pages = {}
+    for paper, date, text in [('a', '2026-10-23', 'Old news.'), ('a', '2026-10-24', 'New news.')]:
+        page = site / 'play' / paper / (date + '.html')
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text('<html><head></head><body><section class="card"><span class="s">' +
+                        text + '</span></section></body></html>')
+        pages[text] = page
+    engine = FakeEngine()
+    narration.build(site, cache, engine_factory=lambda: engine, ffmpeg=encoder, log=lambda *a: None)
+    made = len(engine.calls)
+    for text, now in (('New news.', 'Fresh news.'), ('Old news.', 'Old news.')):   # a rebuilt site
+        pages[text].write_text('<html><head></head><body><section class="card"><span class="s">' +
+                               now + '</span></section></body></html>')
+
+    def no_engine():
+        raise AssertionError('cache-only must not load the engine')
+    narration.build(site, cache, engine_factory=no_engine, ffmpeg=encoder, log=lambda *a: None, cache_only=True)
+    assert len(engine.calls) == made
+    assert manifest(pages['Old news.'].read_text())['0']['original']['src']
+    assert 'id="narration"' not in pages['New news.'].read_text()
+    assert list((cache / 'recordings').glob('*.mp3'))
