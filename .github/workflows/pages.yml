@@ -13,15 +13,60 @@ permissions:
   pages: write
   id-token: write
 
-# Queue, never cancel: a deploy records narration for an hour or more, and a cancelled run
-# saves none of it, so each merge used to restart the audio and today's papers never went live.
+# Queue, never cancel: the audio step records for an hour or more, and a cancelled run saves
+# none of it, so each merge used to restart the audio. The papers themselves go live first (publish).
 # GitHub keeps one waiting run per group, so a burst of merges still deploys only the newest.
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  # 1. Publish in minutes: today's papers go live with the audio already saved; new stories get
+  #    their read-aloud in step 2.
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: pip install -r requirements.txt
+      - run: python -m ygc site --out _site
+      - name: Restore generated narration
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/narration
+          key: narration-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: narration-v1-${{ runner.os }}-
+      - name: Attach saved narration (records nothing)
+        run: python -u -m ygc.narration --site _site --cache-only
+      - name: Build the app's offline pack (newspebbles.com/app/)
+        continue-on-error: true    # the website publishes anyway; phones keep what they saved
+        env:
+          NARRATION_ARGS: --cache-only
+        run: bash tools/app_pack.sh
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub Pages sometimes answers a deployment with a server error (502); wait and try once more.
+      - name: Wait before retrying the deployment
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+  # 2. Record the new stories' read-aloud audio (an hour or more), then deploy again with it.
+  narrate:
+    needs: publish
     runs-on: ubuntu-latest
     timeout-minutes: 150
     environment:
@@ -59,13 +104,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: github-pages-audio
       - id: deploy
         uses: actions/deploy-pages@v4
         continue-on-error: true
-      # GitHub Pages sometimes answers a deployment with a server error (502); wait and try once more.
+        with:
+          artifact_name: github-pages-audio
       - name: Wait before retrying the deployment
         if: steps.deploy.outcome == 'failure'
         run: sleep 90
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-audio

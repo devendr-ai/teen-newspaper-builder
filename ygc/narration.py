@@ -195,7 +195,9 @@ def recording(parts, voice, cache, engine, ffmpeg):
 
 
 def build(site, cache, voice=VOICE, model_dir=None, engine_factory=None, ffmpeg='ffmpeg', log=print,
-          latest_only=False):
+          latest_only=False, cache_only=False):
+    """`cache_only`: attach only recordings already in the cache and never load the engine, so the
+    website can go live in minutes; a later run records the rest."""
     site, cache = Path(site), Path(cache)
     if not (site / 'play').is_dir():
         raise ValueError('Build the website first: python -m ygc site --out _site')
@@ -219,7 +221,7 @@ def build(site, cache, voice=VOICE, model_dir=None, engine_factory=None, ffmpeg=
         if re.fullmatch(r'\d{4}-\d{2}-\d{2}', page.stem):
             latest.setdefault(page.parent, page)
     for page in pages:
-        generate = not latest_only or page in latest.values()
+        generate = not cache_only and (not latest_only or page in latest.values())
         source = MARKER.sub('', page.read_text(encoding='utf-8'))
         manifest = {}
         for card, variants in tracks(source).items():
@@ -248,7 +250,8 @@ def build(site, cache, voice=VOICE, model_dir=None, engine_factory=None, ffmpeg=
             if page in latest.values():
                 papers.append(listen.paper(page, source, manifest, band_of(page.parent.name)))
     try:                                    # the car-ride brief is extra: a failure never blocks the papers
-        brief_sentences, brief_recordings, made = briefs(site, cache, engine, ffmpeg, latest_only, log)
+        brief_sentences, brief_recordings, made = briefs(site, cache, engine, ffmpeg, latest_only, log,
+                                                         cache_only)
         live_sentences |= brief_sentences
         live_recordings |= brief_recordings
         count += made
@@ -257,6 +260,8 @@ def build(site, cache, voice=VOICE, model_dir=None, engine_factory=None, ffmpeg=
     listen.write_json(site, papers)            # the app's Listen tab
     # Bound the persistent cache to the retained reading window, not every historical issue.
     for folder, live in (('sentences', live_sentences), ('recordings', live_recordings)):
+        if cache_only:                      # a quick publish never prunes what the full run will reuse
+            break
         for old in (cache / folder).glob('*'):
             if old.is_file() and old.stem not in live:
                 old.unlink()
@@ -350,7 +355,7 @@ def band_of(eid):
         return ""
 
 
-def briefs(site, cache, engine, ffmpeg='ffmpeg', latest_only=False, log=print):
+def briefs(site, cache, engine, ffmpeg='ffmpeg', latest_only=False, log=print, cache_only=False):
     """Audio for play/briefs/<date>.json (ygc.brief), then briefs/latest.json and the podcast feed."""
     from . import brief
     from .brief import HOSTS, PODCAST_HOSTS, PODCAST_SPEED
@@ -368,7 +373,8 @@ def briefs(site, cache, engine, ffmpeg='ffmpeg', latest_only=False, log=print):
         sentences.update(fingerprint(ln['text'], hosts[ln['who']]['voice'], speed) for ln in lines)
         key = brief_key(lines, version)
         recordings.add(key)
-        if latest_only and n and not all((cache / 'recordings' / (key + ext)).exists() for ext in ('.mp3', '.json')):
+        if (cache_only or (latest_only and n)) and not all((cache / 'recordings' / (key + ext)).exists()
+                                                           for ext in ('.mp3', '.json')):
             continue                                       # older briefs only from the cache
         try:
             key, mp3, t = brief_recording(lines, cache, engine, ffmpeg, version)
@@ -400,8 +406,11 @@ def main():
     p.add_argument('--model-dir')
     p.add_argument('--latest-only', action='store_true',
                    help='Generate newest issue per paper; reuse cached audio on older pages')
+    p.add_argument('--cache-only', action='store_true',
+                   help='Record nothing: attach only cached audio, for a quick publish before narration')
     args = p.parse_args()
-    build(args.site, args.cache, args.voice, args.model_dir, latest_only=args.latest_only)
+    build(args.site, args.cache, args.voice, args.model_dir, latest_only=args.latest_only,
+          cache_only=args.cache_only)
 
 
 if __name__ == '__main__':
