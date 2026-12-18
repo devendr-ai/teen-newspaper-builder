@@ -1,0 +1,531 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 33,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  SCREEN TIME",
+      "headline": "Europe Fines TikTok Over an App That Is Hard to Put Down",
+      "deck": "Rule-makers say its endless videos pull young people in.",
+      "body": [
+        "Europe's rule-makers say some apps are built to be hard to put down. This week the European Commission, which makes many rules for the European Union, fined the video app TikTok 1.91 billion euros, about 2 billion US dollars.",
+        "The Commission said TikTok's design is addictive, meaning very hard to stop using. It pointed to infinite scroll, where new videos never run out, and autoplay, where the next one starts by itself. It said this harms people's bodies and minds, especially under-18s.",
+        "Now TikTok must answer. It has until the end of May 2027 to send a plan to fix the problems, but it strongly disagrees and will appeal to the EU courts.",
+        "TikTok is not alone. In July, the Commission said in early findings that the design of Instagram and Facebook, including infinite scroll and autoplay, breaks the law."
+      ],
+      "map": {
+        "title": "Where the decision was made",
+        "label_top": "EUROPEAN UNION",
+        "label_bottom": "BRUSSELS, BELGIUM",
+        "footnote": "The European Commission is based in Brussels.",
+        "caption": "The fine was decided by the European Commission in Brussels.",
+        "countries": [
+          "Belgium"
+        ],
+        "place": "Brussels"
+      },
+      "why": "Many families talk about screen time. This case asks whether apps, and not only children, should change to make stopping easier.",
+      "sources": [
+        {
+          "outlet": "European Commission",
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "outlet": "Tech Policy Press",
+          "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+          "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+        },
+        {
+          "outlet": "Stock Analysis",
+          "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+          "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+        },
+        {
+          "outlet": "Engadget",
+          "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+          "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  UKRAINE",
+      "headline": "Biggest Prisoner Swap Since 2022 Brings Soldiers Home",
+      "deck": "Each side handed over 1,002 people, with American envoys watching.",
+      "body": [
+        "Russia and Ukraine have been at war since Russia launched a full-scale invasion in February 2022. Each side holds soldiers it has captured. This week, more than 2,000 of them went home.",
+        "The swap took two days, December 15 and 16. Russia's Defence Ministry said each side handed over 1,002 service members, people who serve in the armed forces. Reports say it was the biggest exchange of its kind since the invasion began. It took place at a crossing on the border between Ukraine and Belarus.",
+        "Ukraine's President Zelenskyy said 500 'of our defenders' came home on the first day, and 502 more on the second. The swap had been agreed at talks in Abu Dhabi in November, with US help.",
+        "The swap did not stop the fighting. Attacks went on during it, and efforts to end the war have stalled. Russia's ambassador to Belarus said another swap is planned before the end of the year."
+      ],
+      "chart": {
+        "title": "Ukrainians home, day by day",
+        "subtitle": "Prisoners President Zelenskyy said came home",
+        "labels": [
+          "December 15",
+          "December 16"
+        ],
+        "values": [
+          500,
+          502
+        ],
+        "max": 600,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Ukraine's count of its people returned each day. Each side handed over 1,002 in all."
+      },
+      "connect": "Geography: the handover took place where Ukraine meets its neighbour Belarus; the talks were held in Abu Dhabi.",
+      "sources": [
+        {
+          "outlet": "The Washington Times (AP)",
+          "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  POPULATION",
+      "headline": "More People Left America Than Moved In, a First in 72 Years",
+      "deck": "New counts show the country barely grew.",
+      "body": [
+        "Every year, some people move to the United States from abroad, and some leave. The difference between the two is called net migration.",
+        "From mid-2025 to mid-2026, more left than arrived. The Census Bureau, the part of the government that counts people, said on Thursday that the gap was 28,344 people. It is the first time in 72 years. Census scientist Eric Jensen said the last time was in 1954.",
+        "Because of this, the population hardly grew. It rose by only about 0.15 per cent. In the year before, it grew by 0.52 per cent, when 1.3 million more immigrants arrived than left.",
+        "Mr Jensen linked the change to President Trump's crackdown on immigration. He said it has led to more deportations, when people are made to leave, and put off people who might have come."
+      ],
+      "why": "Moving in from abroad has long helped America grow, so this is a big change.",
+      "also": [
+        "Congress overruled President Trump's veto of a bill on Epstein case files.",
+        "Seventeen states and Washington, DC, lost people in 2026."
+      ],
+      "sources": [
+        {
+          "outlet": "U.S. News & World Report (Reuters)",
+          "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+        },
+        {
+          "outlet": "GMA News (Reuters)",
+          "title": "More people left US than entered for first time in 72 years — Census Bureau",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "Congress overrides Trump's veto of the Epstein files enforcement bill",
+          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "House and Senate override Trump's veto of bill to release more Epstein files",
+          "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Bhutan: The World Health Organization says India's Himalayan neighbour is free of malaria, a disease spread by mosquitoes.",
+        "Science: Soil bacteria in Canada make a new medicine that kills TB germs in lab dishes; it is not yet tested in people."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "Which app or game is hardest for you to stop? What would help?",
+        "If someone came home after a long time away, what would you do together?",
+        "What things in your home came from another country?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  TRADE",
+      "headline": "India and Europe Sign a Trade Deal 19 Years in the Making",
+      "deck": "The deal cuts taxes on goods sent between them, which could change prices and jobs.",
+      "body": [
+        "When a country buys goods from abroad, it often charges a tax on them at the border. This tax is called a tariff. On Wednesday, December 16, India and the European Union signed a free trade agreement, a deal that cuts or removes tariffs on most of the goods they trade with each other.",
+        "Getting there took a very long time. Talks first began 19 years ago. The two sides finished agreeing the details 11 months before the signing, and Prime Minister Narendra Modi and European Commission President Ursula von der Leyen announced the deal at a summit on January 27, 2026.",
+        "Each side has counted what it gets. India says 99.5 per cent of its exports to the EU, the goods it sells there, will get special, easier access. The EU expects more than 90 per cent of its shipments to India to see tariffs cut or removed. Mr Modi said it would double trade in five years.",
+        "The deal also touches on climate. It sets up talks about an EU climate rule for goods at its border, and the EU's draft rules recognise India's own carbon credit trading scheme. Mr Modi signed the deal during a two-day visit to Brussels."
+      ],
+      "why": "Cheaper trade can change the prices families pay in shops and the jobs of people who make goods to sell abroad.",
+      "sources": [
+        {
+          "outlet": "The Wire",
+          "title": "India, EU Sign Free Trade Deal",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "outlet": "ANI",
+          "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+          "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+          "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+        },
+        {
+          "outlet": "Deccan Chronicle",
+          "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+          "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+        }
+      ]
+    },
+    "sports": {
+      "title": "YOUR SPORTS CORNER",
+      "body": "No sports news reached our desk today. <b>Your turn:</b> who in your family moved the most this week?",
+      "sources": []
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia and Ukraine carry out another prisoner swap, which Russia's ambassador to Belarus says is planned before the end of the year.",
+        "TikTok's appeal to the EU courts."
+      ]
+    },
+    "quote": {
+      "text": "The best screen time ends with something to tell each other.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/",
+    "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+    "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+    "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/",
+    "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+    "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+    "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+    "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+    "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+    "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+    "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+    "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+    "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+    "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+    "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+    "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+    "https://news.un.org/en/story/2026/12/1169011",
+    "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+    "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How much did the European Commission fine TikTok?",
+        "options": [
+          "19.1 million euros",
+          "1.91 billion euros",
+          "191 billion euros"
+        ],
+        "answer": 1,
+        "why": "The Commission fined TikTok 1.91 billion euros.",
+        "story": "lead"
+      },
+      {
+        "q": "Where did the prisoner swap take place?",
+        "options": [
+          "In Abu Dhabi",
+          "At the Ukraine-Belarus border",
+          "In Brussels"
+        ],
+        "answer": 1,
+        "why": "The handover happened at a crossing on the Ukraine-Belarus border.",
+        "story": "world"
+      },
+      {
+        "q": "Before this year, when did more people last leave the US than arrive?",
+        "options": [
+          "2001",
+          "1990",
+          "1954"
+        ],
+        "answer": 2,
+        "why": "Census scientist Eric Jensen said the last time was in 1954.",
+        "story": "us"
+      },
+      {
+        "q": "How long ago did India and the EU first start their trade talks?",
+        "options": [
+          "19 years ago",
+          "5 years ago",
+          "50 years ago"
+        ],
+        "answer": 0,
+        "why": "Talks began 19 years before the deal was signed.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "TikTok says it agrees with the EU's fine.",
+        "true": false,
+        "why": "TikTok says it strongly disagrees and will appeal.",
+        "story": "lead"
+      },
+      {
+        "claim": "Russia and Ukraine each handed over 1,002 service members.",
+        "true": true,
+        "why": "Russia's Defence Ministry said each side handed over 1,002.",
+        "story": "world"
+      },
+      {
+        "claim": "India says 50 per cent of its exports to the EU will get easier access.",
+        "true": false,
+        "why": "India says 99.5 per cent will.",
+        "story": "india"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "Belgium"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Ukraine-Belarus border",
+        "lat": 51.5,
+        "lon": 30.0,
+        "countries": [
+          "Ukraine",
+          "Russia",
+          "Belarus"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "United States",
+        "lat": 39.8,
+        "lon": -98.6,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "India",
+          "Belgium"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many billion euros did the EU fine TikTok?",
+        "answer": 1.91,
+        "prefix": "",
+        "unit": "billion euros",
+        "min": 0,
+        "max": 5,
+        "why": "The European Commission fined TikTok 1.91 billion euros."
+      },
+      {
+        "story": "world",
+        "q": "How many service members did each side hand over in the swap?",
+        "answer": 1002,
+        "prefix": "",
+        "unit": "people",
+        "min": 100,
+        "max": 3000,
+        "why": "Each side handed over 1,002 service members over two days."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Friday, 18 December 2026. Today: why Europe fined a video app, soldiers going home in Ukraine, and a big trade deal between India and Europe.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start with an app many families know: TikTok. The European Commission, which makes and checks many rules for the European Union, has fined it 1.91 billion euros. That is about 2 billion US dollars.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "Europe fines TikTok"
+        },
+        {
+          "who": "sam",
+          "text": "Why such a big fine?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "The Commission says TikTok broke a law called the Digital Services Act. It says the app's design is addictive, which means very hard to stop using, and that this harms people's bodies and minds, especially young people.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Which part of the design?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Two features. Infinite scroll means new videos keep coming as you swipe, so the feed never ends. Autoplay means the next video starts by itself. A computer program called an algorithm picks those videos for each person.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "So what happens now?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "TikTok has until the end of May 2027 to send a plan to fix the problems. But TikTok says it strongly disagrees, and it will appeal to the EU courts.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Next, Russia and Ukraine, which have been at war since Russia's full-scale invasion in February 2022. This week they swapped prisoners: soldiers each side had captured.",
+          "section": "story",
+          "story": "world",
+          "chapter": "Prisoners go home"
+        },
+        {
+          "who": "sam",
+          "text": "How many people went home?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Over two days, each side handed over 1,002 service members, so just over 2,000 people in all. Reports say it was the biggest swap of its kind since the invasion began.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "sam",
+          "text": "How did they agree to it?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "At talks in Abu Dhabi in November, with the United States acting as a go-between. American envoys were even at the border crossing between Ukraine and Belarus when it happened.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "sam",
+          "text": "Does that mean the war is ending?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Not yet. Attacks went on during the swap, and efforts to end the war have stalled. But Russia's ambassador to Belarus said another swap is planned before the end of the year.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Our last story is about trade. When goods cross a border, countries often charge a tax on them called a tariff. On December 16, India and the European Union signed a deal that cuts or removes tariffs on most goods they sell each other.",
+          "section": "story",
+          "story": "india",
+          "chapter": "India-EU trade deal"
+        },
+        {
+          "who": "sam",
+          "text": "Was it a quick deal?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Not at all. Talks began 19 years ago. Now India says 99.5 per cent of its exports to the EU will get easier access, and the EU expects more than 90 per cent of its shipments to India to see tariffs cut or removed.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "What could that mean for families?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Cheaper trade can change prices in shops, and jobs for people who make things to sell abroad. Prime Minister Modi said the deal would double trade between them in five years.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "How much did the European Commission fine TikTok?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "1.91 billion euros The Commission fined TikTok 1.91 billion euros.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "How long ago did India and the EU first start their trade talks?",
+          "section": "quiz_question",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "19 years ago Talks began 19 years before the deal was signed.",
+          "section": "quiz_answer",
+          "quiz": 3
+        },
+        {
+          "who": "sam",
+          "text": "Which app or game is hardest for you to stop? What would help?",
+          "section": "discussion"
+        },
+        {
+          "who": "maya",
+          "text": "That is all for today. Thanks for listening, and have a lovely Friday!",
+          "section": "close"
+        }
+      ]
+    }
+  }
+}

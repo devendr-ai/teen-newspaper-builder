@@ -1,0 +1,449 @@
+{
+  "edition": "europe-explained",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 20,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UNITED KINGDOM",
+      "headline": "Free Buses for Teens Head Burnham's 10-Year Plan",
+      "deck": "The prime minister's plan for Britain promises free bus travel for 16- and 17-year-olds in England, a cap on long-distance rail fares and new owners for failing water companies.",
+      "body": [
+        "Britain's prime minister has set out what he wants the country to look like in ten years' time. On Thursday 17 December, Andy Burnham published a 10-year plan for Britain, and several of its promises reach straight into daily life: the bus to school, the train ticket to visit family and the water that comes out of the tap.",
+        "Burnham is still fairly new to the top job. He replaced Keir Starmer as prime minister in July 2026 without facing a general election, and this plan sets out his priorities for the decade ahead. He described it as the biggest overhaul of British government in living memory.",
+        "For teenagers, the most eye-catching promise is about buses. From April 2028, 16- and 17-year-olds in England will be able to travel by bus for free, the prime minister said. Burnham also said all buses in England would be brought back under public control within the plan's timeline.",
+        "Trains and water are in the plan too. It includes a cap on long-distance rail fares, which puts a ceiling on what those tickets can cost. Water companies that seriously and persistently fail their customers or the environment could be brought into public or not-for-profit ownership.",
+        "That water promise has limits, the government says. Cabinet minister Heidi Alexander said: \"We're not suggesting the renationalisation of every water company in the country.\"",
+        "Not everyone is convinced the plan will help the people it is aimed at. Critics questioned who would really benefit from the rail fare cap. A plan sets out aims, so each promise must still be delivered."
+      ],
+      "map": {
+        "countries": [
+          "United Kingdom"
+        ],
+        "title": "Where the plan applies",
+        "label_top": "UNITED KINGDOM",
+        "label_bottom": "ENGLAND: FREE BUSES",
+        "footnote": "Free bus travel for 16- and 17-year-olds is for England.",
+        "caption": "The 10-year plan is for Britain; the free bus promise covers England."
+      },
+      "why": "Bus fares, train tickets and water bills are things every family pays for. This plan shows how a government's choices about who runs these services could change what young people in England pay to get around.",
+      "sources": [
+        {
+          "outlet": "LBC",
+          "title": "What has Burnham announced in his 10-year Plan for Britain?",
+          "url": "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/"
+        },
+        {
+          "outlet": "U.S. News & World Report (Reuters)",
+          "title": "UK's Burnham to Unveil Sweeping 10-Year Plan to Reshape Britain",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  INDIA AND THE EU",
+      "headline": "Europe Opens a Wider Door to Trade With India",
+      "deck": "A free trade agreement signed in Brussels, 19 years after talks began, cuts or removes tariffs on most goods traded between India and the EU.",
+      "body": [
+        "For European companies, India is a huge market, and a new agreement aims to make trading with it cheaper. On 16 December, during a visit by Indian Prime Minister Narendra Modi, the European Union and India put their names to a free trade agreement in Brussels. His visit followed the G20 summit in Miami.",
+        "Getting here was slow. The two sides first opened negotiations 19 years ago. They finished bargaining 11 months before the signing, and Modi and Ursula von der Leyen, who leads the European Commission, unveiled the result in January 2026 at the 16th summit between India and the EU.",
+        "So what changes for European sellers? The EU's own estimate is that tariffs, the border taxes added to the price of imported goods, will be cut or scrapped on more than 90% of what it ships to India. In the other direction, India says preferential access will cover 99.5% of the goods it sends to the EU, so Indian products could reach European shops on easier terms.",
+        "Climate rules are part of the bargain too. The EU charges for the carbon behind some goods arriving at its borders, through a system called the Carbon Border Adjustment Mechanism, and the agreement opens a dialogue on it. The EU's draft rules also recognise India's own scheme for trading carbon credits.",
+        "Expectations are high on both sides. Modi said trade would double in five years and called the deal a \"new blueprint\". It has been nicknamed the \"mother of all deals\", and some coverage calls it the largest deal either side has struck. While in Brussels, he also held talks with Belgium's Prime Minister, Bart De Wever, and met EU leaders and business people at a roundtable."
+      ],
+      "illustration": {
+        "title": "A trade deal between two big markets",
+        "subtitle": "Signed in Brussels",
+        "motif": "ship",
+        "caption": "Most goods traded between India and the EU will face lower or no tariffs."
+      },
+      "connect": "Economics: a tariff works like an entry fee for goods. When it is cut, a product can reach shops more cheaply, which is why trade deals can change prices and jobs on both sides.",
+      "sources": [
+        {
+          "outlet": "The Wire",
+          "title": "India, EU Sign Free Trade Deal",
+          "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+        },
+        {
+          "outlet": "ANI",
+          "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+          "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+        },
+        {
+          "outlet": "ANI",
+          "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+          "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+        },
+        {
+          "outlet": "Deccan Chronicle",
+          "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+          "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+        }
+      ]
+    },
+    "uk": {
+      "kicker": "UNITED KINGDOM  •  ECONOMY",
+      "headline": "Bank of England Holds Rates at 4% by a Single Vote",
+      "deck": "Four of the nine decision-makers wanted a rise, and the Bank warned one could still come in February.",
+      "body": [
+        "A small group at the Bank of England decides the cost of borrowing money in Britain. On 17 December, that group, the Monetary Policy Committee, held its main interest rate, called Bank Rate, at 4%.",
+        "The decision could hardly have been closer. The committee voted 5-4, and the four members in the minority wanted to raise the rate to 4.25%. Governor Andrew Bailey, who voted with the majority, called it a \"close decision\". Markets had mostly expected an increase. The Bank had raised rates by a quarter of a point in November.",
+        "Behind the vote is the fight against inflation, the speed at which prices rise. UK inflation stayed at 3.6% in November and is projected to reach about 4% by mid-2027. Higher rates make borrowing dearer, which can slow price rises.",
+        "So why hold this time? Falling energy prices eased some worries, and the Bank said there had been \"limited evidence of knock-on effects from the energy shock\". Even so, it warned that a further rise could come in February."
+      ],
+      "why": "Bank Rate affects what families pay on mortgages and loans and what savers earn, and one vote kept it steady.",
+      "also": [
+        "One report says Burnham's 10-year plan would replace the House of Lords with an elected senate.",
+        "Kemi Badenoch attacked a spelling error in the 10-year plan."
+      ],
+      "sources": [
+        {
+          "outlet": "Stock Analysis",
+          "title": "Bank of England holds rates at 4% as four members vote for an increase",
+          "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+        },
+        {
+          "outlet": "Yahoo News UK",
+          "title": "Bank of England holds interest rates at 4% but warns of possible rises ahead",
+          "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html"
+        },
+        {
+          "outlet": "Newshub",
+          "title": "Bank of England holds rates at 4% in split vote",
+          "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+        },
+        {
+          "outlet": "New Straits Times",
+          "title": "UK PM plans to replace House of Lords with elected senate",
+          "url": "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate"
+        },
+        {
+          "outlet": "The Daily Sceptic",
+          "title": "News Round-Up",
+          "url": "https://dailysceptic.org/2026/12/18/news-round-up-2100/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ukraine: Russia and Ukraine each handed over 1,002 prisoners on 15 and 16 December, the biggest swap since the full-scale invasion in 2022.",
+        "Technology: The EU fined TikTok 1.91 billion euros over its addictive design; TikTok will appeal."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Tariff",
+          "def": "A tax charged on goods when they cross a border. Today: the India-EU deal cuts tariffs on most goods."
+        },
+        {
+          "word": "Sanctions",
+          "def": "Penalties meant to pressure a country to change course. Today: the EU adopted its 22nd package of sanctions against Russia."
+        },
+        {
+          "word": "Renationalisation",
+          "def": "Taking a private business back into public ownership. Today: Heidi Alexander said the government is not suggesting it for every water company."
+        },
+        {
+          "word": "Mortgage",
+          "def": "A loan used to buy a home. Today: Bank Rate affects what families pay on mortgages."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "The Bank of England was founded in 1694."
+    },
+    "europe": {
+      "kicker": "EUROPE  •  BRUSSELS",
+      "headline": "EU Adds 74 Tankers to Its Russia Sanctions List",
+      "deck": "The EU's 22nd sanctions package also bans visas for Russian fighters and runs economic sanctions to the end of 2029.",
+      "body": [
+        "Europe has not sent soldiers to fight Russia, but it does have another way to apply pressure. On Thursday 17 December, EU governments formally adopted a 22nd package of sanctions against Russia over its war in Ukraine.",
+        "The EU says the aim is to press Russia to end its war against Ukraine and engage in meaningful peace negotiations. To keep that pressure going, the Council extended the validity of economic sanctions by 36 months, to the end of December 2029.",
+        "Much of the package is about oil at sea. It lists 74 more vessels from Russia's so-called shadow fleet of tankers, bringing the EU's shadow-fleet list to 735 ships. It also bans services to tankers insured in Russia and adds 20 energy-sector actors.",
+        "In total, the Council listed 163 new entries.",
+        "Some measures will be felt inside Europe itself. The package activates a visa ban on current and former Russian combatants, and it restricts Russian athletes at EU sporting events."
+      ],
+      "chart": {
+        "title": "Russia's shadow fleet on the EU list",
+        "subtitle": "Number of ships",
+        "labels": [
+          "Added",
+          "On the list"
+        ],
+        "values": [
+          74,
+          735
+        ],
+        "max": 800,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "The 22nd package adds 74 ships, taking the EU's shadow-fleet list to 735."
+      },
+      "why": "Sanctions are the EU's main way to squeeze the money Russia uses for the war without fighting itself.",
+      "analyst": "What evidence would show whether the sanctions are working?",
+      "sources": [
+        {
+          "outlet": "The Moscow Times",
+          "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+          "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+        },
+        {
+          "outlet": "Eunews",
+          "title": "EU Council formally approves 22nd sanctions package against Moscow",
+          "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "EU Council Formally Adopts 22nd Russia Sanctions Package With 163 New Listings and Shadow-Fleet List at 735",
+          "url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+        },
+        {
+          "outlet": "Interfax-Ukraine",
+          "title": "EU formally adopts 22nd sanctions package against Russia",
+          "url": "https://en.interfax.com.ua/news/general/1253876.html"
+        }
+      ]
+    },
+    "sports": {
+      "title": "SPORT AND SANCTIONS",
+      "body": "<b>Russian athletes</b> face restrictions at EU sporting events under the EU's new sanctions package.",
+      "sources": [
+        {
+          "outlet": "Interfax-Ukraine",
+          "title": "EU formally adopts 22nd sanctions package against Russia",
+          "url": "https://en.interfax.com.ua/news/general/1253876.html"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia and Ukraine hold another prisoner swap before the end of the year, as Russia's ambassador to Belarus says is planned.",
+        "Whether the Bank of England raises interest rates in February, as it warned it might."
+      ]
+    },
+    "quote": {
+      "text": "A plan is judged on the bus ride, not the launch day.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.lbc.co.uk/article/what-did-burnham-announce-10-year-plan-britain-5Hjdpbw_2/",
+    "https://www.usnews.com/news/world/articles/2026-12-17/uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain",
+    "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+    "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/",
+    "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/",
+    "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471",
+    "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+    "https://uk.news.yahoo.com/bank-england-holds-interest-rates-122442769.html",
+    "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/",
+    "https://www.nst.com.my/world/world/2026/12/1601540/uk-pm-plans-replace-house-lords-elected-senate",
+    "https://dailysceptic.org/2026/12/18/news-round-up-2100/",
+    "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+    "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
+    "https://gsmglobalnews.com/article/d20261217-eusanctions22.html",
+    "https://en.interfax.com.ua/news/general/1253876.html",
+    "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/",
+    "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+  ],
+  "play": {
+    "analyst": {
+      "domino": null,
+      "call": {
+        "story": "lead",
+        "question": "Should free bus travel for 16- and 17-year-olds come first, or should the money go to other parts of the plan?",
+        "premise": "The plan promises free bus travel for 16- and 17-year-olds in England from April 2028.",
+        "evidence": "From April 2028, 16- and 17-year-olds in England will be able to travel by bus for free, the prime minister said.",
+        "framing": "Hypothetical decision based on this story",
+        "options": [
+          {
+            "label": "Make free teen buses a priority",
+            "benefit": "Young people could get to school, work and friends without paying fares, which helps families with less money.",
+            "cost": "Money spent on free fares cannot be spent on other promises in the plan."
+          },
+          {
+            "label": "Spend first on other promises",
+            "benefit": "Money could go to fixing services such as failing water companies, which affect everyone.",
+            "cost": "Teenagers and their families would keep paying bus fares for longer."
+          }
+        ],
+        "reflection": "What evidence, such as how many teenagers use buses or what free fares would cost, could change your decision?"
+      }
+    },
+    "quiz": [
+      {
+        "q": "From when will 16- and 17-year-olds in England get free bus travel?",
+        "options": [
+          "April 2027",
+          "April 2028",
+          "April 2029"
+        ],
+        "answer": 1,
+        "why": "The prime minister said free bus travel starts in April 2028.",
+        "story": "lead"
+      },
+      {
+        "q": "What happens to water companies that keep failing, under the plan?",
+        "options": [
+          "They could move to public or not-for-profit ownership",
+          "They must close",
+          "They are fined 4%"
+        ],
+        "answer": 0,
+        "why": "Companies that seriously and persistently fail could be brought into public or not-for-profit ownership.",
+        "story": "lead"
+      },
+      {
+        "q": "How many years after talks began did India and the EU sign their trade deal?",
+        "options": [
+          "5 years",
+          "11 years",
+          "19 years"
+        ],
+        "answer": 2,
+        "why": "They signed it 19 years after both sides first launched talks.",
+        "story": "world"
+      },
+      {
+        "q": "How did the Bank of England's committee vote on interest rates?",
+        "options": [
+          "9-0",
+          "5-4",
+          "6-3"
+        ],
+        "answer": 1,
+        "why": "It voted 5-4 to hold Bank Rate at 4%.",
+        "story": "uk"
+      },
+      {
+        "q": "Until when did the EU extend its economic sanctions on Russia?",
+        "options": [
+          "The end of 2027",
+          "The end of 2028",
+          "The end of 2029"
+        ],
+        "answer": 2,
+        "why": "They were extended by 36 months, to the end of December 2029.",
+        "story": "europe"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Andy Burnham became prime minister after winning a general election.",
+        "true": false,
+        "why": "He replaced Keir Starmer in July 2026 without facing a general election.",
+        "story": "lead"
+      },
+      {
+        "claim": "The four Bank of England members in the minority wanted to raise the rate to 4.25%.",
+        "true": true,
+        "why": "Four members wanted a rise to 4.25%.",
+        "story": "uk"
+      },
+      {
+        "claim": "The EU's 22nd sanctions package lists 163 new entries.",
+        "true": true,
+        "why": "The Council listed 163 new entries.",
+        "story": "europe"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "England",
+        "lat": 52.5,
+        "lon": -1.5,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "India",
+          "Belgium"
+        ]
+      },
+      {
+        "story": "uk",
+        "place": "London",
+        "lat": 51.51,
+        "lon": -0.09,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "story": "europe",
+        "place": "Brussels",
+        "lat": 50.85,
+        "lon": 4.35,
+        "countries": [
+          "Belgium",
+          "Russia"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "europe",
+        "q": "How many ships are now on the EU's shadow-fleet list?",
+        "answer": 735,
+        "prefix": "",
+        "unit": "ships",
+        "min": 100,
+        "max": 2000,
+        "why": "The 22nd package adds 74 ships, bringing the list to 735."
+      },
+      {
+        "story": "europe",
+        "q": "How many new entries did the EU list in its 22nd sanctions package?",
+        "answer": 163,
+        "prefix": "",
+        "unit": "entries",
+        "min": 10,
+        "max": 500,
+        "why": "The Council listed 163 new people and companies."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "Free buses for teenagers in a new plan for Britain",
+        "body": [
+          "Andy Burnham is the UK's prime minister. On 17 December he shared a plan for the next 10 years.",
+          "One idea is about buses. From April 2028, 16- and 17-year-olds in England will ride buses for free. Burnham also wants all buses in England back under public control. That means they would be run for the public, not left to private firms.",
+          "The plan puts a cap, or limit, on long-distance train fares. Water companies that keep failing could get new owners, such as the public. Critics asked who would really gain from the train fare cap."
+        ]
+      },
+      "world": {
+        "headline": "India and the EU sign a big trade deal",
+        "body": [
+          "India and the European Union have signed a trade deal. They signed it in Brussels on 16 December. Talks first began 19 years ago.",
+          "The deal cuts tariffs. A tariff is a tax on goods that cross a border. India says 99.5% of its goods sent to the EU will get easier entry. The EU says more than 90% of its goods sent to India will face lower or no tariffs.",
+          "India's leader, Narendra Modi, said the deal would double trade in five years."
+        ]
+      },
+      "uk": {
+        "headline": "The Bank of England keeps interest rates the same",
+        "body": [
+          "The Bank of England sets the cost of borrowing money in the UK. On 17 December it kept its main rate at 4%.",
+          "The vote was very close, 5 to 4. Four members wanted to raise the rate. Prices in the UK are rising by 3.6% a year.",
+          "The Bank said the rate could still go up in February. That would make loans and mortgages cost more. A mortgage is a loan to buy a home."
+        ]
+      },
+      "europe": {
+        "headline": "The EU adds new sanctions on Russia",
+        "body": [
+          "Sanctions are punishments that put pressure on a country. The EU has agreed its 22nd set of sanctions on Russia because of its war in Ukraine.",
+          "The EU added 74 more ships to its list. Now 735 ships are on it. The sanctions will last until the end of 2029.",
+          "Russian fighters will be banned from getting visas to visit the EU. Russian athletes will also face limits at sports events in the EU."
+        ]
+      }
+    }
+  }
+}

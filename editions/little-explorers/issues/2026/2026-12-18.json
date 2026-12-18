@@ -1,0 +1,318 @@
+{
+  "edition": "little-explorers",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 6,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  EGYPT",
+      "headline": "A Secret Room Kept Safe for 3,500 Years",
+      "deck": "In Egypt, a team found a governor's tomb that robbers never touched.",
+      "body": [
+        "In Egypt, a team has found a very special room. It is a tomb, a place where a person is buried after they die.",
+        "The tomb belongs to Teti-Nefer. He lived more than 3,500 years ago. He was a local governor, a leader who looked after one part of the country.",
+        "His tomb is near the city of Luxor. It is close to a big temple of a queen named Hatshepsut. Long ago, robbers broke into most old tombs in Egypt. But this one is untouched, so archaeologists can see it just as it was left.",
+        "So what was inside? There was Teti-Nefer's coffin, a chair, a bathing seat and an offering table. A chest held four canopic jars. They held parts from inside a body that was made into a mummy.",
+        "The treasures will go on show at the Egyptian Museum in Cairo. No date has been set yet."
+      ],
+      "map": {
+        "title": "WHERE IS LUXOR?",
+        "label_top": "EGYPT",
+        "label_bottom": "LUXOR",
+        "footnote": "The tomb is near Luxor, in Egypt",
+        "caption": "The tomb was found near the city of Luxor, in Egypt.",
+        "countries": [
+          "Egypt"
+        ]
+      },
+      "why": "An untouched tomb shows us how people in Egypt said goodbye to a leader long, long ago.",
+      "sources": [
+        {
+          "outlet": "3News",
+          "title": "Egypt unveils intact 3,500-year-old tomb of governor Teti Nefer in Luxor",
+          "url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+        },
+        {
+          "outlet": "Archaeology Wiki",
+          "title": "Intact tomb of a 17th Dynasty official discovered",
+          "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+        },
+        {
+          "outlet": "The Archaeologist",
+          "title": "Tomb of Teti-Nefer: Intact 17th Dynasty Burial Found in Luxor",
+          "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  BHUTAN",
+      "headline": "Bhutan Beats a Mosquito Sickness",
+      "deck": "After about sixty years of work, Bhutan is now free of a sickness spread by mosquitoes.",
+      "body": [
+        "Malaria is a sickness spread by mosquitoes, small flying bugs that bite. It still makes millions of people ill.",
+        "But one small country has beaten it. Bhutan is in the Himalaya mountains, next to India and China. On December 16, the World Health Organization, called WHO, said Bhutan is now free of malaria.",
+        "That took about sixty years of work. In 1994, nearly 40,000 malaria cases were found there. Since November 2021, no one has caught malaria inside Bhutan.",
+        "Bhutan's big neighbour helped too. Since 2019, Bhutan and India have worked together to stop malaria crossing the border between them.",
+        "Bhutan is now one of 48 countries in the world to be called free of malaria. Its next job is to keep malaria out. It watches for people who bring malaria in from other countries, and acts fast."
+      ],
+      "illustration": {
+        "title": "NO MORE MALARIA",
+        "subtitle": "Bhutan, in the Himalaya",
+        "motif": "hospital",
+        "caption": "Bhutan worked with its neighbour India to stop malaria."
+      },
+      "why": "Bhutan shows that a sickness spread by mosquitoes can be beaten when people keep working together.",
+      "sources": [
+        {
+          "outlet": "World Health Organization",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/en/story/2026/12/1169011"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+          "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  PEOPLE",
+      "headline": "More People Moved Out Than Moved In",
+      "deck": "New numbers show a change in the United States that has not happened since 1954.",
+      "body": [
+        "Every year, some people move to the United States from other countries. Others leave to live somewhere else.",
+        "On December 17, a government group called the Census Bureau shared new numbers. From the middle of 2025 to the middle of 2026, more people left the country than moved in. It was 28,344 more.",
+        "That had not happened since 1954, said Eric Jensen, a scientist at the Census Bureau. He linked it to President Trump's tough rules on immigration, which means moving to a new country to live.",
+        "So the number of people in the country grew only a little, by about 0.15 percent. The year before, it grew by 0.52 percent."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "WHAT THE NEW NUMBERS SHOW",
+        "caption": "More people left the US than moved in back in 1954. It happened again from mid-2025 to mid-2026.",
+        "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+        "items": [
+          {
+            "label": "1954: the last time more people left than moved in",
+            "evidence": "That had not happened since 1954"
+          },
+          {
+            "label": "The year before: the number of people grew by 0.52 percent",
+            "evidence": "The year before, it grew by 0.52 percent"
+          },
+          {
+            "label": "Mid-2025 to mid-2026: 28,344 more people left than moved in",
+            "evidence": "It was 28,344 more"
+          }
+        ]
+      },
+      "why": "People moving in has long helped the United States grow, so this change matters for the whole country.",
+      "sources": [
+        {
+          "outlet": "U.S. News & World Report (Reuters)",
+          "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+        },
+        {
+          "outlet": "GMA News (Reuters)",
+          "title": "More people left US than entered for first time in 72 years — Census Bureau",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Brazil: Satellites spotted more fires in the Amazon rainforest this November than in any November since 2004.",
+        "Climate: A new world fund said yes to its first $83.6 million, to help five poorer countries hurt by climate change, but the money has not been paid yet."
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  CANADA",
+      "headline": "A New Germ Fighter Found in Farm Dirt",
+      "deck": "Scientists in Canada found a medicine in farm soil that kills TB germs.",
+      "body": [
+        "Tuberculosis, or TB, is a sickness caused by tiny germs. Some TB germs are not stopped by today's medicines.",
+        "Now scientists in Canada found a new medicine in farm dirt near Regina, in Saskatchewan. Tiny living things in the soil make it.",
+        "The medicine is called saskemycin. It is an antibiotic, a medicine that fights germs. A team at McMaster University shared the news on December 16.",
+        "Inside a germ is a tiny machine that makes proteins. Saskemycin works on that machine at a spot no other antibiotic uses. In lab dishes, it killed TB germs fast and left most tummy germs alone.",
+        "It is not ready for people yet. It can be poisonous, so the team made a new kind they hope is safer."
+      ],
+      "why": "TB is hard to treat, so a medicine that works in a new way could one day help sick people get better.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        },
+        {
+          "outlet": "McMaster Faculty of Health Sciences",
+          "title": "From Saskatchewan soil to McMaster labs",
+          "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+        },
+        {
+          "outlet": "CP24",
+          "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+          "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Tomb",
+          "def": "A place where a person is buried. Today: A governor's tomb was found in Egypt."
+        },
+        {
+          "word": "Archaeologist",
+          "def": "A scientist who digs up old things to learn about the past. Today: Archaeologists can see the tomb as it was left."
+        },
+        {
+          "word": "Antibiotic",
+          "def": "A medicine that fights germs. Today: A new antibiotic was found in farm soil."
+        }
+      ]
+    }
+  },
+  "sources": [
+    "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb",
+    "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+    "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty",
+    "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+    "https://news.un.org/en/story/2026/12/1169011",
+    "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+    "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+    "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+    "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/",
+    "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+    "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+    "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+    "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+    "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch",
+    "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Who did the tomb in Egypt belong to?",
+        "options": [
+          "A queen",
+          "A local governor",
+          "A farmer"
+        ],
+        "answer": 1,
+        "why": "The tomb belongs to Teti-Nefer, a local governor.",
+        "story": "lead"
+      },
+      {
+        "q": "What spreads malaria?",
+        "options": [
+          "Mosquitoes",
+          "Birds",
+          "Rain"
+        ],
+        "answer": 0,
+        "why": "Malaria is spread by mosquitoes, small flying bugs that bite.",
+        "story": "world"
+      },
+      {
+        "q": "Where did the new TB medicine come from?",
+        "options": [
+          "The sea",
+          "A tree",
+          "Dirt from a farm field"
+        ],
+        "answer": 2,
+        "why": "It came from the dirt of a farm field near Regina, in Saskatchewan.",
+        "story": "science_and_technology"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The chest in the tomb held four canopic jars.",
+        "true": true,
+        "why": "A wooden chest in the tomb held four canopic jars.",
+        "story": "lead"
+      },
+      {
+        "claim": "The new TB medicine is already being given to sick people.",
+        "true": false,
+        "why": "It is not ready for people yet. So far, it has only been tested in the lab.",
+        "story": "science_and_technology"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Luxor, Egypt",
+        "lat": 25.69,
+        "lon": 32.64,
+        "countries": [
+          "Egypt"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Bhutan",
+        "lat": 27.5,
+        "lon": 90.4,
+        "countries": [
+          "Bhutan"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "United States",
+        "lat": 39.8,
+        "lon": -98.6,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "science_and_technology",
+        "place": "Regina, Saskatchewan",
+        "lat": 50.45,
+        "lon": -104.61,
+        "countries": [
+          "Canada"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many years ago did Teti-Nefer live?",
+        "answer": 3500,
+        "prefix": "",
+        "unit": "years",
+        "min": 500,
+        "max": 6000,
+        "why": "Teti-Nefer lived more than 3,500 years ago."
+      },
+      {
+        "story": "world",
+        "q": "How many malaria cases were found in Bhutan in 1994?",
+        "answer": 40000,
+        "prefix": "",
+        "unit": "cases",
+        "min": 1000,
+        "max": 100000,
+        "why": "In 1994, nearly 40,000 malaria cases were found in Bhutan."
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "edition": "junior-explorer",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 6,
+  "blocks": {
+    "lead": {
+      "kicker": "BIG STORY  •  HEALTH",
+      "headline": "Farm Soil Hides a New Germ Fighter",
+      "deck": "Tiny bacteria in Canadian dirt make a chemical that jams the machinery inside the germs that cause TB.",
+      "body": [
+        "Scientists at McMaster University in Canada found a new medicine in a scoop of farm soil. The soil came from a field near Regina, Saskatchewan. Tiny bacteria living in it make the medicine.",
+        "That medicine, saskemycin, is an antibiotic, a drug that kills bacteria. It attacks the germs that cause TB, a lung sickness that is hard to treat.",
+        "How does it work? Inside every germ is a ribosome, a tiny machine that makes proteins. Saskemycin jams the ribosome at a spot today's antibiotics don't use. Most other germs have that spot missing or blocked, so it leaves them alone.",
+        "In lab dishes, it quickly kills TB germs. It has not been tried in people yet. It can also be poisonous, so the team has made a new version it hopes is safer."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW SASKEMYCIN STOPS TB GERMS",
+        "caption": "Lab results only. It has not been tried in people.",
+        "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+        "items": [
+          {
+            "label": "Tiny soil bacteria make saskemycin",
+            "evidence": "Tiny bacteria living in it make the medicine"
+          },
+          {
+            "label": "It jams the ribosome, a germ's protein machine",
+            "evidence": "Saskemycin jams the ribosome at a spot today's antibiotics don't use"
+          },
+          {
+            "label": "In lab dishes, TB germs die",
+            "evidence": "In lab dishes, it quickly kills TB germs"
+          }
+        ]
+      },
+      "why": "A medicine that works in a new way could one day help treat TB.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        },
+        {
+          "outlet": "McMaster Faculty of Health Sciences",
+          "title": "From Saskatchewan soil to McMaster labs",
+          "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+        },
+        {
+          "outlet": "CP24",
+          "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+          "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+        }
+      ]
+    },
+    "science": {
+      "kicker": "SCIENCE  •  ELECTRICITY",
+      "headline": "A Squeezed Material Carries Power With No Waste",
+      "deck": "Three science teams made a material that lets electricity flow perfectly at a temperature close to freezing.",
+      "body": [
+        "In a normal wire, electricity loses some energy as heat. That is why a charger feels warm. In a superconductor, electricity flows with no resistance, so nothing is wasted.",
+        "But most superconductors only work when they are very, very cold. Now three science teams have made one that works at about minus 3 degrees Celsius. That is just colder than freezing water.",
+        "It is made of two metals, lanthanum and scandium, plus hydrogen. Scientists squeeze it between two diamonds with enormous pressure. That is far too much for use outside a lab.",
+        "Some past superconductor claims did not hold up. This time, three teams reported similar results on December 16. But one other study could not make it work."
+      ],
+      "illustration": {
+        "title": "ELECTRICITY WITH NO WASTE",
+        "subtitle": "Pressed between diamonds",
+        "motif": "grid",
+        "caption": "A superconductor lets electricity flow with no resistance. This one works near the freezing point of water, but only under enormous pressure."
+      },
+      "why": "Power lines waste energy as heat. A superconductor that works without deep cold could one day help save it.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A new superconductor works near zero degrees Celsius",
+          "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+        },
+        {
+          "outlet": "Phys.org",
+          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+          "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+        },
+        {
+          "outlet": "Max Planck Institute for Chemistry",
+          "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+          "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "AROUND THE WORLD  •  BHUTAN",
+      "headline": "Bhutan Shuts the Door on Malaria",
+      "deck": "World health experts say a small mountain country has stopped a disease spread by mosquitoes.",
+      "body": [
+        "Bhutan is a small country high in the Himalaya mountains. It sits between India and China. On December 16, the World Health Organization, or WHO, certified Bhutan as malaria-free. Certified means officially checked and approved.",
+        "Malaria is a sickness spread by mosquitoes. A mosquito bite can pass it from one person to another.",
+        "Bhutan once had a lot of it. In 1994, the worst year, Bhutan reported nearly 40,000 malaria cases.",
+        "Bhutan fought it for six decades, or 60 years. Its last locally caught case was in November 2021. Locally caught means caught inside Bhutan, not on a trip.",
+        "To win the certificate, a country must stop malaria spreading inside its borders for at least three years in a row.",
+        "Bhutan also had help from its neighbour. Since 2019, it has worked closely with India to stop malaria crossing their shared border.",
+        "Now Bhutan's job is to keep malaria out. Health workers will watch for cases brought in from other countries and act fast to stop them. Bhutan joins 48 countries and one territory with the certificate, almost as many countries as there are US states."
+      ],
+      "illustration": {
+        "title": "KEEPING MALARIA OUT",
+        "subtitle": "Bhutan, in the Himalaya",
+        "motif": "border",
+        "caption": "Bhutan and India have worked together since 2019 to stop malaria crossing their shared border."
+      },
+      "connect": "Geography: Bhutan is the fourth country in WHO's South-East Asia region to beat malaria. The Maldives, Sri Lanka and Timor-Leste did it first.",
+      "sources": [
+        {
+          "outlet": "World Health Organization",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+        },
+        {
+          "outlet": "UN News",
+          "title": "Bhutan certified malaria-free by WHO",
+          "url": "https://news.un.org/en/story/2026/12/1169011"
+        },
+        {
+          "outlet": "ANI",
+          "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+          "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+        },
+        {
+          "outlet": "GSM Global News",
+          "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+          "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Egypt: Archaeologists found the untouched tomb of Teti-Nefer, a governor who lived more than 3,500 years ago, near Luxor.",
+        "Europe: The European Union fined TikTok 1.91 billion euros, saying its endless scroll of autoplay videos pushes people, especially young people, to use it too much.",
+        "India: India and the European Union signed a trade deal in Brussels on December 16, 19 years after talks began.",
+        "United States: For the first time in 72 years, more people left the country than moved in, new Census numbers show.",
+        "Climate: A new world fund approved its first 83.6 million dollars for five developing countries hurt by climate change."
+      ]
+    },
+    "sports": {
+      "title": "SPORTS CORNER",
+      "body": "Play <b>Ribosome Tag</b> in the yard. One player is saskemycin. Everyone else is a germ factory, with a sock tucked in a back pocket. Most players wear their sock on the left, which is the \"blocked\" side. Only the TB germs wear theirs on the right. Saskemycin may only grab right-side socks, just as the real medicine only fits a spot that TB germs have open. Grabbed? Freeze until the next round. Then swap jobs, so everyone gets a turn to be the medicine.",
+      "sources": [
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Antibiotic",
+          "def": "A medicine that kills bacteria or stops them growing. Today: Saskemycin is a new antibiotic made by bacteria in farm soil."
+        },
+        {
+          "word": "Ribosome",
+          "def": "The tiny machine inside a cell that builds proteins. Today: Saskemycin jams the ribosome inside TB germs."
+        },
+        {
+          "word": "Resistance",
+          "def": "Something that pushes back or slows things down. Today: Electricity flows through a superconductor with no resistance."
+        },
+        {
+          "word": "Certified",
+          "def": "Officially checked and approved. Today: WHO certified Bhutan as malaria-free on December 16."
+        }
+      ]
+    },
+    "challenge": {
+      "title": "BE A SOIL DETECTIVE",
+      "body": [
+        "Ask a grown-up to help you collect a spoonful of soil from a garden, a park or a flowerpot. Put it on a white paper plate. Use a magnifying glass if you have one. Wear gloves, and wash your hands well afterward.",
+        "Look closely. Write down everything you can see: tiny stones, bits of leaf, roots, maybe a small bug. Then draw a picture of your soil.",
+        "Here is the big idea. Millions of living things in that soil are too small to see. The bacteria that make saskemycin were just like that, hiding in a farm field in Canada.",
+        "Next, smell your soil. That earthy smell is partly made by soil bacteria. Compare two kinds of soil, such as a dry one and a damp one. Which smells stronger?",
+        "Bonus, lock and key: build a small \"lock\" from blocks with one gap. Then build three \"keys\". Only one should fit the gap. That is how saskemycin works: it fits one spot that TB germs have open.",
+        "Bonus, feel the heat: rub your hands together fast for ten seconds. Feel them warm up? Rubbing turns energy into heat. Electricity in a normal wire loses some energy as heat in a similar way. A superconductor does not.",
+        "Bonus, map it: find Saskatchewan, in Canada, and Bhutan, between India and China, on a globe or map. Put a sticky note on each. Which one is closer to where you live?",
+        "Bonus, mosquito patrol: with a grown-up, look around outside for still water in buckets, pots or old tyres. Mosquitoes lay their eggs in still water. Tipping it out is one small way people fight malaria."
+      ],
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        },
+        {
+          "outlet": "Science News",
+          "title": "A new superconductor works near zero degrees Celsius",
+          "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "Streptomyces, the soil bacteria that made saskemycin, are a big family of germs. They help give soil its earthy smell after rain, by making a chemical called geosmin. In the 1940s, scientists found streptomycin, one of the earliest medicines that worked against TB, in Streptomyces bacteria too. Saskemycin is a new member of an old team."
+    },
+    "explainer": {
+      "title": "HOW ELECTRICITY FLOWS",
+      "body": [
+        "Electricity is a flow of tiny particles called electrons. In a metal wire, electrons move from one end to the other, like water running through a pipe.",
+        "But the wire is crowded with atoms. As the electrons move, they bump into those atoms. Each bump slows them down and turns some energy into heat. This pushback is called resistance.",
+        "Resistance is sometimes useful. A toaster's wires get hot because of it. But in power lines, it wastes energy that could have lit a lamp.",
+        "A superconductor has no resistance at all. Electrons glide through it without losing energy. Most superconductors only do this when they are very, very cold.",
+        "Superconductors are already used in some hospital scanners called MRI machines. The scanners keep them cold with special liquids. That is why scientists hope for superconductors that work in warmer conditions, like the new one squeezed between two diamonds.",
+        "Wires in your home are made of copper, a metal with low resistance. Plastic covers them, because electricity cannot flow easily through plastic. That keeps the electricity inside the wire.",
+        "Scientists often measure very cold temperatures in kelvins. Zero kelvins is the coldest anything can ever be. Water freezes at about 273 kelvins."
+      ],
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A new superconductor works near zero degrees Celsius",
+          "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "How the new, shorter-tail version of saskemycin, which scientists hope is safer, does in more lab tests.",
+        "More science teams checking the new superconductor, since one study could not get it to work.",
+        "TikTok says it will appeal the EU's fine. Watch what happens next."
+      ]
+    },
+    "quote": {
+      "text": "The next great medicine might be hiding under your shoes.",
+      "by": "The Junior Explorer"
+    }
+  },
+  "sources": [
+    "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb",
+    "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+    "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/",
+    "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/",
+    "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+    "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+    "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+    "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+    "https://news.un.org/en/story/2026/12/1169011",
+    "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/",
+    "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
+    "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/",
+    "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+    "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+    "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Where did scientists find the bacteria that make saskemycin?",
+        "options": [
+          "In the ocean",
+          "In soil from a farm field",
+          "On the Moon"
+        ],
+        "answer": 1,
+        "why": "The bacteria lived in soil from a farm field near Regina, Saskatchewan.",
+        "story": "lead"
+      },
+      {
+        "q": "What part of a TB germ does saskemycin jam?",
+        "options": [
+          "Its tail",
+          "Its shell",
+          "Its ribosome"
+        ],
+        "answer": 2,
+        "why": "It jams the ribosome, the cell's protein-making machine.",
+        "story": "lead"
+      },
+      {
+        "q": "What squeezes the new superconductor?",
+        "options": [
+          "Two diamonds",
+          "Two magnets",
+          "Two bricks"
+        ],
+        "answer": 0,
+        "why": "Scientists squeeze the material between two diamonds.",
+        "story": "science"
+      },
+      {
+        "q": "How does malaria spread?",
+        "options": [
+          "Through mosquito bites",
+          "Through cold air",
+          "Through dirty shoes"
+        ],
+        "answer": 0,
+        "why": "Malaria is a sickness spread by mosquitoes.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "So far, saskemycin has only been tested in a lab, not in people.",
+        "true": true,
+        "why": "All the tests so far happened in a lab.",
+        "story": "lead"
+      },
+      {
+        "claim": "One team reported the new superconductor, and nobody else found it.",
+        "true": false,
+        "why": "Three separate teams reported similar results.",
+        "story": "science"
+      },
+      {
+        "claim": "Bhutan's last locally caught malaria case was in November 2021.",
+        "true": true,
+        "why": "WHO says Bhutan's last locally caught case was in November 2021.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Regina, Saskatchewan",
+        "lat": 50.45,
+        "lon": -104.61,
+        "countries": [
+          "Canada"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Bhutan",
+        "lat": 27.5,
+        "lon": 90.4,
+        "countries": [
+          "Bhutan",
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "About how many malaria cases did Bhutan report in its worst year, 1994?",
+        "answer": 40000,
+        "prefix": "",
+        "unit": "cases",
+        "min": 1000,
+        "max": 100000,
+        "why": "Bhutan reported nearly 40,000 cases in 1994, about as many people as a big sports stadium holds."
+      },
+      {
+        "story": "world",
+        "q": "How many countries have WHO's malaria-free certificate?",
+        "answer": 48,
+        "prefix": "",
+        "unit": "countries",
+        "min": 5,
+        "max": 120,
+        "why": "Bhutan joins 48 countries and one territory with the certificate."
+      }
+    ]
+  }
+}

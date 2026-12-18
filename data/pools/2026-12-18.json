@@ -51,6 +51,11 @@
      {
       "fact": "Russian attacks on Ukraine continued while the swap was under way.",
       "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+     },
+     {
+      "fact": "Background: under the Third Geneva Convention, prisoners of war must at all times be humanely treated, and once active hostilities have ceased they must be released and repatriated without delay.",
+      "source_url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "background": true
      }
     ],
     "numbers": [
@@ -97,6 +102,13 @@
       "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
       "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ICRC",
+      "title": "Prisoners of war: What you need to know",
+      "url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -240,6 +252,21 @@
      {
       "fact": "The certification came after six decades of sustained efforts.",
       "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
      }
     ],
     "numbers": [
@@ -285,6 +312,27 @@
       "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
       "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -611,6 +659,11 @@
      {
       "fact": "The Justice Department says it has already released every document required under the first law, and the bill's sponsors say the release was never complete.",
       "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "Background: a vetoed bill becomes law only if two-thirds of the members voting in each chamber of Congress agree to pass it over the president's objections.",
+      "source_url": "https://www.congress.gov/crs-product/RS22654",
+      "background": true
      }
     ],
     "numbers": [
@@ -663,6 +716,13 @@
       "title": "What is the new Epstein files law?",
       "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Congressional Research Service",
+      "title": "Veto Override Procedure in the House and Senate",
+      "url": "https://www.congress.gov/crs-product/RS22654",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -956,6 +1016,21 @@
      {
       "fact": "The certification came after six decades of sustained efforts.",
       "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
      }
     ],
     "numbers": [
@@ -1001,6 +1076,27 @@
       "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
       "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -1059,6 +1155,11 @@
      {
       "fact": "The Justice Department says it has already released every document required under the first law, and the bill's sponsors say the release was never complete.",
       "source_url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e"
+     },
+     {
+      "fact": "Background: a vetoed bill becomes law only if two-thirds of the members voting in each chamber of Congress agree to pass it over the president's objections.",
+      "source_url": "https://www.congress.gov/crs-product/RS22654",
+      "background": true
      }
     ],
     "numbers": [
@@ -1111,6 +1212,13 @@
       "title": "What is the new Epstein files law?",
       "url": "https://www.kvue.com/article/news/nation-world/what-is-epstein-files-transparency-act-when-will-files-be-released/507-f965d7e1-e6db-4d4c-bc85-81f968363b1e",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "Congressional Research Service",
+      "title": "Veto Override Procedure in the House and Senate",
+      "url": "https://www.congress.gov/crs-product/RS22654",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -1769,6 +1877,16 @@
      {
       "fact": "One of the papers came from the Max Planck Institute for Chemistry in Germany.",
       "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+     },
+     {
+      "fact": "Background: in conventional superconductors, electrons form Cooper pairs bound together by vibrations of the material's atoms; hydrogen's light atoms vibrate at high frequencies, which is why hydrides are studied as high-temperature superconductors.",
+      "source_url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "background": true
+     },
+     {
+      "fact": "Background: hospital MRI scanners use superconducting magnets cooled with liquid helium.",
+      "source_url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "background": true
      }
     ],
     "numbers": [
@@ -1808,6 +1926,20 @@
       "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
       "published": "2026-12-16",
       "primary": true
+     },
+     {
+      "outlet": "Physics Today",
+      "title": "The quest for room-temperature superconductivity in hydrides",
+      "url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Siemens Healthineers",
+      "title": "Helium and MRI technology",
+      "url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "published": "2026-12-18",
+      "primary": false
      }
     ]
    },
@@ -2424,6 +2556,11 @@
      {
       "fact": "Russian attacks on Ukraine continued while the swap was under way.",
       "source_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+     },
+     {
+      "fact": "Background: under the Third Geneva Convention, prisoners of war must at all times be humanely treated, and once active hostilities have ceased they must be released and repatriated without delay.",
+      "source_url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "background": true
      }
     ],
     "numbers": [
@@ -2470,6 +2607,13 @@
       "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
       "published": "2026-12-16",
+      "primary": false
+     },
+     {
+      "outlet": "ICRC",
+      "title": "Prisoners of war: What you need to know",
+      "url": "https://www.icrc.org/en/document/prisoners-war-what-you-need-know",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -2611,6 +2755,16 @@
      {
       "fact": "One of the papers came from the Max Planck Institute for Chemistry in Germany.",
       "source_url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+     },
+     {
+      "fact": "Background: in conventional superconductors, electrons form Cooper pairs bound together by vibrations of the material's atoms; hydrogen's light atoms vibrate at high frequencies, which is why hydrides are studied as high-temperature superconductors.",
+      "source_url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "background": true
+     },
+     {
+      "fact": "Background: hospital MRI scanners use superconducting magnets cooled with liquid helium.",
+      "source_url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "background": true
      }
     ],
     "numbers": [
@@ -2650,6 +2804,20 @@
       "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
       "published": "2026-12-16",
       "primary": true
+     },
+     {
+      "outlet": "Physics Today",
+      "title": "The quest for room-temperature superconductivity in hydrides",
+      "url": "https://physicstoday.aip.org/features/the-quest-for-room-temperature-superconductivity-in-hydrides",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Siemens Healthineers",
+      "title": "Helium and MRI technology",
+      "url": "https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology?stc=wwhc215468",
+      "published": "2026-12-18",
+      "primary": false
      }
     ]
    },
@@ -2775,6 +2943,21 @@
      {
       "fact": "The certification came after six decades of sustained efforts.",
       "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
      }
     ],
     "numbers": [
@@ -2820,6 +3003,27 @@
       "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
       "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
       "primary": false
      }
     ]
@@ -2975,6 +3179,21 @@
      {
       "fact": "The certification came after six decades of sustained efforts.",
       "source_url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+     },
+     {
+      "fact": "Malaria is spread through the bites of infected female Anopheles mosquitoes; the parasite develops inside the mosquito and enters a new person's blood on a later bite.",
+      "source_url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "background": true
+     },
+     {
+      "fact": "Background: smallpox is the only human infectious disease WHO has declared eradicated, in 1980; eradication means reducing a disease to zero worldwide, while elimination applies to one country or area.",
+      "source_url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "background": true
+     },
+     {
+      "fact": "Background: Bhutanese citizens entering India by land or air need no visa, and Indian citizens need no visa to enter Bhutan.",
+      "source_url": "https://indembthimphu.gov.in/pages/NDIz",
+      "background": true
      }
     ],
     "numbers": [
@@ -3020,6 +3239,27 @@
       "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
       "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html",
       "published": "2026-12-17",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "Malaria: questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/malaria",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "WHO",
+      "title": "The only human disease to be eradicated so far",
+      "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+      "published": "2026-12-18",
+      "primary": false
+     },
+     {
+      "outlet": "Embassy of India, Thimphu",
+      "title": "Travel between India and Bhutan",
+      "url": "https://indembthimphu.gov.in/pages/NDIz",
+      "published": "2026-12-18",
       "primary": false
      }
     ]

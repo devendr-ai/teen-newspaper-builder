@@ -1,0 +1,762 @@
+{
+  "edition": "lab-notebook",
+  "date": "2026-12-18",
+  "volume": 1,
+  "issue": 6,
+  "threads": {
+    "world": "russia-ukraine"
+  },
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  PHYSICS",
+      "headline": "Three Labs Find a Superconductor That Works Near Freezing",
+      "deck": "Squeezed between two diamonds, a mix of lanthanum, scandium and hydrogen carries electricity with no resistance at about minus 3C.",
+      "body": [
+        "Electric current normally meets resistance: as it flows through a wire, some of its energy turns into heat and is lost. A superconductor has zero resistance, so current passes through it with no loss at all. But most superconductors must be chilled far below freezing before this happens.",
+        "That requirement has now nearly vanished. In three papers in Nature on 16 December, independent research groups described a compound of lanthanum, scandium and hydrogen that keeps its zero resistance up to about 270 kelvins. That is roughly minus 3 degrees Celsius, close to the temperature at which water freezes.",
+        "The price is pressure. The samples are pressed between two diamonds. One team measured superconductivity between 258 and 267 kelvins once the pressure passed 200 gigapascals. One of the three papers came from the Max Planck Institute for Chemistry in Germany. The previous best was a compound of only lanthanum and hydrogen, at about 250 kelvins, or about minus 23C. The scandium idea came from theory, which predicted it in 2024.",
+        "Replication is the real headline. The hunt for a superconductor that works at room temperature has been marred by high-profile claims that later fell apart. Three groups reaching similar answers on their own is much harder to dismiss than one lab's report. Still, another study did not reach the superconducting state. The crushing pressure also rules out practical use for now."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW THE RESULT WAS TESTED",
+        "caption": "From prediction to published results, as reported on 16 December. One other study did not reach the superconducting state.",
+        "source_url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
+        "items": [
+          {
+            "label": "Theory predicts the scandium idea (2024)",
+            "evidence": "The scandium idea came from theory, which predicted it in 2024"
+          },
+          {
+            "label": "Samples are squeezed between two diamonds",
+            "evidence": "The samples are pressed between two diamonds"
+          },
+          {
+            "label": "One team measures superconductivity at 258 to 267 kelvins",
+            "evidence": "measured superconductivity between 258 and 267 kelvins once the pressure passed 200 gigapascals"
+          },
+          {
+            "label": "Three independent groups report similar results in Nature",
+            "evidence": "In three papers in Nature on 16 December, independent research groups described"
+          }
+        ]
+      },
+      "why": "Superconductors waste no energy as electricity flows, so a step towards everyday temperatures is a big one, and the three-team check shows how science tests a surprising claim.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A new superconductor works near zero degrees Celsius",
+          "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+        },
+        {
+          "outlet": "Phys.org",
+          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+          "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+        },
+        {
+          "outlet": "Max Planck Institute for Chemistry",
+          "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+          "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  RUSSIA AND UKRAINE",
+      "headline": "Two Governments, One Count: 1,002 Prisoners Each Way",
+      "deck": "Moscow and Kyiv gave matching numbers for the biggest exchange of captives since February 2022, carried out at the Ukraine-Belarus border under US supervision.",
+      "body": [
+        "In a war, the two sides rarely agree on facts. This week they agreed on a number. Russia's Defense Ministry said each side had handed over 1,002 service members on 15 and 16 December, which means just over 2,000 people went home in two days. No exchange of captives has been bigger since Russia's full-scale invasion of Ukraine in February 2022.",
+        "Ukraine's own figures add up to the same total. After the first day, President Volodymyr Zelenskyy said 500 'of our defenders' were returning. A day later he said 502 more were back in Ukraine, and each side again released 502. When opposing governments give counts that match, the total is far easier to trust.",
+        "Where and how it happened also matters. The captives crossed at a checkpoint on the frontier between Ukraine and Belarus. The deal itself had been struck in November, at talks in Abu Dhabi that the United States helped to run. US envoys oversaw the handover, with Witkoff and Kushner present at the border, and Zelenskyy thanked Washington for mediating.",
+        "Both governments expect more. Zelenskyy said the exchange will have further stages, and Russia's ambassador to Belarus said another swap is planned before the year ends.",
+        "That progress has limits. Reports call the swap one of the few concrete results of US-led peace efforts, and efforts to end the war have stalled. Even while the prisoners were crossing, Russian attacks on Ukraine continued."
+      ],
+      "illustration": {
+        "title": "A SWAP AT THE BORDER",
+        "subtitle": "15 and 16 December",
+        "motif": "border",
+        "caption": "Each side handed over 1,002 service members at a crossing on the Ukraine-Belarus border."
+      },
+      "connect": "History: Russia launched its full-scale invasion of Ukraine in February 2022, and no swap since then has been bigger. Geography: the handover happened on the Ukraine-Belarus border, while the deal behind it was agreed at talks in Abu Dhabi.",
+      "sources": [
+        {
+          "outlet": "The Washington Times (AP)",
+          "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+        }
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  APP DESIGN",
+      "headline": "EU Fines TikTok 1.91 Billion Euros Over Design Built to Keep You Scrolling",
+      "deck": "Regulators say infinite scroll and autoplay push young people into compulsive use. TikTok says the law has no category of 'addictive design' and will appeal.",
+      "body": [
+        "On TikTok, nobody has to choose what to watch next. Videos start playing on their own, a fresh one is always waiting below, and an algorithm, a set of computer rules, picks each clip for the person holding the phone. Because the feed has no bottom, there is no natural point at which to stop. The European Commission has now decided that this way of building an app breaks European Union law.",
+        "The Commission fined TikTok 1.91 billion euros, about 2 billion US dollars, for breaching the EU's Digital Services Act. That is the largest penalty issued under the act so far, and it comes with orders to change the app itself.",
+        "The case is built on risk rather than on any single video. The Commission found that TikTok failed to assess and reduce the risks of its addictive design, which it said harms users' physical and mental well-being. In its view, the design encourages compulsive use, especially among minors and vulnerable adults. It singled out the app's infinite scroll of auto-playing videos targeted at each user by an algorithm.",
+        "TikTok, which is owned by ByteDance, now has to change the app. It has until the end of May 2027 to send the Commission a plan to fix the breaches, or it will face further penalty payments.",
+        "The company rejects the decision. TikTok said it strongly disagrees and will appeal to the EU courts. It has argued that the Digital Services Act contains no category of 'addictive design', so in its view the law does not cover what it is being fined for.",
+        "That argument is part of a wider debate. In July, the Commission made preliminary findings that the design of Instagram and Facebook, including infinite scroll and autoplay, also breaks the law. EU lawmakers are discussing two proposals that would deal with addictive design directly: the EU KIDS Act and the Digital Fairness Act."
+      ],
+      "visual": {
+        "type": "positions",
+        "title": "TWO VIEWS OF THE SAME APP",
+        "caption": "The European Commission's finding and TikTok's reply, as reported. TikTok will appeal to the EU courts.",
+        "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "items": [
+          {
+            "label": "Commission: the design encourages compulsive use",
+            "evidence": "the design encourages compulsive use, especially among minors and vulnerable adults"
+          },
+          {
+            "label": "TikTok: the law has no 'addictive design' category",
+            "evidence": "the Digital Services Act contains no category of 'addictive design'"
+          }
+        ]
+      },
+      "why": "Many young people spend hours on apps built around endless feeds. This case tests whether regulators can treat the design of an app, and not just what it shows, as a risk to the people using it. The EU courts will decide whether that reading of the law holds.",
+      "sources": [
+        {
+          "outlet": "European Commission",
+          "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+        },
+        {
+          "outlet": "Tech Policy Press",
+          "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+          "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+        },
+        {
+          "outlet": "Stock Analysis",
+          "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+          "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+        },
+        {
+          "outlet": "Engadget",
+          "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+          "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+        }
+      ]
+    },
+    "climate_and_environment": {
+      "kicker": "CLIMATE & ENVIRONMENT  •  CLIMATE MONEY",
+      "headline": "A Fund for Climate Damage Approves Its First $83.6 Million",
+      "deck": "Five developing countries will share the first payouts from the world's new loss and damage fund. Campaigners say the sum is under 3% of what has been requested, and none of it has yet been paid.",
+      "body": [
+        "Climate change does not hit every country equally. Poorer countries that did least to cause it are often hit hardest by its storms, floods and droughts. To help them recover, the world set up a dedicated fund for climate-related loss and damage. On 17 December, that fund approved its first money.",
+        "The first tranche, or portion, is $83.6 million, shared among five developing countries. That sounds large until it is set against the need. Campaigners say it covers under 3% of what has been requested, which means that for every $100 asked for, less than $3 has been approved. The money has also not yet been paid. Approval is only the first step: until the money is paid, none of it reaches the five countries.",
+        "The decision came after a disappointing round of UN climate talks. COP31, the UN climate meeting held in Antalya in November, ended without an overarching agreement on fossil fuels. Climate diplomacy went on elsewhere, too: countries met for a rare UN water conference in Abu Dhabi.",
+        "Money also shapes what countries can promise. The Democratic Republic of the Congo has pledged to cut its emissions by 21% by 2035, Carbon Brief reported, and part of that pledge depends on climate finance from developed countries. In other words, some of the cuts will only happen if richer countries pay towards them.",
+        "Satellites, meanwhile, keep recording damage as it happens. Satellite fire counts showed that the Brazilian Amazon had its worst November for fire 'hotspots' since 2004, Carbon Brief reported. These hotspots are counted by satellites, so the figure is a measurement made from space rather than an estimate from the ground. The rainforest stores huge amounts of carbon and is home to countless species, so more fires release more carbon and damage the forest."
+      ],
+      "illustration": {
+        "title": "LOSS AND DAMAGE FUND",
+        "subtitle": "First payouts approved",
+        "motif": "flood",
+        "caption": "$83.6 million for five developing countries, under 3% of what has been requested, campaigners say."
+      },
+      "why": "The countries hit hardest by climate change often did least to cause it. This fund is meant to help them recover, so how much money it approves, and how fast it is paid, decides how much help actually arrives.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "New climate fund approves first tranche of $84m for five countries",
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+        },
+        {
+          "outlet": "Carbon Brief",
+          "title": "Cropped 16 December 2026: Amazon fire 'hotspots'",
+          "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+        },
+        {
+          "outlet": "Carbon Brief",
+          "title": "Cropped 16 December 2026: Amazon fire 'hotspots'",
+          "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+        }
+      ]
+    },
+    "health": {
+      "kicker": "HEALTH  •  ANTIBIOTICS",
+      "headline": "A Handful of Farm Soil Yields a New Weapon Against TB",
+      "deck": "Saskemycin strikes the cell's protein-making machine at a spot no existing antibiotic uses. In lab dishes it kills TB bacteria while sparing most gut microbes, but it is still far from use in people.",
+      "body": [
+        "Tuberculosis (TB) is hard to treat, and some strains of the bacteria that cause it resist today's drugs. That makes every new kind of antibiotic worth a close look. On 16 December, researchers at McMaster University in Canada, in a team led by Gerry Wright, reported one in the journal Nature.",
+        "The new antibiotic came from the ground. It is a natural product made by Streptomyces bacteria found in soil from a farm field near Regina, Saskatchewan. The team named it saskemycin, after the province where the soil was collected.",
+        "In lab dishes, saskemycin is fast and powerful. It kills TB-causing bacteria quickly and at vanishingly small concentrations. McMaster's own announcement put it vividly: the drug 'just has to look at mycobacteria and they die'. Just as important, it leaves most gut microbes untouched, which matters because many antibiotics also harm the helpful bacteria that live inside us.",
+        "The explanation lies in where the drug strikes. Saskemycin acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics do not use. In most bacteria other than mycobacteria, the group that TB belongs to, that site is missing or blocked, so the drug has nothing to grip. That is why it targets TB and its relatives and passes most other bacteria by.",
+        "A drug that works in a new way could help patients one day. Researchers say saskemycin could shorten TB treatment and potentially thwart antibiotic resistance, because it attacks bacteria in a way that existing drugs do not.",
+        "Before any of that, there is a serious hurdle. The researchers first need to tame the antibiotic's toxicity. The team has made a version with a shorter tail that they hope will be safer. The results so far come from lab work, not from trials in people."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW SASKEMYCIN PICKS ITS TARGET",
+        "caption": "The mechanism the McMaster team reported. All results so far come from lab work, not from trials in people.",
+        "source_url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/",
+        "items": [
+          {
+            "label": "Soil bacteria called Streptomyces make the antibiotic",
+            "evidence": "made by Streptomyces bacteria found in soil from a farm field near Regina, Saskatchewan"
+          },
+          {
+            "label": "It grips the ribosome at a site existing antibiotics do not use",
+            "evidence": "Saskemycin acts on the ribosome, the cell's protein-making machine, at a site that existing antibiotics do not use"
+          },
+          {
+            "label": "Most other bacteria lack that site, so TB bacteria are hit",
+            "evidence": "that site is missing or blocked, so the drug has nothing to grip"
+          }
+        ]
+      },
+      "why": "TB is hard to treat and some strains resist today's drugs. An antibiotic that attacks bacteria in a new way, and spares the gut's helpful microbes, could one day shorten treatment, but only if its toxicity can be tamed and it passes trials in people.",
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A lucky soil sample yields a potent new antibiotic against TB",
+          "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+        },
+        {
+          "outlet": "McMaster University",
+          "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+          "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+        },
+        {
+          "outlet": "McMaster Faculty of Health Sciences",
+          "title": "From Saskatchewan soil to McMaster labs",
+          "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+        },
+        {
+          "outlet": "CP24",
+          "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+          "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+        }
+      ]
+    },
+    "history_and_geography": {
+      "kicker": "HISTORY & GEOGRAPHY  •  POPULATION",
+      "headline": "For the First Time Since 1954, the US Lost People to Migration",
+      "deck": "Census Bureau estimates show 28,344 more departures than arrivals between mid-2025 and mid-2026, and population growth fell to about 0.15%.",
+      "body": [
+        "Demographers, the scientists who study populations, track two flows. One is natural change: births minus deaths. The other is migration: people arriving minus people leaving, a balance known as net migration. When the second number turns negative, a country is losing people across its borders.",
+        "That is what the latest Census Bureau figures, released on 17 December, show for the United States. Between mid-2025 and mid-2026, departures outnumbered arrivals by 28,344. According to Eric Jensen, a senior research scientist at the Census Bureau, the country had not recorded negative net migration since 1954, which makes this the first such loss in 72 years.",
+        "The swing is clearest when the two years are set side by side. In the earlier year, the US had a net gain of 1.3 million immigrants, and its population grew by 0.52%. In the latest year, with migration in the red, growth slowed to only about 0.15%.",
+        "What changed? Jensen connected the trend to President Trump's immigration crackdown. In his account, the crackdown has driven up deportations and deterred would-be immigrants from coming at all.",
+        "The pattern also shows up on the map. In 2026, seventeen states and the District of Columbia lost population. No year since 1945 has seen so many states decline."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "US POPULATION GROWTH, TWO YEARS",
+        "unit": "% growth in a year",
+        "caption": "Census Bureau estimates. The earlier year had a net gain of 1.3 million immigrants; the latest year had a net migration loss.",
+        "source_url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says",
+        "items": [
+          {
+            "label": "Earlier year",
+            "value": 0.52,
+            "evidence": "its population grew by 0.52%"
+          },
+          {
+            "label": "Mid-2025 to mid-2026",
+            "value": 0.15,
+            "evidence": "growth slowed to only about 0.15%"
+          }
+        ]
+      },
+      "why": "Migration has shaped the population of the United States throughout its history. A year in which more people leave than arrive is something the country last recorded in 1954, and it changes how fast the population grows and where people live.",
+      "analyst": "The growth figure combines births, deaths and migration. Which of those numbers would you need to see to know how much of the slowdown came from migration alone? Would you want separate counts of people arriving and people leaving, and why? Why might some states shrink while the country as a whole still grows?",
+      "sources": [
+        {
+          "outlet": "U.S. News & World Report (Reuters)",
+          "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+        },
+        {
+          "outlet": "GMA News (Reuters)",
+          "title": "More people left US than entered for first time in 72 years — Census Bureau",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "India: On 16 December in Brussels, India and the European Union signed their free trade agreement, 19 years after talks began; India says 99.5% of its exports to the EU will get preferential access.",
+        "Bhutan: On 16 December the World Health Organization certified the Himalayan country malaria-free; it had nearly 40,000 cases at the 1994 peak and none caught locally since November 2021.",
+        "Egypt: Archaeologists found the untouched tomb of Teti-Nefer, a local governor who lived more than 3,500 years ago, near Queen Hatshepsut's temple in Luxor, with his coffin and four canopic jars inside.",
+        "Europe: On 17 December the EU adopted its 22nd package of sanctions on Russia, adding 74 more 'shadow fleet' tankers and bringing that list to 735 ships."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Superconductor",
+          "def": "A material that carries electricity with no resistance, so no energy is lost as it flows. Today: a mix of lanthanum, scandium and hydrogen became a superconductor at about minus 3C."
+        },
+        {
+          "word": "Ribosome",
+          "def": "The machine inside every cell that builds proteins. Today: the new TB antibiotic saskemycin acts on the ribosome at a site no existing antibiotic uses."
+        },
+        {
+          "word": "Net migration",
+          "def": "The number of people who move into a country minus the number who leave it. Today: US net migration was negative for the first time since 1954."
+        },
+        {
+          "word": "Tranche",
+          "def": "One portion of a larger sum of money, paid or approved in stages. Today: the loss and damage fund approved a first tranche of $83.6 million."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "The kelvin scale starts at absolute zero, the coldest temperature possible, so 0 kelvins is about minus 273 degrees Celsius."
+    },
+    "explainer": {
+      "title": "Why one result is never enough",
+      "body": [
+        "A single experiment can go wrong in ways its own scientists cannot see: a faulty instrument, a contaminated sample, or a reading that fits what the team hoped to find. That is why scientists value reproducibility, the idea that other people following the same method should get the same result.",
+        "Independent teams are the strongest test, because they use their own equipment and make their own mistakes. When three separate groups report similar results, as with the new superconductor, a shared error becomes much less likely. A failed attempt elsewhere is part of the process too: it tells scientists which details still need checking.",
+        "Journals such as Nature add another check, called peer review: before a paper is published, other experts read it and question its methods and conclusions. Peer review cannot repeat an experiment, though. That is why a result earns real trust only when other labs, working on their own, see the same thing."
+      ],
+      "sources": [
+        {
+          "outlet": "Science News",
+          "title": "A new superconductor works near zero degrees Celsius",
+          "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+        }
+      ]
+    },
+    "quiz": {
+      "title": "Five questions on this issue",
+      "body": [
+        "<b>1.</b> At about what temperature does the new lanthanum, scandium and hydrogen material superconduct?",
+        "(a) Minus 23C  (b) Minus 3C  (c) Plus 30C",
+        "<b>2.</b> Saskemycin, the new antibiotic from Saskatchewan soil, kills TB bacteria in lab dishes. Where does it act inside a bacterial cell?",
+        "(a) The ribosome  (b) The cell wall  (c) The nucleus",
+        "<b>3.</b> How many prisoners did each side hand over in the Russia-Ukraine swap?",
+        "(a) 500  (b) 1,002  (c) 2,000",
+        "<b>4.</b> How much did the European Commission fine TikTok?",
+        "(a) 19.1 million euros  (b) 191 million euros  (c) 1.91 billion euros",
+        "<b>5.</b> From mid-2025 to mid-2026, more people left the US than arrived. When did the US last have negative net migration before this?",
+        "(a) 1945  (b) 1954  (c) 2004",
+        "<b>Answers.</b> 1 (b): Minus 3C, or about 270 kelvins, close to the freezing point of water. 2 (a): The ribosome, the cell's protein-making machine, at a site no existing antibiotic uses. 3 (b): 1,002, so just over 2,000 people went home in two days. 4 (c): 1.91 billion euros, about 2 billion US dollars, the largest penalty under the Digital Services Act so far. 5 (b): 1954, which makes this the first net migration loss in 72 years."
+      ],
+      "sources": []
+    },
+    "discussion": {
+      "title": "Questions worth arguing about",
+      "body": [
+        "Three independent groups found that the new superconductor works near freezing, but another study could not reach the superconducting state. How much agreement should scientists need before they accept a surprising result? Does one failed attempt weaken the claim, or does it show which details still need checking? What would you want to know about that study?",
+        "The European Commission says TikTok's infinite scroll and autoplay encourage compulsive use, while TikTok says the law has no category of 'addictive design'. Should laws judge apps by how they are designed, or only by what they show? Who should decide what counts as 'addictive', and what evidence should they need?",
+        "The loss and damage fund's first payouts, $83.6 million for five countries, cover under 3% of what has been requested, campaigners say. Who should pay for damage caused by climate change, and how should the money be shared? Should help depend on how much a country did to cause the problem?"
+      ],
+      "sources": []
+    },
+    "quote": {
+      "text": "A claim becomes evidence when someone else can repeat it.",
+      "by": "The Editor"
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Science News",
+      "title": "A new superconductor works near zero degrees Celsius",
+      "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius"
+    },
+    {
+      "outlet": "Phys.org",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+    },
+    {
+      "outlet": "Max Planck Institute for Chemistry",
+      "title": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+    },
+    {
+      "outlet": "The Washington Times (AP)",
+      "title": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by U.S. envoys",
+      "url": "https://www.washingtontimes.com/news/2026/dec/16/ukraine-russia-swap-502-prisoners-side-deal-overseen-us-envoys/"
+    },
+    {
+      "outlet": "NPR",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border",
+      "url": "https://www.cbsnews.com/news/russia-ukraine-prisoner-exchange-belarus-border-us-mediated/"
+    },
+    {
+      "outlet": "ABC News (Australia)",
+      "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin's 2022 invasion",
+      "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "outlet": "European Commission",
+      "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+    },
+    {
+      "outlet": "CNBC",
+      "title": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
+    },
+    {
+      "outlet": "Tech Policy Press",
+      "title": "EU TikTok Fine Raises Questions About Regulation of Addictive Design",
+      "url": "https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/"
+    },
+    {
+      "outlet": "Stock Analysis",
+      "title": "EU fines TikTok €1.91B over addictive design and orders end to infinite scroll",
+      "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/"
+    },
+    {
+      "outlet": "Engadget",
+      "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
+      "url": "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/"
+    },
+    {
+      "outlet": "Al Jazeera",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"
+    },
+    {
+      "outlet": "Carbon Brief",
+      "title": "Cropped 16 December 2026: Amazon fire 'hotspots'",
+      "url": "https://www.carbonbrief.org/cropped-16-december-2026-amazon-fire-hotspots-drc-climate-pledge-chocolate-grinch"
+    },
+    {
+      "outlet": "Science News",
+      "title": "A lucky soil sample yields a potent new antibiotic against TB",
+      "url": "https://www.sciencenews.org/article/soil-potent-antibiotic-tuberculosis-tb"
+    },
+    {
+      "outlet": "McMaster University",
+      "title": "New TB antibiotic 'just has to look at mycobacteria and they die'",
+      "url": "https://news.mcmaster.ca/tb-antibiotic-saskemycin-just-has-to-look-at-mycobacteria-and-they-die/"
+    },
+    {
+      "outlet": "McMaster Faculty of Health Sciences",
+      "title": "From Saskatchewan soil to McMaster labs",
+      "url": "https://healthsci.mcmaster.ca/from-saskatchewan-soil-to-mcmaster-labs-researchers-discover-a-first-of-its-kind-antibiotic-that-takes-aim-against-drug-resistant-tuberculosis-and-potentially-much-more/"
+    },
+    {
+      "outlet": "CP24",
+      "title": "Saskatchewan soil home to new antibiotic that can target diseases",
+      "url": "https://www.cp24.com/news/canada/2026/12/17/mcmaster-researchers-find-antibiotic-in-sask-soil-that-can-target-infectious-diseases/"
+    },
+    {
+      "outlet": "U.S. News & World Report (Reuters)",
+      "title": "US Records First Net Migration Loss in More Than 70 Years, Census Bureau Says",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says"
+    },
+    {
+      "outlet": "GMA News (Reuters)",
+      "title": "More people left US than entered for first time in 72 years — Census Bureau",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013027/us-records-first-net-migration-loss-in-more-than-70-years-census-bureau-says/story/"
+    },
+    {
+      "outlet": "The Wire",
+      "title": "India, EU Sign Free Trade Deal",
+      "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal"
+    },
+    {
+      "outlet": "ANI",
+      "title": "PM Modi begins Brussels visit as India aims to strengthen Strategic Partnership with EU",
+      "url": "https://www.aninews.in/news/world/europe/pm-modi-begins-brussels-visit-as-india-aims-to-strengthen-strategic-partnership-with-eu20261216141901/"
+    },
+    {
+      "outlet": "ANI",
+      "title": "Signing of historic India-EU FTA: MEA highlights packed schedule for PM Modi in Brussels",
+      "url": "https://www.aninews.in/news/world/europe/signing-of-historic-india-eu-fta-mea-highlights-packed-schedule-for-pm-modi-in-brussels20261216192213/"
+    },
+    {
+      "outlet": "Deccan Chronicle",
+      "title": "PM Modi Arrives in Brussels to Seal India-EU Free Trade Pact",
+      "url": "https://www.deccanchronicle.com/news/current-affairs/pm-modi-arrives-in-brussels-to-seal-india-eu-free-trade-pact-2014471"
+    },
+    {
+      "outlet": "World Health Organization",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+    },
+    {
+      "outlet": "UN News",
+      "title": "Bhutan certified malaria-free by WHO",
+      "url": "https://news.un.org/en/story/2026/12/1169011"
+    },
+    {
+      "outlet": "ANI",
+      "title": "WHO certifies Bhutan as malaria-free after six decades of sustained efforts",
+      "url": "https://www.aninews.in/news/world/asia/who-certifies-bhutan-as-malaria-free-after-six-decades-of-sustained-efforts20261216195457/"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "WHO Certifies Bhutan Malaria-Free: From Nearly 40,000 Cases in 1994 to No Indigenous Case Since November 2021",
+      "url": "https://gsmglobalnews.com/article/d20261217-bfrc11.html"
+    },
+    {
+      "outlet": "3News",
+      "title": "Egypt unveils intact 3,500-year-old tomb of governor Teti Nefer in Luxor",
+      "url": "https://3news.com/news/world/egypt-luxor-3500-year-old-tomb"
+    },
+    {
+      "outlet": "Archaeology Wiki",
+      "title": "Intact tomb of a 17th Dynasty official discovered",
+      "url": "https://www.archaeology.wiki/blog/2026/12/14/intact-tomb-of-a-17th-dynasty-official-discovered/"
+    },
+    {
+      "outlet": "The Archaeologist",
+      "title": "Tomb of Teti-Nefer: Intact 17th Dynasty Burial Found in Luxor",
+      "url": "https://www.thearchaeologist.org/blog/teti-nefer-tomb-luxor-17th-dynasty"
+    },
+    {
+      "outlet": "The Moscow Times",
+      "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+      "url": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551"
+    },
+    {
+      "outlet": "Eunews",
+      "title": "EU Council formally approves 22nd sanctions package against Moscow",
+      "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+    },
+    {
+      "outlet": "GSM Global News",
+      "title": "EU Council Formally Adopts 22nd Russia Sanctions Package With 163 New Listings and Shadow-Fleet List at 735",
+      "url": "https://gsmglobalnews.com/article/d20261217-eusanctions22.html"
+    },
+    {
+      "outlet": "Interfax-Ukraine",
+      "title": "EU formally adopts 22nd sanctions package against Russia",
+      "url": "https://en.interfax.com.ua/news/general/1253876.html"
+    }
+  ],
+  "play": {
+    "analyst": {
+      "domino": null,
+      "call": null
+    },
+    "quiz": [
+      {
+        "q": "Why does a superconductor waste no energy as electricity flows?",
+        "options": [
+          "It is made of diamond",
+          "It has no resistance",
+          "It is always kept warm"
+        ],
+        "answer": 1,
+        "why": "A superconductor carries electricity with no resistance at all.",
+        "story": "lead"
+      },
+      {
+        "q": "What did the researchers squeeze the new material between?",
+        "options": [
+          "Two steel plates",
+          "Two magnets",
+          "Two diamonds"
+        ],
+        "answer": 2,
+        "why": "The samples were pressed between two diamonds at enormous pressure.",
+        "story": "lead"
+      },
+      {
+        "q": "Where was the soil that gave the new TB antibiotic found?",
+        "options": [
+          "A farm field near Regina, Saskatchewan",
+          "A beach in Ontario",
+          "A forest in Bhutan"
+        ],
+        "answer": 0,
+        "why": "Saskemycin is made by bacteria in soil from a farm field near Regina.",
+        "story": "health"
+      },
+      {
+        "q": "Which TikTok feature did the European Commission single out?",
+        "options": [
+          "Its music library",
+          "Infinite scroll of auto-playing videos",
+          "Its age limit"
+        ],
+        "answer": 1,
+        "why": "The Commission singled out the infinite scroll of auto-playing videos picked by an algorithm.",
+        "story": "science_and_technology"
+      },
+      {
+        "q": "What did US population growth fall to from mid-2025 to mid-2026?",
+        "options": [
+          "About 0.15%",
+          "About 0.52%",
+          "About 1.3%"
+        ],
+        "answer": 0,
+        "why": "Growth was only about 0.15%, down from 0.52% the year before.",
+        "story": "history_and_geography"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Three independent teams reported the new superconductor in the journal Nature.",
+        "true": true,
+        "why": "The paper says three independent teams reported similar results on 16 December.",
+        "story": "lead"
+      },
+      {
+        "claim": "The Russia-Ukraine prisoner swap took place at the Ukraine-Poland border.",
+        "true": false,
+        "why": "The handover took place at a crossing on the Ukraine-Belarus border.",
+        "story": "world"
+      },
+      {
+        "claim": "Saskemycin has already been tested in people.",
+        "true": false,
+        "why": "The results so far come from lab work, not trials in people.",
+        "story": "health"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Mainz",
+        "lat": 49.99,
+        "lon": 8.25,
+        "countries": [
+          "Germany"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Ukraine-Belarus border",
+        "lat": 51.5,
+        "lon": 30.0,
+        "countries": [
+          "Ukraine",
+          "Russia",
+          "Belarus"
+        ]
+      },
+      {
+        "story": "health",
+        "place": "Regina, Saskatchewan",
+        "lat": 50.45,
+        "lon": -104.61,
+        "countries": [
+          "Canada"
+        ]
+      },
+      {
+        "story": "history_and_geography",
+        "place": "United States",
+        "lat": 39.8,
+        "lon": -98.6,
+        "countries": [
+          "United States"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "Up to what temperature, in kelvins, does the new material superconduct?",
+        "answer": 270,
+        "prefix": "",
+        "unit": "kelvins",
+        "min": 50,
+        "max": 400,
+        "why": "About 270 kelvins is about minus 3 degrees Celsius, close to the freezing point of water."
+      },
+      {
+        "story": "world",
+        "q": "How many prisoners did each side hand over in the Russia-Ukraine swap?",
+        "answer": 1002,
+        "prefix": "",
+        "unit": "prisoners",
+        "min": 100,
+        "max": 5000,
+        "why": "Each side handed over 1,002 service members, so just over 2,000 people went home."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "A Material That Carries Power With No Waste",
+        "body": [
+          "Most wires waste a little electricity as heat. A superconductor wastes none. But most superconductors only work when they are very, very cold.",
+          "On 16 December, three teams of scientists shared a new result. A mix of three things, lanthanum, scandium and hydrogen, worked as a superconductor at about minus 3 degrees Celsius. That is close to the temperature at which water freezes.",
+          "There is a catch. The scientists had to squeeze the material between two diamonds, very hard. So it cannot be used in everyday things yet.",
+          "Why do three teams matter? In the past, some big claims about superconductors turned out to be wrong. When separate teams get the same result, it is easier to trust."
+        ]
+      },
+      "world": {
+        "headline": "Russia and Ukraine Swap Prisoners",
+        "body": [
+          "Russia and Ukraine are at war. On 15 and 16 December, they swapped prisoners. Each side handed over 1,002 people, so just over 2,000 went home.",
+          "It was the biggest swap since Russia's full invasion of Ukraine in 2022. It happened at the border between Ukraine and Belarus. Helpers from the US watched over it.",
+          "Ukraine's president says more swaps will come. But the fighting goes on, and talks to end the war are stuck."
+        ]
+      },
+      "climate_and_environment": {
+        "headline": "A Climate Fund Makes Its First Payouts",
+        "body": [
+          "Climate change brings storms, floods and droughts. Poorer countries are often hit hardest, even though they did least to cause it.",
+          "A new world fund is meant to help them recover. On 17 December, it approved its first money: $83.6 million for five countries.",
+          "Campaigners say that is under 3% of what countries asked for. The money has not been paid yet.",
+          "Satellites also showed that Brazil's Amazon forest had its worst November for fires since 2004."
+        ]
+      },
+      "health": {
+        "headline": "A New Germ Fighter From Farm Soil",
+        "body": [
+          "Scientists in Canada found a new antibiotic, a medicine that kills germs. Tiny living things in soil from a farm near Regina make it. It is called saskemycin.",
+          "In lab dishes, it quickly kills the germs that cause TB, a serious illness. It leaves most of the helpful germs in our gut alone.",
+          "It works by grabbing a part of the germ that builds proteins. Most other germs do not have that spot open, so the medicine skips them.",
+          "It is not ready for people yet. It can be harmful, so scientists are making a safer version."
+        ]
+      },
+      "science_and_technology": {
+        "headline": "EU Fines TikTok Over Its Endless Feed",
+        "body": [
+          "On TikTok, videos start by themselves. When you swipe, a new one is waiting. A computer program picks each clip for you.",
+          "The European Commission says this design breaks a European Union law. It fined TikTok 1.91 billion euros. That is about 2 billion US dollars.",
+          "The Commission says the design makes people keep watching when they don't mean to, especially young people. It says this can harm their bodies and minds.",
+          "TikTok disagrees. It says the law has no category for 'addictive design', and it will ask EU courts to overturn the fine. It must send a plan to fix the app by the end of May 2027."
+        ]
+      },
+      "history_and_geography": {
+        "headline": "More People Left the US Than Moved In",
+        "body": [
+          "Every year, some people move to the United States and some people leave. Usually more arrive than leave.",
+          "New numbers show that from mid-2025 to mid-2026, it went the other way. 28,344 more people left than arrived. That last happened in 1954.",
+          "The US population still grew, but only by about 0.15%. The year before, it grew by 0.52%.",
+          "A government expert linked the change to President Trump's crackdown on immigration. Seventeen states lost people in 2026."
+        ]
+      }
+    }
+  }
+}
