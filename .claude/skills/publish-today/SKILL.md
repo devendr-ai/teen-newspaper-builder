@@ -27,7 +27,7 @@ The run pays for every token it reads and writes, every night. Keep it lean:
   pool into each brief. Use at most one helper per paper and none for the poster.
 - **Reruns:** run `ygc check` once per draft, fix everything it reports in one pass, then check
   again. Don't re-read files you have already read in this run.
-- **Rewrites:** if a column is still short, or a story still overlaps another paper, after **one**
+- **Rewrites:** if a story still overlaps another paper after **one**
   rewrite, swap in a different, better-covered pool story for that slot instead of rewriting a
   third time. If the paper still fails after that, skip it and report why.
 
@@ -210,13 +210,11 @@ For each paper in `ygc due`, one at a time:
    (an easier version of each story, using only that story's facts), and, for
    The Breakfast Table, `brief` (the car-ride brief: a three-minute script for
    two hosts, Maya and Sam, using only this issue's facts; the website turns it
-   into audio). **Fill the page:** from 29 October 2026 `check` fails a story column that ends more
-   than 6 lines short, and says how many words of room are left. Fill it with more sourced detail
-   from the pool; if the pool runs out, research that story further and add the new facts and
-   sources to the pool first. If a story still can't fill its column, swap in a better-covered story
-   for that slot; a short column is a reason to change the story, never to skip the paper or the day.
-   Never pad with invented colour or repeated points. Open the page PNGs
-   in `build/` and look at them: no page should end in a large white gap.
+   into audio). **Short columns are fine:** `check` notes a story column that ends more than 4 lines
+   short, but never fails it. Use the room for more sourced detail from the pool if it has some;
+   otherwise leave the space or move a better-covered story into that slot. Never research extra
+   facts, write background from memory or repeat points just to fill space.
+   Open the page PNGs in `build/` and look at them for overflow or a broken layout.
 5. Fact-check before calling it done: reread every figure, name, place, date
    and claim against the pool entry it came from, and remove anything the
    pool doesn't support. For enriched claims, also check their evidence passages and
