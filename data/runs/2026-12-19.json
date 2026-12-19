@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-19",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {"status": "passed", "reason": "due", "poster": null},
+  "junior-daily": {"status": "passed", "reason": "due", "poster": null}
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 1,
+  "stories": [
+   {"headline": "Trump says US troops could leave South Korea unless it cuts its trade surplus and pays more", "status": "no_new_details",
+    "source_urls": ["https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs", "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"]}
+  ],
+  "note": "both primary pages were already read in full during research"
+ }
+}
