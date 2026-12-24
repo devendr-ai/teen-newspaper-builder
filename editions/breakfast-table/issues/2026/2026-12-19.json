@@ -1,0 +1,476 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-19",
+  "volume": 1,
+  "issue": 34,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  WEATHER",
+      "headline": "Storm Diane Brings Red Warnings and Giant Waves to Europe's Coast",
+      "deck": "Families near the Atlantic in Spain and Portugal are told to take care this weekend.",
+      "body": [
+        "A big storm called Diane is spinning over the Atlantic Ocean this weekend. It is an area of low pressure, a patch of air that pulls in wind and rain.",
+        "It is heading for Europe's coasts, and Spain and Portugal have issued red warnings, their highest level. Spain's weather service said waves could reach 8 to 12 metres, with very strong gusts of wind and heavy rain.",
+        "Portugal's warning is even bigger: waves of up to 18 metres on its west coast. Its alert may last until late on Sunday, and the most dangerous hours will be at night and early morning.",
+        "All of this is still a forecast, a careful guess about the weather. Warnings like these give families time to get ready, and to stay away from the sea."
+      ],
+      "map": {
+        "title": "Where Storm Diane is heading",
+        "label_top": "ATLANTIC OCEAN",
+        "label_bottom": "SPAIN AND PORTUGAL",
+        "footnote": "Red warnings cover parts of the coasts of Spain and Portugal.",
+        "caption": "Galicia, France's Atlantic coast and Ireland are expected to be hit hardest.",
+        "countries": [
+          "Spain",
+          "Portugal",
+          "France",
+          "Ireland"
+        ]
+      },
+      "why": "A red warning is the clearest way a weather service can say: take this storm seriously and stay safe.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Storm Diane batters western Europe as Spain braces for 12-metre waves",
+          "url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Storm Diane puts Portuguese west coast on red alert, waves up to 18m",
+          "url": "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  SOUTH KOREA",
+      "headline": "Trump Says US Soldiers Could Leave South Korea",
+      "deck": "He wants South Korea to narrow its trade gap and pay more for US troops.",
+      "body": [
+        "America buys far more from South Korea than it sells there. That gap, called a trade deficit, reached about $81.7 billion in the first ten months of 2026, up from $56.5 billion in all of 2025. Officials said much of the rise came from computer chips.",
+        "On Friday, President Trump met South Korea's President Lee Jae-myung in Florida. Trump said the 28,500 US troops based there could leave unless South Korea shrinks the gap and pays more for them.",
+        "A senior South Korean official said Trump meant trade, not safety. For now, nothing has changed: no troops are leaving, and the two leaders agreed to keep talking.",
+        "Lee said his country would defend itself. Trump also said he plans to meet North Korea's leader, Kim Jong Un, sometime next year."
+      ],
+      "chart": {
+        "title": "America's trade gap with South Korea",
+        "subtitle": "US goods deficit, billions of dollars",
+        "labels": [
+          "All of 2025",
+          "Jan-Oct 2026"
+        ],
+        "values": [
+          56.5,
+          81.7
+        ],
+        "max": 100,
+        "value_prefix": "$",
+        "highlight_after": 1,
+        "caption": "The 2026 bar covers only ten months, and is already bigger than all of 2025."
+      },
+      "connect": "History: US soldiers have been in South Korea since the Korean War ended in 1953, which is why their future matters so much there.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+          "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  SAFETY",
+      "headline": "A New Law Will Help Aircraft See Each Other",
+      "deck": "Congress acted after a helicopter and a plane crashed near Washington.",
+      "body": [
+        "In January 2025, an Army helicopter and a passenger jet crashed near Reagan National Airport in Washington, D.C., and all 67 people on board died. The helicopter was not sending out its position.",
+        "Now Congress has passed the ROTOR Act to stop that happening again. The House voted 413 to 9, after the Senate passed it with no one against.",
+        "The law is about seeing other aircraft. Most planes broadcast where they are, with a system called ADS-B Out, but cannot receive it, which needs ADS-B In. By December 2031, every aircraft must be able to receive it. The law now goes to President Trump to sign."
+      ],
+      "why": "Pilots can only avoid what they know is there. This law is meant to make sure they always know.",
+      "also": [
+        "Weapons: The State Department told Congress of about $7 billion in proposed weapons sales to Israel; some Democrats object.",
+        "Soccer: New England lost the MLS Cup final 1-0, its sixth final defeat in six tries."
+      ],
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "House passes aviation safety bill nearly 2 years after deadly midair crash",
+          "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Air safety week: Congress passes post-D.C. crash bill; whistleblower flags FAA AI",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6084153/air-safety-week-congress-passes-post-d-c-crash-bill-whistleblower-flags-faa-ai"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Proposed $7bn US weapons deal for Israel: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
+          "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Iceland: An Air France plane flying from Paris to Miami, with 293 people on board, landed safely in Iceland after an alarm went off in its cargo hold.",
+        "Europe: A third of businesses in the European Union now use artificial intelligence, or AI, up from 8 per cent in 2021, new figures show."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "What would our family do to get ready if a red weather warning came?",
+        "Should one country pay for another's soldiers?",
+        "Why might a new safety law take two years?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  TRADE",
+      "headline": "India Sells More to the World, but Buys Even More",
+      "deck": "A look back at the year shows exports rising fast, and imports rising faster.",
+      "body": [
+        "Countries sell things to other countries, called exports, and buy things from them, called imports. A new year-end review shows India is doing more of both than ever.",
+        "Start with selling. In the year that ended in March 2026, India's exports reached a record $863.1 billion. That counts both goods and services. Electronics exports alone grew to $48 billion.",
+        "Buying is growing even faster, though. From April to November this year, India's exports rose about 15 per cent, to $645.07 billion. Its imports rose about 19 per cent, to $774.62 billion. Because India bought more than it sold, it had a trade deficit of $129.55 billion. The review also notes that much of the export growth comes from higher prices, not from selling more things.",
+        "Trade with America is changing too. India and the US have nearly finished an early trade deal. It would set a 17 per cent tariff, a tax at the border, on many Indian goods, while more than 1,850 kinds of products would not be taxed at all."
+      ],
+      "why": "Trade decides the price of many things families buy, and the jobs of the people who make them.",
+      "sources": [
+        {
+          "outlet": "Business Standard",
+          "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes",
+          "url": "https://www.business-standard.com/economy/news/india-trade-wrap-2026-record-exports-rising-imports-and-tariff-changes-126121900405_1.html"
+        }
+      ]
+    },
+    "sports": {
+      "title": "CRICKET",
+      "body": "<b>India win the series!</b> India beat Sri Lanka by nine wickets in Ahmedabad to win the one-day series 2-1. Captain Shubman Gill scored 172 and Virat Kohli 107 not out, together adding 273 runs. A T20 series starts on Tuesday in Rajkot.",
+      "sources": [
+        {
+          "outlet": "The Tribune (ANI)",
+          "title": "Overall, it was a great performance from us: Captain Gill on India's ODI series-win over Sri Lanka",
+          "url": "https://www.tribuneindia.com/news/ahmedabad-cricket/overall-it-was-a-great-performance-from-us-captain-gill-on-indias-odi-series-win-over-sri-lanka"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "How strong Storm Diane is when it reaches the coasts of Spain, Portugal, France and Ireland.",
+        "Whether President Trump signs the ROTOR Act into law."
+      ]
+    },
+    "quote": {
+      "text": "A good warning is a gift of time.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+    "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel",
+    "https://www.business-standard.com/economy/news/india-trade-wrap-2026-record-exports-rising-imports-and-tariff-changes-126121900405_1.html",
+    "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
+    "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+    "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m",
+    "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves",
+    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+    "https://www.npr.org/2026/12/19/nx-s1-6084153/air-safety-week-congress-passes-post-d-c-crash-bill-whistleblower-flags-faa-ai",
+    "https://www.tribuneindia.com/news/ahmedabad-cricket/overall-it-was-a-great-performance-from-us-captain-gill-on-indias-odi-series-win-over-sri-lanka"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "What is the highest level of weather warning Spain and Portugal have issued?",
+        "options": [
+          "Green",
+          "Yellow",
+          "Red"
+        ],
+        "answer": 2,
+        "why": "The paper says red warnings are their highest level.",
+        "story": "lead"
+      },
+      {
+        "q": "How many US troops are based in South Korea?",
+        "options": [
+          "About 28,500",
+          "About 2,850",
+          "About 285,000"
+        ],
+        "answer": 0,
+        "why": "The paper says about 28,500 US troops are based there.",
+        "story": "world"
+      },
+      {
+        "q": "By when must every aircraft be able to receive ADS-B In?",
+        "options": [
+          "December 2027",
+          "December 2031",
+          "December 2041"
+        ],
+        "answer": 1,
+        "why": "The new law sets December 2031 as the deadline.",
+        "story": "us"
+      },
+      {
+        "q": "What is it called when a country buys more from abroad than it sells?",
+        "options": [
+          "A trade deficit",
+          "A tariff",
+          "An export"
+        ],
+        "answer": 0,
+        "why": "India bought more than it sold, so it had a trade deficit.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Portugal's west coast was warned of waves up to 18 metres.",
+        "true": true,
+        "why": "Portugal's red alert forecast waves of up to 18 metres.",
+        "story": "lead"
+      },
+      {
+        "claim": "US troops have started leaving South Korea.",
+        "true": false,
+        "why": "No troops are leaving; the leaders agreed to keep talking.",
+        "story": "world"
+      },
+      {
+        "claim": "The House passed the ROTOR Act by 413 votes to 9.",
+        "true": true,
+        "why": "The paper gives that exact vote.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Galicia, Spain",
+        "lat": 42.8,
+        "lon": -8.0,
+        "countries": [
+          "Spain",
+          "Portugal",
+          "France",
+          "Ireland"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Seoul, South Korea",
+        "lat": 37.57,
+        "lon": 126.98,
+        "countries": [
+          "South Korea",
+          "United States"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "Washington, D.C.",
+        "lat": 38.85,
+        "lon": -77.04,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "New Delhi",
+        "lat": 28.61,
+        "lon": 77.21,
+        "countries": [
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How tall could the waves get off Portugal's west coast?",
+        "answer": 18,
+        "prefix": "",
+        "unit": "metres",
+        "min": 0,
+        "max": 40,
+        "why": "Portugal's red alert forecast waves of up to 18 metres."
+      },
+      {
+        "story": "us",
+        "q": "How many members of the House voted for the ROTOR Act?",
+        "answer": 413,
+        "prefix": "",
+        "unit": "votes",
+        "min": 200,
+        "max": 600,
+        "why": "The House passed it by 413 votes to 9."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Saturday, 19 December 2026. Today: a giant storm heading for Europe, a new law that helps aircraft see each other, and what India buys and sells.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start with the weather. A big storm called Diane is spinning over the Atlantic Ocean. It is an area of low pressure, a patch of air that pulls in wind and rain.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "Storm Diane"
+        },
+        {
+          "who": "sam",
+          "text": "Where is it going?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Toward western Europe. Spain and Portugal have issued red warnings, their highest level, for parts of their coasts. Spain's weather service said waves could reach 8 to 12 metres, with very strong gusts of wind and heavy rain.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "And Portugal?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Its west coast is on red alert, with waves of up to 18 metres forecast. Portugal's weather institute said the most dangerous hours would be at night and early in the morning, when it is dark.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Is it certain to be that bad?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "It is still a forecast, a careful guess. Warnings like these give families time to get ready, and to stay away from the sea until the storm has passed.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Now to the United States. In January 2025, an Army helicopter and a passenger jet crashed into each other near Reagan National Airport in Washington, D.C. All 67 people on the two aircraft died.",
+          "section": "story",
+          "story": "us",
+          "chapter": "Aircraft that see"
+        },
+        {
+          "who": "sam",
+          "text": "What has changed since then?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Congress has passed a law called the ROTOR Act. The House voted 413 to 9 for it, after the Senate passed it with no one against.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "sam",
+          "text": "What does the law actually do?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Most planes already broadcast where they are, using a system called ADS-B Out. But most cannot receive that information from others, which needs ADS-B In. The law says every aircraft must be able to receive it by December 2031.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Supporters say that kind of warning would probably have alerted the helicopter about a minute before the crash. The law now goes to President Trump to sign.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Finally, India. Countries sell things to other countries, called exports, and buy things from them, called imports. A new review shows India is doing more of both.",
+          "section": "story",
+          "story": "india",
+          "chapter": "India's trade"
+        },
+        {
+          "who": "sam",
+          "text": "Is it selling more or buying more?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Both are growing, but buying is growing faster. From April to November this year, India's exports rose about 15 per cent, to $645.07 billion. Its imports rose about 19 per cent, to $774.62 billion.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "So it bought more than it sold.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Yes. That gap is called a trade deficit, and it reached $129.55 billion. The review also notes that much of the export growth comes from higher prices, not from selling more things.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "What is the highest level of weather warning Spain and Portugal have issued?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "Red The paper says red warnings are their highest level.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "By when must every aircraft be able to receive ADS-B In?",
+          "section": "quiz_question",
+          "quiz": 2
+        },
+        {
+          "who": "maya",
+          "text": "December 2031 The new law sets December 2031 as the deadline.",
+          "section": "quiz_answer",
+          "quiz": 2
+        },
+        {
+          "who": "maya",
+          "text": "What would our family do to get ready if a red weather warning came?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "That's all for today. Thanks for listening, and have a lovely Saturday together!",
+          "section": "close"
+        }
+      ]
+    }
+  }
+}

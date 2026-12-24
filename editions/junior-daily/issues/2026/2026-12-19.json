@@ -1,0 +1,212 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-19",
+  "volume": 1,
+  "issue": 38,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  KOREA",
+      "headline": "Trump Warns US Troops Could Leave South Korea",
+      "deck": "About 28,500 American troops are based in South Korea, right next to North Korea.",
+      "body": [
+        "South Korea is in East Asia, on a strip of land called the Korean Peninsula. North Korea sits on the other half. American troops have stayed in South Korea since the Korean War ended in 1953, and about 28,500 are there now.",
+        "On Friday, South Korea's President Lee Jae-myung met President Trump at Mar-a-Lago, Trump's club in Florida. Trump said the troops could leave unless South Korea shrinks the gap between what it sells to America and what it buys, and pays more toward the soldiers' costs. This year it is paying about $1.1 billion.",
+        "Lee answered that South Korea would defend itself. In the end, no troops are leaving and no deal was made. The two leaders will keep talking. Trump also said he may meet North Korea's leader, Kim Jong Un, next year."
+      ],
+      "map": {
+        "title": "South Korea and its neighbour",
+        "label_top": "NORTH KOREA",
+        "label_bottom": "SOUTH KOREA",
+        "footnote": "About 28,500 US troops are based in South Korea.",
+        "caption": "The two Koreas share the Korean Peninsula in East Asia.",
+        "countries": [
+          "South Korea",
+          "North Korea"
+        ]
+      },
+      "why": "The troops have been in South Korea since 1953, so any change would be a very big step.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+          "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  EUROPE",
+      "headline": "A Third of Europe's Businesses Now Use AI",
+      "deck": "Use of artificial intelligence at work is growing fast.",
+      "body": [
+        "Artificial intelligence, or AI, means computer programs that can do tasks such as writing or sorting information. New figures from the European Union's statistics office show 33 per cent of businesses with at least 10 workers used AI this year, up from 8 per cent in 2021.",
+        "Some countries are far ahead. In Denmark and the Netherlands, 59 per cent of businesses use AI, while in Romania it is only 12 per cent. That gap is getting wider."
+      ],
+      "chart": {
+        "title": "EU businesses using AI",
+        "subtitle": "Share of businesses with 10 or more workers",
+        "labels": [
+          "2021",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "values": [
+          8,
+          14,
+          20,
+          33
+        ],
+        "max": 40,
+        "value_prefix": "",
+        "highlight_after": 3,
+        "caption": "Per cent of EU businesses using at least one AI tool, from Eurostat figures."
+      },
+      "why": "AI is changing how many grown-ups work, but not at the same speed everywhere.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "AI use by European businesses is growing fast: Which countries lead and what do firms use it for?",
+          "url": "https://www.euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Spain and Portugal: Storm Diane brought red weather warnings to their Atlantic coasts, with waves of up to 18 metres forecast off Portugal.",
+        "United States: Congress passed a bill saying every aircraft must be able to receive the positions of nearby aircraft by December 2031."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the US and South Korea make a new deal on trade and the cost of troops.",
+        "How strong Storm Diane is when it reaches Europe's Atlantic coast."
+      ]
+    }
+  },
+  "sources": [
+    "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+    "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
+    "https://www.euronews.com/2026/12/18/storm-diane-puts-portuguese-west-coast-on-red-alert-waves-up-to-18m",
+    "https://www.euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i",
+    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "About how many US troops are based in South Korea?",
+        "options": [
+          "About 2,850",
+          "About 28,500",
+          "About 285,000"
+        ],
+        "answer": 1,
+        "why": "The paper says about 28,500 US troops are there.",
+        "story": "lead"
+      },
+      {
+        "q": "Where did President Trump and President Lee meet?",
+        "options": [
+          "In Florida",
+          "In Seoul",
+          "In Tokyo"
+        ],
+        "answer": 0,
+        "why": "They met at Mar-a-Lago, Trump's club in Florida.",
+        "story": "lead"
+      },
+      {
+        "q": "What share of EU businesses used AI this year?",
+        "options": [
+          "8 per cent",
+          "59 per cent",
+          "33 per cent"
+        ],
+        "answer": 2,
+        "why": "The paper says 33 per cent used AI this year.",
+        "story": "world"
+      },
+      {
+        "q": "Which country has the smallest share of businesses using AI in the paper?",
+        "options": [
+          "Romania",
+          "Denmark",
+          "Netherlands"
+        ],
+        "answer": 0,
+        "why": "Romania is at only 12 per cent.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "US troops have been in South Korea since the Korean War ended in 1953.",
+        "true": true,
+        "why": "The paper says they have stayed since 1953.",
+        "story": "lead"
+      },
+      {
+        "claim": "Trump and Lee agreed that US troops will leave South Korea.",
+        "true": false,
+        "why": "No troops are leaving and no deal was made.",
+        "story": "lead"
+      },
+      {
+        "claim": "In Denmark, 59 per cent of businesses use AI.",
+        "true": true,
+        "why": "Denmark and the Netherlands are both at 59 per cent.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Seoul, South Korea",
+        "lat": 37.57,
+        "lon": 126.98,
+        "countries": [
+          "South Korea",
+          "North Korea",
+          "United States"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Europe",
+        "lat": 50.0,
+        "lon": 10.0,
+        "countries": [
+          "Denmark",
+          "Netherlands",
+          "Romania"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "About how many US troops are based in South Korea?",
+        "answer": 28500,
+        "prefix": "",
+        "unit": "troops",
+        "min": 5000,
+        "max": 60000,
+        "why": "About 28,500 American troops are stationed in South Korea."
+      },
+      {
+        "story": "world",
+        "q": "What share of businesses in Denmark use AI?",
+        "answer": 59,
+        "prefix": "",
+        "unit": "%",
+        "min": 20,
+        "max": 95,
+        "why": "Denmark and the Netherlands lead Europe at 59 per cent."
+      }
+    ]
+  }
+}
