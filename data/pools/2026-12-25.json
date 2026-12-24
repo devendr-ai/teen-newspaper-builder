@@ -325,6 +325,14 @@
      {
       "fact": "Guterres said the Secretary-General has no powers, only a voice and some convening capacity.",
       "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "It is unclear whether the remaining candidates will continue or whether new ones will enter.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Guterres welcomed Pollard's appointment, saying he had worked with her for the last 10 years and 'couldn't have a better impression.'",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
      }
     ],
     "numbers": [
@@ -821,6 +829,32 @@
       "url": "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/",
       "published": "2026-12-24",
       "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-christmas-holiday",
+    "headline": "Christmas Day is a nationwide public holiday in India",
+    "what_happened": "25 December is a nationwide public holiday in India; banks, government offices and schools are closed.",
+    "why_it_matters": "A holiday shared across the country.",
+    "importance": 3,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "December 25 is a nationwide public holiday in India; banks, government offices and schools will remain closed.",
+      "source_url": "https://business-standard.com/india-news/christmas-2026-is-dec-25-a-public-holiday-in-india-check-banks-schools-nc-126122400450_1.html"
+     }
+    ],
+    "numbers": [],
+    "geography": "India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Business Standard",
+      "title": "Christmas 2026: Is December 25 a public holiday? Are banks, schools open?",
+      "url": "https://business-standard.com/india-news/christmas-2026-is-dec-25-a-public-holiday-in-india-check-banks-schools-nc-126122400450_1.html",
+      "published": "2026-12-24",
+      "primary": true
      }
     ]
    }
