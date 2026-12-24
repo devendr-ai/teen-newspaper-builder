@@ -1,0 +1,1198 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "ukraine-christmas-truce",
+    "headline": "A US-brokered Christmas truce begins between Russia and Ukraine, with both sides alleging violations",
+    "what_happened": "The first of three US-brokered 48-hour holiday ceasefires began on 23 December at 11:01 pm local time and was set to run to the same time on Christmas Day. Russia and Ukraine accused each other of violations, while Putin said it was broadly holding.",
+    "why_it_matters": "It is the first agreed pause in a war that is nearly five years old, and European leaders and Ukraine want it turned into a continuous ceasefire to 8 January.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The truce is the first of three US-brokered 48-hour holiday ceasefires.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "It began on Wednesday 23 December at 11:01 pm local time (4:01 pm EST) and was set to expire at the same time on Christmas Day.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "It followed a deadly barrage of Russian missiles and drones that killed 17 people.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Russia and Ukraine agreed the previous week to three truces: Christmas (23-25 December, Catholic Christmas), New Year (31 December to 2 January) and Orthodox Christmas (6-8 January).",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "President Trump posted on Truth Social that the ceasefire was in effect and wrote: 'I expect both sides to fully honor their commitments.'",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Russia's Defense Ministry claimed 346 Ukrainian violations and said Moscow was 'strictly observing' the truce.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Putin said the ceasefire was being upheld, with no strikes deep inside Russian or Ukrainian territory, and called minor violations 'of no significant consequence'.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Zelenskyy accused Russia of violations with drones, artillery and firearms, mostly in frontline communities, but said Russia had not launched missiles, long-range drones or glide bombs.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "The claims could not be independently verified.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "The US began monitoring the truce through a system run by US European Command, according to Davyd Arakhamia of Ukraine's ruling party; Ukrainian and Russian intelligence officials are in the same group, which reports several times a day.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Kremlin spokesman Dmitry Peskov said Russia was not aware of the US monitoring mechanism, according to Reuters.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Zelenskyy proposed an unbroken truce for the whole period and urged Moscow not to resume the war, which is nearly five years old.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Leaders of France, Germany, Italy, Poland, the UK, the European Council and the European Commission called for a 'full and continuous ceasefire' on land, in the sky and at sea from 24 December to 8 January, and said they were ready to join negotiations.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Emergency crews were still working on Thursday in Kyiv, Zaporizhzhia, Dnipro and other cities hit by Russian missile attacks.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "hours in each truce",
+      "value": 48,
+      "unit": "hours",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "label": "violations claimed by Russia",
+      "value": 346,
+      "unit": "violations",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "label": "planned truces",
+      "value": 3,
+      "unit": "truces",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     }
+    ],
+    "geography": "Russia and Ukraine; Kyiv, Zaporizhzhia, Dnipro, Kramatorsk in Donetsk region",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "CBS News/AP",
+      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+      "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+      "published": "2026-12-24",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "starship-double-catch",
+    "headline": "SpaceX catches both parts of its Starship rocket for the first time",
+    "what_happened": "SpaceX's Super Heavy booster was caught on Monday 21 December minutes after launch, and the Starship upper stage was caught on Tuesday 22 December by the 'chopstick' arms at Starbase, Texas. The flight put 24 Starlink V3 internet satellites into orbit.",
+    "why_it_matters": "Rockets used to be thrown away after one flight, which made launches very expensive; catching and reflying both parts is the goal of a fully reusable rocket.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Tuesday 22 December, Starship's upper stage returned to Earth and was caught; the Super Heavy booster had been recovered a day earlier, on Monday 21 December.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Euronews calls it the first double catch for SpaceX.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "A livestream showed SpaceX's 'chopstick' arms grasping the rocket, and workers at the Starbase launch site in Texas cheered.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "The rocket launched on Monday afternoon and deployed 24 Starlink V3 internet satellites into orbit; the booster returned minutes after takeoff.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Elon Musk wrote on X that it was 'the first time in history that an orbital rocket has been recovered in its entirety'.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Musk said the ship and booster are in good shape and will be reflown.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX said it was the first time an orbital launch vehicle was fully recovered back on the launch pad.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "In November 2026 SpaceX caught the upper part of the rocket, but the booster return failed: its boostback burn ended early due to low fuel, and it splashed down in the Gulf.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX has previously caught three boosters.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Spaceships were previously single-use, which made each launch very expensive; SpaceX is working toward a fully reusable system.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Starlink satellites deployed",
+      "value": 24,
+      "unit": "satellites",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "label": "boosters caught before",
+      "value": 3,
+      "unit": "boosters",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "geography": "Starbase launch site, Texas, United States; Gulf of Mexico",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+      "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+      "published": "2026-12-22",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "christmas-supermoon",
+    "headline": "The closest full moon of the year rises on 23-24 December",
+    "what_happened": "The last supermoon of 2026 rose on the night of 23 to 24 December, with the Moon 356,740 km from Earth, compared with about 406,000 km for the full moon of 31 May.",
+    "why_it_matters": "Supermoons show that the Moon's orbit is an oval, not a circle, so its distance from Earth changes.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The full moon fell on the night of 23 to 24 December, with 02:28 on 24 December given as the best time to view.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The Moon was 356,740 km from Earth; the full moon of 31 May this year was about 406,000 km away.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon can appear up to 14% larger and 30% brighter than a full moon at its farthest point (apogee).",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon is a full moon at or near the Moon's closest point to Earth (perigee), which happens because the Moon's orbit is elliptical, not a perfect circle.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "Euronews called it the closest full moon of the year and one of the nearest of the last 10 years.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "It is the last supermoon of 2026; the first two of 2027 are on 22 January and 20 February.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "No special equipment is needed, just a clear sky; a wide open spot such as a hill is best, and moonrise and moonset are the best times to look.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The Moon looks bigger near the horizon because of the 'Moon illusion', which experts can't fully explain.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon makes tides only a few centimetres bigger than a normal full moon's.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The December full moon is traditionally called the 'Cold Moon'.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Moon's distance on 23-24 December",
+      "value": 356740,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "Moon's distance at 31 May full moon",
+      "value": 406000,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "larger",
+      "value": 14,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "brighter",
+      "value": 30,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     }
+    ],
+    "geography": "Seen worldwide; Euronews video showed it over Rio de Janeiro, Brazil",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
+      "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "un-interim-chief",
+    "headline": "Catherine Pollard will lead the UN for two months as the Security Council fails to pick Guterres's successor",
+    "what_happened": "Guyanese diplomat Catherine Pollard was sworn in on 23 December as interim UN secretary-general for a two-month term from 1 January, because the Security Council has failed 11 times since July to agree on a successor to Antonio Guterres, whose term ends on 31 December.",
+    "why_it_matters": "She would be the first woman to head the UN in its 81-year history, and the deadlock shows how the veto of the five permanent members shapes the choice.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Catherine Pollard, a 66-year-old diplomat from Guyana, was sworn in on Wednesday 23 December by General Assembly President Khalilur Rahman.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The General Assembly approved a two-month term beginning 1 January.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "She would be the first woman to head the UN in its 81-year history.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "She has worked at the UN since 1989 and currently oversees its budget as under-secretary-general for management strategy, policy and compliance, a post Guterres gave her in 2019.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The Security Council has held 11 unsuccessful votes since July on a successor to Antonio Guterres.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Seven candidates remain, and none has the backing of all five permanent members (the UK, China, France, Russia and the US), each of which holds a veto.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The Security Council resolution said Pollard should not be considered a candidate for the permanent post.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The last time the UN could not agree on a new secretary-general was in 1961, after Dag Hammarskjold died in a plane crash.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Pollard said: 'it cannot be a period of interruption in our work.'",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Guterres ends his second and final term on Thursday 31 December 2026; he took office in January 2017.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "Guterres said the lack of progress on climate change was his greatest regret, and that he would return to Lisbon.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "Guterres said the Secretary-General has no powers, only a voice and some convening capacity.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "failed Security Council votes since July",
+      "value": 11,
+      "unit": "votes",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "candidates remaining",
+      "value": 7,
+      "unit": "candidates",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "years of UN history",
+      "value": 81,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "months of interim term",
+      "value": 2,
+      "unit": "months",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     }
+    ],
+    "geography": "United Nations headquarters, New York; Guyana; Portugal",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "published": "2026-12-23",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Antonio Guterres leaves UN after a decade between diplomacy and the limits of power",
+      "url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "us-china-trade-truce",
+    "headline": "The US and China extend their trade truce to July 2027",
+    "what_happened": "The US and China extended their trade truce by six months, to 10 July 2027, keeping current tariffs in place while the US expects China to keep supplying rare earths. Europe objected to a new US law on chip export controls.",
+    "why_it_matters": "The two biggest economies avoiding a fresh tariff fight matters for prices and supplies, but chip rules are a new source of friction with allies including the Netherlands and Japan.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The US and China extended their trade truce by six months, to 10 July 2027; it had been due to expire on 10 January 2027.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "The truce was first agreed in Busan, South Korea, in October 2025, and the extension followed a Trump-Xi meeting at the G20 summit in Florida the previous week.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the extension 'avoids unnecessary disruption to the economy'.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "Current US import tariffs stay in force, and the US expects China to keep supplying rare earths and other key materials.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "Earlier in the dispute, the US imposed tariffs of up to 145% on Chinese goods, and China responded with sanctions and export curbs on key materials.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "Congress passed the Export Controls Modernization Act of 2026, which tightens China's access to advanced AI chips and chipmaking equipment; Trump has not yet signed it and said 'We'll see.'",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "The US could extend controls to some foreign-made chipmaking equipment if allies such as Japan and the Netherlands don't adopt comparable rules.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "European Council President Antonio Costa said extraterritorial export controls run counter to cooperation and called for talks; the European Commission said the EU is ready to protect its legitimate interests.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "The Netherlands, home of chip-machine maker ASML, called the bill 'unnecessary and ill-advised'.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "Japan's trade minister Ryosei Akazawa said the bill could undermine cooperation on export controls.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "Asian markets mostly rose on Thursday: Japan's Nikkei 225 gained about 0.5% and South Korea's KOSPI about 0.6%.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "fact": "An analyst said restrictions on Chinese rare earth exports could 'overwhelm the agreement' and push prices sharply higher.",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "months added",
+      "value": 6,
+      "unit": "months",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "label": "peak US tariff on Chinese goods",
+      "value": 145,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "label": "Nikkei rise",
+      "value": 0.5,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     },
+     {
+      "label": "KOSPI rise",
+      "value": 0.6,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+     }
+    ],
+    "geography": "United States, China; Netherlands, Japan, South Korea",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+      "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "us-christmas-storm",
+    "headline": "A winter storm snarls Christmas Eve travel across the eastern US",
+    "what_happened": "A powerful storm brought blizzard-like snow to Iowa and Minnesota and strong winds and heavy rain to the East Coast as more than 121 million people travelled for Christmas. More than 10,000 flights were delayed on Wednesday and more than 3,000 on Thursday.",
+    "why_it_matters": "It shows how one weather system can disrupt holiday plans across a whole country, and how airlines and cities respond.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "More than 121 million people were expected to travel before and after Christmas.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "On Wednesday, the busiest travel day, more than 10,000 flights were delayed and 400 cancelled nationwide.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "On Thursday, FlightAware listed more than 3,000 delays and nearly 500 cancellations, especially at New York and Boston airports.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Heavy winds grounded planes at New York City airports and Newark, New Jersey, on Thursday morning, according to the FAA.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Blizzard-like conditions in central Iowa and southern Minnesota stranded drivers and caused hundreds of crashes; some spots in central Iowa got more than a foot (30 cm) of snow.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Interstate 35 from central Iowa to Minnesota closed early Thursday and later reopened.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "New York City's travel advisory runs through Friday, with up to 4 inches (10 cm) of rain and gusts up to 50 mph (80 kph) possible; a roadway through Central Park flooded.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Wind forced the upper level of the Verrazzano-Narrows Bridge to close.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "More than 260,000 utility customers were without power on Thursday morning, most in New Jersey, New York, Michigan, Connecticut and Washington.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Heavy rain from Thursday night was expected to cause flooding from New York to Maine.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Delta and JetBlue waived change and cancellation fees for travellers at airports including Boston, New York, Philadelphia and Washington, D.C.",
+      "source_url": "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "flights delayed Wednesday",
+      "value": 10000,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights delayed Thursday",
+      "value": 3000,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights cancelled Wednesday",
+      "value": 400,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights cancelled Thursday",
+      "value": 500,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "people travelling",
+      "value": 121,
+      "unit": "million",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "customers without power",
+      "value": 260000,
+      "unit": "customers",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     }
+    ],
+    "geography": "Eastern United States: New York, New Jersey, Boston, Iowa, Minnesota, Maine",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "PBS NewsHour/AP",
+      "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+      "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "CBS Philadelphia",
+      "title": "Airlines waive change fees ahead of Christmas storm",
+      "url": "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/",
+      "published": "2026-12-23",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "norad-santa",
+    "headline": "NORAD tracks Santa for the 71st year",
+    "what_happened": "NORAD, the US-Canadian air defence command, ran its Santa tracker on 24 December, a tradition that began in 1955 when a child dialled a wrong number from a Sears advert.",
+    "why_it_matters": "A light-hearted tradition run by about 1,000 volunteers.",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "NORAD is a defence organisation of the US and Canadian militaries, based at Peterson Space Force Base in Colorado Springs.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     },
+     {
+      "fact": "Santa tracking began in 1955, when a child accidentally called the unlisted CONAD Operations Center after a Sears advert; 2026 is the 71st year.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     },
+     {
+      "fact": "About 1,000 volunteers help each year, and updates come in nine languages.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "volunteers",
+      "value": 1000,
+      "unit": "volunteers",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     }
+    ],
+    "geography": "Colorado Springs, United States; Canada",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+      "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "clint-eastwood",
+    "headline": "Clint Eastwood dies aged 96",
+    "what_happened": "Hollywood actor and director Clint Eastwood died on 22 December aged 96, according to The New York Times citing a family spokesperson.",
+    "why_it_matters": "One of Hollywood's best-known film-makers.",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Clint Eastwood died on 22 December 2026 aged 96, according to The New York Times, citing a family spokesperson.",
+      "source_url": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96"
+     },
+     {
+      "fact": "His films included Unforgiven and Million Dollar Baby, which both won Best Picture and Best Director Oscars.",
+      "source_url": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "age",
+      "value": 96,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96"
+     }
+    ],
+    "geography": "United States",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+      "url": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "delhi-fog",
+    "headline": "Dense fog brings a red alert to Delhi and disrupts flights and trains",
+    "what_happened": "The India Meteorological Department issued a red alert as dense fog covered Delhi; visibility at Safdarjung fell to zero at 11:30 pm on Wednesday. Flights were cancelled and delayed, dozens of trains ran late, and air quality was 'very poor'.",
+    "why_it_matters": "Winter fog in north India affects how millions of people travel, and it arrives alongside polluted air.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The India Meteorological Department (IMD) issued a 'red alert' for Delhi.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "At Safdarjung, Delhi's main weather station, visibility dropped to zero at 11:30 pm on Wednesday, stayed around 50 metres between 2:30 am and 5:30 am on Thursday, and improved to 100 metres by 8:30 am.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "At Palam, visibility ranged from 100 to 250 metres over the same period.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "The minimum temperature at Safdarjung was 13.7 C, 6.2 degrees above normal.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "The IMD forecast dense fog over Delhi on Christmas Day as well.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "The AQI was 370 ('very poor') at 9 am on Thursday; on the CPCB scale 301-400 is very poor and 401-500 is severe.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "Motorists slowed down and used fog lights.",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "fact": "DD News, citing airport authorities, said 35 flights had been cancelled and more than 67 trains in the Delhi Division were delayed.",
+      "source_url": "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/"
+     },
+     {
+      "fact": "Air India and IndiGo offered full refunds or free rescheduling as dense fog disrupted Delhi flights.",
+      "source_url": "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "visibility at Safdarjung 2:30-5:30 am",
+      "value": 50,
+      "unit": "metres",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "label": "AQI at 9 am",
+      "value": 370,
+      "unit": "AQI",
+      "source_url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+     },
+     {
+      "label": "flights cancelled (DD News)",
+      "value": 35,
+      "unit": "flights",
+      "source_url": "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/"
+     },
+     {
+      "label": "trains delayed (DD News)",
+      "value": 67,
+      "unit": "trains",
+      "source_url": "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/"
+     }
+    ],
+    "geography": "Delhi, north India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "ThePrint/PTI",
+      "title": "'Red alert' issued as dense fog blankets Delhi, visibility drops to zero at Safdarjung",
+      "url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "DD News",
+      "title": "Dense fog disrupts 35 flights in Delhi, delays over 67 trains",
+      "url": "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Air India, IndiGo offer full refunds as dense fog disrupts Delhi flights",
+      "url": "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html",
+      "published": "2026-12-24",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-sl-t20",
+    "headline": "India beat Sri Lanka in Cuttack to win the T20 series in their 2,000th international match",
+    "what_happened": "India beat Sri Lanka by 30 runs in the second T20I in Cuttack on 24 December, taking an unbeatable 2-0 lead in the three-match series. Ishan Kishan scored 82.",
+    "why_it_matters": "India became the third men's team to play 2,000 international matches.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India beat Sri Lanka by 30 runs in the second T20I in Cuttack, taking an unassailable 2-0 lead in the three-match series.",
+      "source_url": "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/"
+     },
+     {
+      "fact": "Ishan Kishan made 82 off 54 balls, lifting India to 191 for 8, the highest T20I total at the Barabati Stadium.",
+      "source_url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
+     },
+     {
+      "fact": "Sri Lanka were 27 for 4 early in the chase and finished on 161 for 7.",
+      "source_url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
+     },
+     {
+      "fact": "India became the third men's team in cricket history to complete 2,000 international matches.",
+      "source_url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "winning margin",
+      "value": 30,
+      "unit": "runs",
+      "source_url": "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/"
+     },
+     {
+      "label": "Kishan's score",
+      "value": 82,
+      "unit": "runs",
+      "source_url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
+     }
+    ],
+    "geography": "Cuttack, Odisha, India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "Kishan's 82, Arshdeep's early strikes power India to series-clinching win over Sri Lanka in their 2,000th international match",
+      "url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "ThePrint",
+      "title": "Iyer lauds Kishan, bowlers as India take unassailable 2-0 lead",
+      "url": "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/",
+      "published": "2026-12-24",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "united kingdom": {
+  "label": "UNITED KINGDOM",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "lords-abolition",
+    "headline": "Burnham plans to replace the House of Lords with an elected Senate",
+    "what_happened": "Prime Minister Andy Burnham announced on 17 December a plan to abolish the House of Lords and replace it with an elected Senate of the Nations and Regions of about 400 members, with legislation promised before 2029.",
+    "why_it_matters": "It would be one of the biggest changes to how the UK makes laws, and it has drawn strong criticism.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Prime Minister Andy Burnham announced a plan to abolish the House of Lords and replace it with an elected Senate, as part of his 200-page 'Hope for Britain' plan, unveiled on Thursday 17 December as MPs went on Christmas recess.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "The new Senate of the Nations and Regions would have about 400 senators, elected from candidate lists drawn up by parties.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "The elected House of Commons would remain the main law-making chamber, and the Senate would keep the Lords' power to revise and amend bills.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "Burnham said the aim is to 'restore control to the British people' and said 'We cannot let the House of Lords continue into the 2030s.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "The government promised to table the plans in 2027, and Burnham said legislation would pass before 2029.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "The Lords dates to the 14th century and has no fixed size; it has 792 sitting members, most in their 70s or 80s.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "The Lords can introduce and revise bills from the 650-member Commons but cannot pass or block policy on its own; both chambers must approve laws.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "It is the second-largest legislature in the world after China's.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "Hereditary peerages were abolished this year; life peers, appointed on the prime minister's advice, were introduced in 1958.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "Lord Speaker Lord Forsyth called the plan a 'distraction', warned a Senate would cost more and could bring US-style gridlock between two elected chambers.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "Conservative leader Kemi Badenoch called the plan 'half-baked' and wrote 'If it ain't broke, don't fix it.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "fact": "Buckingham Palace said it is discussing practical details with the government.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "sitting members of the Lords",
+      "value": 792,
+      "unit": "members",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "label": "planned senators",
+      "value": 400,
+      "unit": "senators",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     },
+     {
+      "label": "MPs in the Commons",
+      "value": 650,
+      "unit": "members",
+      "source_url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+     }
+    ],
+    "geography": "London, United Kingdom (Palace of Westminster)",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+      "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+      "published": "2026-12-18",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "uk-christmas-jobs",
+    "headline": "UK Christmas job adverts jumped in November, then faded",
+    "what_happened": "Indeed data show seasonal jobs reached 2% of UK job postings on 11 November, their highest share since at least 2018, driven by one big retailer, before falling back to 0.5% by 4 December.",
+    "why_it_matters": "Seasonal jobs matter to students, young people and carers, and the wider UK job market is weak.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On 11 November, Christmas and seasonal jobs made up 2% of UK job postings on Indeed, the highest share since at least 2018.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "The 2025 peak was about 1% and 2019's was 1.4%.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "Indeed economist Jack Kennedy said the spike was driven by an unusually large number of postings from one major retailer.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "By 4 December, seasonal jobs were 0.5% of postings, versus 0.6% at the same point in 2025.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "In early October, overall UK postings were down 11% since the start of 2026.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "Seasonal work typically attracts students, young people, carers and people topping up household income.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "fact": "Germany's Deutsche Post plans to hire more than 10,000 temporary workers for Christmas, and France's La Poste 3,500 seasonal workers.",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "seasonal share of UK postings, 2019 peak",
+      "value": 1.4,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "label": "seasonal share, 2025 peak",
+      "value": 1,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     },
+     {
+      "label": "seasonal share, 11 November 2026",
+      "value": 2,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+     }
+    ],
+    "geography": "United Kingdom",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Christmas jobs: Why did UK ads jump, and is Europe hiring too?",
+      "url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "europe": {
+  "label": "EUROPE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "spain-eurovision-boycott",
+    "headline": "Spain confirms it will boycott Eurovision 2027 over Israel's participation",
+    "what_happened": "Spain's public broadcaster RTVE voted 10 to 5 on 23 December to stay out of Eurovision 2027 because Israel is taking part. Ireland, Iceland and the Netherlands are also staying away for a second year. The contest is in Burgas, Bulgaria, in May.",
+    "why_it_matters": "It shows how a song contest that is meant to be non-political is being split by the war in Gaza and arguments about Israel.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "RTVE's board voted on Wednesday 23 December, 10 in favour and 5 against, to keep Spain out of Eurovision 2027.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The reason is Israel's participation; Spain will miss the contest for a second year in a row after boycotting in 2026.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "RTVE president Jose Pablo Lopez said it was 'deeply painful' that the Israeli broadcaster still takes part.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The EBU, which runs the contest, has changed the rules over the past year to limit outside influence on voting and bring back professional juries in the semi-finals; its executive director Martin Green said he hoped Spain would return.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "Ireland, Iceland and the Netherlands have confirmed they will be absent for a second year, also because of Israel's participation.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The 71st Eurovision will be held in Burgas, Bulgaria, from 11 to 15 May 2027, the first time Bulgaria hosts.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The EBU said 36 countries will take part in 2027, one more than in 2026; Canada makes its debut and North Macedonia returns after four years.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "Alberto Nunez Feijoo, whose People's Party won the most votes in Spain's 29 November election, called the withdrawal 'childishness and hypocrisy'.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The board's mandate runs until 2030, so a change of government does not automatically replace it.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "fact": "The minimum age for performers rises from 16 to 18.",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "board votes to stay out",
+      "value": 10,
+      "unit": "votes",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "label": "board votes to return",
+      "value": 5,
+      "unit": "votes",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "label": "countries in 2027",
+      "value": 36,
+      "unit": "countries",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     },
+     {
+      "label": "countries in 2026",
+      "value": 35,
+      "unit": "countries",
+      "source_url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+     }
+    ],
+    "geography": "Spain; Burgas, Bulgaria; Ireland, Iceland, Netherlands; Israel",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Spain confirms Eurovision 2027 boycott over Israel's participation",
+      "url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "swiss-speed-limit",
+    "headline": "Switzerland considers an 80 km/h motorway limit to save diesel",
+    "what_happened": "Switzerland's government is considering a temporary 80 km/h limit on motorways, down from 120 km/h, to save fuel during a diesel shortage linked to the Iran war and the blockade of the Strait of Hormuz.",
+    "why_it_matters": "It shows how a conflict far away can change everyday rules for drivers in Europe.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Switzerland is considering a temporary 80 km/h motorway limit for all vehicles, down from the current 120 km/h.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "fact": "Diesel has at times cost more than 2 euros a litre since the Iran war and the blockade of the Strait of Hormuz.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "fact": "The plan aims to save 11% of fuel, though some government members reportedly doubt that figure.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "fact": "Economy minister Guy Parmelin called 80 km/h the 'simplest and most effective measure', but his own party, the SVP, calls it an absolute no-go.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "fact": "Opponents say drivers would lose about 25 minutes per 100 km.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "fact": "Switzerland's only oil refinery went offline in September because of a technical fault.",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "current limit",
+      "value": 120,
+      "unit": "km/h",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "label": "proposed limit",
+      "value": 80,
+      "unit": "km/h",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     },
+     {
+      "label": "planned fuel saving",
+      "value": 11,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch"
+     }
+    ],
+    "geography": "Switzerland; Strait of Hormuz",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Switzerland mulls 80 km/h motorway limit to save fuel amid diesel crunch",
+      "url": "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "antonelli-pope",
+    "headline": "F1 champion Kimi Antonelli meets Pope Leo XIV and Giorgia Meloni",
+    "what_happened": "Kimi Antonelli, the 20-year-old Mercedes driver who won the 2026 Formula 1 world title, met Pope Leo XIV at the Vatican and Italy's Prime Minister Giorgia Meloni in Rome on 21 December.",
+    "why_it_matters": "He is the first Italian F1 world champion since Alberto Ascari in 1953.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Kimi Antonelli, 20, from Bologna, drives for Mercedes and is the 2026 Formula 1 world champion.",
+      "source_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+     },
+     {
+      "fact": "He is the first Italian to win the F1 world championship since Alberto Ascari in 1953.",
+      "source_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+     },
+     {
+      "fact": "On Monday 21 December he met Pope Leo XIV and gave him a signed racing helmet.",
+      "source_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+     },
+     {
+      "fact": "The same day he met Prime Minister Giorgia Meloni in Rome, who gave him a commemorative medal and an Italian flag.",
+      "source_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "age",
+      "value": 20,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+     }
+    ],
+    "geography": "Vatican City; Rome, Italy",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Kimi Antonelli welcomed by Pope Leo XIV and Meloni after F1 world title",
+      "url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title",
+      "published": "2026-12-21",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
