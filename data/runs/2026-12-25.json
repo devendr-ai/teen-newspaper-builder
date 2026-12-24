@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-25",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {"status": "passed", "reason": "due", "poster": null},
+  "europe-explained": {"status": "passed", "reason": "due", "poster": null},
+  "junior-daily": {"status": "passed", "reason": "due", "poster": null},
+  "young-global-citizen": {"status": "passed", "reason": "due", "poster": null}
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {"headline": "A US-brokered Christmas truce begins between Russia and Ukraine, with both sides alleging violations", "status": "no_new_details", "source_urls": ["https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"]},
+   {"headline": "The US and China extend their trade truce to July 2027", "status": "no_new_details", "source_urls": ["https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"]},
+   {"headline": "Burnham plans to replace the House of Lords with an elected Senate", "status": "no_new_details", "source_urls": ["https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"]}
+  ],
+  "note": "all three primary pages were already read in full during research"
+ }
+}

@@ -1,0 +1,190 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-25",
+  "volume": 1,
+  "issue": 39,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  SPACE",
+      "headline": "SpaceX Catches Both Halves of Its Giant Rocket",
+      "deck": "Giant metal arms in Texas grabbed both parts as they came home.",
+      "body": [
+        "Starbase is SpaceX's launch site in Texas, in the south of the United States. On Monday, its Starship rocket blasted off from there and carried 24 Starlink internet satellites into orbit, the path around Earth.",
+        "Starship has two parts. The bottom part, the booster, flew back to Starbase minutes after takeoff and was caught. On Tuesday, the top part, the ship, came back too. Huge arms nicknamed the \"chopsticks\" grabbed it.",
+        "It was the first time SpaceX caught both parts. It had caught three boosters before. Last month it caught the ship, but the booster ran low on fuel and splashed into the sea.",
+        "This matters because most spacecraft used to fly only once, which made launches very expensive. SpaceX's boss, Elon Musk, said both parts will fly again."
+      ],
+      "map": {
+        "title": "Where the rocket came home",
+        "label_top": "UNITED STATES",
+        "label_bottom": "TEXAS: STARBASE",
+        "footnote": "Both parts were caught at the launch site they left from.",
+        "caption": "Starbase, SpaceX's launch site, is in the US state of Texas.",
+        "countries": [
+          "United States"
+        ]
+      },
+      "why": "Using a rocket only once makes launches costly, so flying it again is a big goal.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  SPACE",
+      "headline": "The Closest Full Moon of the Year Rises for Christmas",
+      "deck": "On the night of 23 to 24 December, the Moon came extra close to Earth.",
+      "body": [
+        "The Moon does not go around Earth in a perfect circle. Its path is an oval, so sometimes it is closer to us. A full moon at its closest point is called a supermoon.",
+        "This week's supermoon was 356,740 kilometres from Earth. On 31 May, the full moon was about 406,000 kilometres away. A supermoon can look up to 14 per cent bigger and 30 per cent brighter.",
+        "It was the last supermoon of 2026. The next ones come on 22 January and 20 February."
+      ],
+      "chart": {
+        "title": "How far away was the full moon?",
+        "subtitle": "Distance from Earth, in kilometres",
+        "labels": [
+          "31 May",
+          "24 December"
+        ],
+        "values": [
+          406000,
+          356740
+        ],
+        "max": 450000,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "Distance of each full moon from Earth, in kilometres."
+      },
+      "why": "Supermoons are a reminder that the Moon's distance from Earth keeps changing.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "A magical 'Super-Supermoon' rises tonight",
+          "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ukraine and Russia: A 48-hour Christmas pause in fighting began on 23 December, though each side said the other broke it.",
+        "United Nations: Catherine Pollard, from Guyana, will lead the UN for two months from 1 January."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia and Ukraine keep to the next holiday pause, from 31 December to 2 January.",
+        "When SpaceX flies the caught booster and ship again."
+      ]
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+    "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+    "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Where is Starbase, SpaceX's launch site?",
+        "options": [
+          "Florida",
+          "Texas",
+          "California"
+        ],
+        "answer": 1,
+        "why": "The paper says Starbase is in Texas.",
+        "story": "lead"
+      },
+      {
+        "q": "What are the giant arms that catch the rocket nicknamed?",
+        "options": [
+          "The chopsticks",
+          "The forks",
+          "The claws"
+        ],
+        "answer": 0,
+        "why": "The arms are nicknamed the chopsticks.",
+        "story": "lead"
+      },
+      {
+        "q": "What shape is the Moon's path around Earth?",
+        "options": [
+          "A perfect circle",
+          "A square",
+          "An oval"
+        ],
+        "answer": 2,
+        "why": "The paper says the Moon's path is an oval.",
+        "story": "world"
+      },
+      {
+        "q": "How many Starlink satellites did the rocket carry?",
+        "options": [
+          "24",
+          "4",
+          "240"
+        ],
+        "answer": 0,
+        "why": "It carried 24 Starlink internet satellites.",
+        "story": "lead"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "SpaceX had caught three boosters before this flight.",
+        "true": true,
+        "why": "The paper says SpaceX had caught three boosters before.",
+        "story": "lead"
+      },
+      {
+        "claim": "The Christmas supermoon was the first supermoon of 2026.",
+        "true": false,
+        "why": "It was the last supermoon of 2026.",
+        "story": "world"
+      },
+      {
+        "claim": "A supermoon can look up to 30 per cent brighter.",
+        "true": true,
+        "why": "The paper says a supermoon can look up to 30 per cent brighter.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Starbase, Texas",
+        "lat": 25.997,
+        "lon": -97.157,
+        "countries": [
+          "United States"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many kilometres from Earth was the Christmas supermoon?",
+        "answer": 356740,
+        "prefix": "",
+        "unit": "km",
+        "min": 200000,
+        "max": 500000,
+        "why": "The supermoon was 356,740 kilometres from Earth."
+      },
+      {
+        "story": "lead",
+        "q": "How many Starlink satellites did Starship carry into orbit?",
+        "answer": 24,
+        "prefix": "",
+        "unit": "satellites",
+        "min": 1,
+        "max": 60,
+        "why": "Starship carried 24 new Starlink internet satellites."
+      }
+    ]
+  }
+}

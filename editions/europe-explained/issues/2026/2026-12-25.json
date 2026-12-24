@@ -1,0 +1,397 @@
+{
+  "edition": "europe-explained",
+  "date": "2026-12-25",
+  "volume": 1,
+  "issue": 21,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UKRAINE",
+      "headline": "Europe's Leaders Ask for One Long Ceasefire, Not Three Short Ones",
+      "deck": "A US-brokered Christmas truce has begun, but European leaders want it to run without a break until 8 January.",
+      "body": [
+        "Three short pauses are better than none, but Europe's leaders want more. On Christmas Eve, the leaders of France, Germany, Italy, Poland, the UK and the EU called for a \"full and continuous ceasefire\" between Russia and Ukraine, on land, in the sky and at sea, from 24 December to 8 January.",
+        "Their call builds on a US-brokered deal for three 48-hour truces: for Christmas on 23 to 25 December, for New Year from 31 December to 2 January, and for Orthodox Christmas from 6 to 8 January. The first began on 23 December, straight after Russian missiles and drones killed 17 people.",
+        "Within a day, each side accused the other of breaking it. Russia claimed 346 Ukrainian violations. Zelenskyy said Russia still attacked frontline towns with drones and artillery, though without missiles. Neither claim could be checked, but Putin said the truce was broadly holding, with no strikes deep inside either country.",
+        "The US is watching through a group run by US European Command that includes Ukrainian and Russian intelligence officials, a Ukrainian lawmaker said. The Kremlin said it knew nothing of it.",
+        "Zelenskyy wants an unbroken truce, and the European leaders offered to join talks with the US, Ukraine and Russia. The Kremlin said nothing had been decided."
+      ],
+      "map": {
+        "title": "The war Europe wants paused",
+        "label_top": "RUSSIA",
+        "label_bottom": "UKRAINE",
+        "footnote": "Three 48-hour truces are planned between 23 December and 8 January.",
+        "caption": "Zelenskyy says most breaches of the truce were in frontline communities.",
+        "countries": [
+          "Ukraine",
+          "Russia",
+          "Poland"
+        ]
+      },
+      "why": "A war on Europe's doorstep, now nearly five years old, shapes its defence and diplomacy. A lasting ceasefire would be a major change.",
+      "sources": [
+        {
+          "outlet": "CBS News/AP",
+          "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  TRADE AND CHIPS",
+      "headline": "A US-China Trade Truce Is Extended, but Europe Objects to New Chip Rules",
+      "deck": "The world's two biggest economies kept their tariff ceasefire going to July 2027, while a new US law on chip exports alarmed the EU and the Netherlands.",
+      "body": [
+        "When the US and China fight over trade, Europe feels it through prices and supplies. So it mattered that on Christmas Eve the two countries extended their trade truce by six months, to 10 July 2027. It had been due to run out on 10 January.",
+        "The truce began in Busan, South Korea, in October 2025, after a dispute in which the US put tariffs of up to 145% on Chinese goods and China hit back with export curbs on key materials. Under the extension, current US tariffs stay as they are, and the US expects China to keep supplying rare earths and other key materials. US officials said it \"avoids unnecessary disruption to the economy\".",
+        "But a second move in Washington worries Europe more. Congress has passed the Export Controls Modernization Act of 2026, which tightens China's access to advanced AI chips and the machines that make them. The US could extend the rules to chipmaking equipment made abroad if allies such as Japan and the Netherlands do not copy them. President Trump has not signed it yet; asked if he would, he said \"We'll see.\"",
+        "That matters because the Netherlands is home to ASML, a maker of chipmaking machines. The Dutch government called the bill \"unnecessary and ill-advised\", and Japan's trade minister said it could undermine cooperation. European Council President Antonio Costa said rules that reach beyond a country's borders work against cooperation and asked for talks, and the European Commission said the EU was ready to protect its interests."
+      ],
+      "illustration": {
+        "title": "A truce in trade",
+        "subtitle": "US and China, to 2027",
+        "motif": "ship",
+        "caption": "Current US tariffs on Chinese goods stay in place under the extended truce."
+      },
+      "connect": "Rare earths link this story to Europe's factories: an analyst warned that limits on China's rare earth exports could push prices sharply higher.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "US and China extend trade truce until July 2027 despite tensions over chip restrictions",
+          "url": "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions"
+        }
+      ]
+    },
+    "uk": {
+      "kicker": "UNITED KINGDOM  •  PARLIAMENT",
+      "headline": "Burnham's Plan Would Swap the Lords for an Elected Senate",
+      "deck": "The prime minister wants about 400 elected senators in place of 792 appointed peers.",
+      "body": [
+        "Britain's Parliament has two chambers. The elected House of Commons, with 650 MPs, makes most decisions, while the House of Lords, which dates back to the 14th century, checks and revises laws. Its 792 members are not elected, and most are in their 70s or 80s.",
+        "Prime Minister Andy Burnham wants to change that. His 200-page \"Hope for Britain\" plan, published on 17 December, would replace the Lords with a Senate of the Nations and Regions. About 400 senators would be elected from lists drawn up by political parties, and they would keep the power to revise and amend bills.",
+        "Burnham said the aim was to \"restore control to the British people\", with a law before 2029.",
+        "Critics are lining up. The Lord Speaker, Lord Forsyth, warned a Senate could cost more and cause US-style deadlock between two elected chambers. Conservative leader Kemi Badenoch called it \"half-baked\". Buckingham Palace said it was discussing the practical details with the government."
+      ],
+      "why": "Who checks the laws, and how they get the job, decides how much power voters have over the whole system.",
+      "also": [
+        "UK growth for July to September was revised down to 0.6%, from 0.7%, and October showed no growth.",
+        "Christmas jobs hit 2% of UK job adverts on 11 November, the highest share since at least 2018."
+      ],
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+          "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "UK economy grows less than thought in third quarter as growth outlook weakens",
+          "url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Christmas jobs: Why did UK ads jump, and is Europe hiring too?",
+          "url": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too"
+        }
+      ]
+    },
+    "europe": {
+      "kicker": "EUROPE  •  SPAIN",
+      "headline": "Spain Stays Out of Eurovision 2027 Over Israel",
+      "deck": "Spain's public broadcaster voted 10 to 5 to boycott the song contest for a second year.",
+      "body": [
+        "Eurovision is meant to bring Europe together through music, but it is now splitting over Israel. On 23 December, the board of RTVE, Spain's public broadcaster, voted 10 to 5 to keep Spain out of the 2027 contest because Israel's broadcaster is taking part.",
+        "Spain is not alone. Ireland, Iceland and the Netherlands are also staying away for a second year for the same reason. The European Broadcasting Union, which runs Eurovision, has changed its voting rules and hopes Spain will return.",
+        "The decision has also become part of Spanish politics. Alberto Nunez Feijoo, whose People's Party won the most votes in November's election, called it \"childishness and hypocrisy\". The 2027 contest will be held in Burgas, Bulgaria, in May, with 36 countries, one more than this year. Canada will take part for the first time."
+      ],
+      "chart": {
+        "title": "How RTVE's board voted",
+        "subtitle": "Votes on Eurovision 2027",
+        "labels": [
+          "Stay out",
+          "Return"
+        ],
+        "values": [
+          10,
+          5
+        ],
+        "max": 12,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Votes by RTVE's board on 23 December."
+      },
+      "why": "Boycotts are one way countries show what they think about a war, even in places like a song contest.",
+      "analyst": "Should a song contest keep politics out, or is staying away a fair way to make a point?",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Spain confirms Eurovision 2027 boycott over Israel's participation",
+          "url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Switzerland: The government is considering cutting the motorway speed limit from 120 km/h to 80 km/h to save diesel during a fuel shortage.",
+        "United Nations: Catherine Pollard, a diplomat from Guyana, will lead the UN for two months from 1 January while the Security Council searches for a new chief."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Ceasefire",
+          "def": "An agreement to stop fighting. Today: European leaders called for a full and continuous ceasefire until 8 January."
+        },
+        {
+          "word": "Rare earths",
+          "def": "Metals used in electronics and magnets. Today: the US expects China to keep supplying rare earths."
+        },
+        {
+          "word": "Senate",
+          "def": "An elected chamber that checks a country's laws. Today: Burnham wants a Senate to replace the House of Lords."
+        },
+        {
+          "word": "Boycott",
+          "def": "Refusing to take part in something as a protest. Today: Spain will boycott Eurovision 2027."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "The first Eurovision Song Contest was held in 1956, in Lugano, Switzerland."
+    },
+    "sports": {
+      "title": "FORMULA 1",
+      "body": "<b>Kimi Antonelli</b>, the 20-year-old Mercedes driver from Bologna who won the 2026 world title, met Pope Leo XIV and gave him a signed helmet. He is the first Italian F1 champion since Alberto Ascari in 1953.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Kimi Antonelli welcomed by Pope Leo XIV and Meloni after F1 world title",
+          "url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the New Year truce in Ukraine, from 31 December to 2 January, goes ahead.",
+        "Whether President Trump signs the new US law on chip exports."
+      ]
+    },
+    "quote": {
+      "text": "A pause is only a promise until it holds.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+    "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+    "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens",
+    "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too",
+    "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
+    "https://www.euronews.com/2026/12/23/switzerland-mulls-80-kmh-motorway-limit-to-save-fuel-amid-diesel-crunch",
+    "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Until when do European leaders want a continuous ceasefire?",
+        "options": [
+          "31 December",
+          "8 January",
+          "1 March"
+        ],
+        "answer": 1,
+        "why": "They called for a ceasefire from 24 December to 8 January.",
+        "story": "lead"
+      },
+      {
+        "q": "How long is each of the three US-brokered truces?",
+        "options": [
+          "24 hours",
+          "48 hours",
+          "One week"
+        ],
+        "answer": 1,
+        "why": "Each truce lasts 48 hours.",
+        "story": "lead"
+      },
+      {
+        "q": "Which European country is home to chip-machine maker ASML?",
+        "options": [
+          "The Netherlands",
+          "Germany",
+          "Italy"
+        ],
+        "answer": 0,
+        "why": "The paper says the Netherlands is home to ASML.",
+        "story": "world"
+      },
+      {
+        "q": "About how many senators would Burnham's new Senate have?",
+        "options": [
+          "400",
+          "650",
+          "792"
+        ],
+        "answer": 0,
+        "why": "About 400 senators would be elected from party lists.",
+        "story": "uk"
+      },
+      {
+        "q": "Where will Eurovision 2027 be held?",
+        "options": [
+          "Vienna, Austria",
+          "Madrid, Spain",
+          "Burgas, Bulgaria"
+        ],
+        "answer": 2,
+        "why": "The 2027 contest will be held in Burgas, Bulgaria.",
+        "story": "europe"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The US-China trade truce now runs to 10 July 2027.",
+        "true": true,
+        "why": "It was extended by six months, to 10 July 2027.",
+        "story": "world"
+      },
+      {
+        "claim": "RTVE's board voted 10 to 5 to return to Eurovision.",
+        "true": false,
+        "why": "The 10 votes were to stay out; 5 were to return.",
+        "story": "europe"
+      },
+      {
+        "claim": "The House of Lords has 792 members.",
+        "true": true,
+        "why": "The paper says its 792 members are not elected.",
+        "story": "uk"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Ukraine",
+        "lat": 49.0,
+        "lon": 31.5,
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Netherlands",
+        "lat": 52.37,
+        "lon": 4.9,
+        "countries": [
+          "United States",
+          "China",
+          "Netherlands"
+        ]
+      },
+      {
+        "story": "uk",
+        "place": "London",
+        "lat": 51.5,
+        "lon": -0.12,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "story": "europe",
+        "place": "Burgas",
+        "lat": 42.5,
+        "lon": 27.47,
+        "countries": [
+          "Spain",
+          "Bulgaria"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many violations did Russia's Defence Ministry claim?",
+        "answer": 346,
+        "prefix": "",
+        "unit": "violations",
+        "min": 0,
+        "max": 1000,
+        "why": "Russia claimed 346 Ukrainian violations of the truce."
+      },
+      {
+        "story": "world",
+        "q": "What was the highest US tariff on Chinese goods during the dispute, in per cent?",
+        "answer": 145,
+        "prefix": "",
+        "unit": "%",
+        "min": 0,
+        "max": 300,
+        "why": "The US put tariffs of up to 145% on Chinese goods."
+      }
+    ],
+    "analyst": {
+      "domino": null,
+      "call": {
+        "story": "lead",
+        "question": "Should European leaders accept three short truces now, or hold out for one long ceasefire?",
+        "premise": "Russia and Ukraine agreed to three 48-hour truces, and European leaders want one continuous ceasefire to 8 January.",
+        "evidence": "called for a \"full and continuous ceasefire\" between Russia and Ukraine, on land, in the sky and at sea, from 24 December to 8 January.",
+        "framing": "Hypothetical decision based on this story",
+        "options": [
+          {
+            "label": "Back the three short truces",
+            "benefit": "They are already agreed by both sides, so families get some calm days now.",
+            "cost": "Fighting can restart between the pauses, and each side already accuses the other of breaking them."
+          },
+          {
+            "label": "Push hard for one long ceasefire",
+            "benefit": "An unbroken pause could save more lives and give more time for talks.",
+            "cost": "Russia has not agreed to extend it, so pushing could cause arguments that put the short truces at risk."
+          }
+        ],
+        "reflection": "What evidence, such as how many breaches are reported, could change your decision?"
+      }
+    },
+    "easy": {
+      "lead": {
+        "headline": "Europe wants a longer pause in the Ukraine war",
+        "body": [
+          "Russia and Ukraine are at war. The US helped them agree to three short pauses, called truces. Each one lasts 48 hours.",
+          "The first began on 23 December. Each side says the other broke it. Russia claimed 346 breaks. Ukraine said Russia kept attacking towns near the front line.",
+          "Leaders from France, Germany, Italy, Poland, the UK and the EU want one long pause instead. They asked for a ceasefire until 8 January."
+        ]
+      },
+      "world": {
+        "headline": "The US and China keep their trade truce",
+        "body": [
+          "The US and China had a big fight over trade. The US put taxes of up to 145% on Chinese goods.",
+          "Now they have agreed to keep a truce, or pause, until July 2027. The US expects China to keep selling rare earths and other key materials.",
+          "But a new US law on computer chips worries Europe. The Netherlands, home to a chip-machine maker, called it unnecessary."
+        ]
+      },
+      "uk": {
+        "headline": "A plan to replace the House of Lords",
+        "body": [
+          "The UK Parliament has two parts. The elected House of Commons makes most decisions. The House of Lords checks laws. Its 792 members are not elected.",
+          "Prime Minister Andy Burnham wants to replace the Lords with an elected Senate of about 400 people. He wants a law before 2029.",
+          "Some critics say a Senate could cost more. They also fear deadlock, when two chambers cannot agree."
+        ]
+      },
+      "europe": {
+        "headline": "Spain will skip Eurovision 2027",
+        "body": [
+          "Eurovision is a big song contest held every year. Spain's public TV company voted 10 to 5 to stay out of the 2027 contest.",
+          "The reason is that Israel is taking part. Ireland, Iceland and the Netherlands are staying away too.",
+          "The people who run the contest hope Spain will come back. The 2027 contest will be in Burgas, Bulgaria, in May, with 36 countries."
+        ]
+      }
+    }
+  },
+  "threads": {
+    "lead": "russia-ukraine"
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-25",
+  "volume": 1,
+  "issue": 35,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UKRAINE",
+      "headline": "A Christmas Pause in the Fighting Begins in Ukraine",
+      "deck": "Russia and Ukraine agreed to stop for 48 hours, the first of three holiday truces.",
+      "body": [
+        "Russia and Ukraine have been at war for nearly five years. This week they agreed to three short pauses in the fighting, each lasting 48 hours. A pause like this is called a truce. The United States helped arrange them.",
+        "The first truce began late on 23 December and was set to end on Christmas Day. The next are planned for New Year and for Orthodox Christmas, from 6 to 8 January, when many people there celebrate.",
+        "The pause was not perfect. Russia said Ukraine broke it 346 times. Ukraine's president, Volodymyr Zelenskyy, said Russia attacked towns near the front line, but fired no missiles. Nobody could check either side's claims.",
+        "Zelenskyy wants one long pause instead. European leaders asked for a full ceasefire from 24 December to 8 January."
+      ],
+      "map": {
+        "title": "Where the holiday truce applies",
+        "label_top": "RUSSIA",
+        "label_bottom": "UKRAINE",
+        "footnote": "Each of the three pauses is planned to last 48 hours.",
+        "caption": "Ukraine says most breaks of the truce happened in towns near the front line.",
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      "why": "Even a short pause can mean a calmer holiday for families near the fighting.",
+      "sources": [
+        {
+          "outlet": "CBS News/AP",
+          "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  SPACE",
+      "headline": "A Supermoon Lights Up Christmas Eve",
+      "deck": "It was the closest full moon of the whole year.",
+      "body": [
+        "If you looked up on the night of 23 to 24 December, you may have seen a bright, big full moon. It was a supermoon: a full moon that happens when the Moon is at or near its closest point to Earth.",
+        "That closest point exists because the Moon travels around Earth on an oval path, not a circle. This time it was 356,740 kilometres away, compared with about 406,000 kilometres for the full moon on 31 May.",
+        "A supermoon can look up to 14 per cent larger than a full moon at its farthest point. It can also look 30 per cent brighter. No telescope is needed: just a clear sky and a wide, open spot, such as a hill.",
+        "There are more to come. The next two supermoons rise on 22 January and 20 February, so families can plan a moon-watching night. Moonrise and moonset are the best times to look."
+      ],
+      "chart": {
+        "title": "Two full moons, two distances",
+        "subtitle": "Kilometres from Earth",
+        "labels": [
+          "31 May",
+          "23-24 December"
+        ],
+        "values": [
+          406000,
+          356740
+        ],
+        "max": 450000,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "The Christmas Eve supermoon was the closer of the two."
+      },
+      "connect": "The Moon's pull helps make the sea's tides. A supermoon makes them only a few centimetres bigger than usual.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "A magical 'Super-Supermoon' rises tonight",
+          "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  WEATHER",
+      "headline": "A Big Storm Slows Holiday Trips Across the East",
+      "deck": "Snow, wind and heavy rain hit just as millions of people travelled for Christmas.",
+      "body": [
+        "More than 121 million Americans were expected to travel around Christmas this year. Just as many set off, a powerful storm arrived. It brought snow to the middle of the country and strong wind and rain to the East Coast.",
+        "On Wednesday, the busiest travel day, more than 10,000 flights were delayed. On Thursday, strong winds stopped planes at airports in New York City and nearby Newark. Some airlines let people change their tickets for free.",
+        "On the roads, parts of Iowa got more than a foot of snow, and drivers were stranded. In New York City, a road through Central Park flooded. More than 260,000 homes and businesses lost power on Thursday morning."
+      ],
+      "why": "Storms like this show why families check the weather and their flights before a trip.",
+      "also": [
+        "NORAD, a US and Canadian defence group, tracked Santa for the 71st year, helped by about 1,000 volunteers.",
+        "Film star and director Clint Eastwood died at age 96."
+      ],
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+          "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+        },
+        {
+          "outlet": "CBS Philadelphia",
+          "title": "Airlines waive change fees ahead of Christmas storm",
+          "url": "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+          "url": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Trade: The United States and China agreed to keep their trade truce, a pause in their fight over taxes on goods, until July 2027.",
+        "United Nations: Catherine Pollard, a diplomat from Guyana, will lead the UN for two months from 1 January."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "Why might a short pause in a war still matter to a family?",
+        "What would we pack or plan if a storm hit on a travel day?",
+        "Where could our family go to watch the next supermoon?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  WEATHER",
+      "headline": "Thick Fog Covers Delhi and Slows Trains and Planes",
+      "deck": "Weather experts issued a red alert, their most serious warning.",
+      "body": [
+        "Fog is a cloud that sits close to the ground. On Wednesday night it grew so thick in Delhi that people at the city's main weather station, Safdarjung, could not see anything at all. The India Meteorological Department, the country's weather service, issued a red alert.",
+        "For hours early on Thursday, people there could see only about 50 metres ahead. Drivers slowed down and turned on their fog lights.",
+        "The fog also slowed travel. DD News said 35 flights were cancelled and more than 67 trains were late. Two airlines, Air India and IndiGo, offered passengers their money back or a free change of flight.",
+        "The air was unhealthy, too. Delhi's air quality score was 370, which counts as very poor. The weather service said thick fog would return on Christmas Day."
+      ],
+      "why": "Winter fog changes how millions of people in north India get to school, work and family visits.",
+      "sources": [
+        {
+          "outlet": "ThePrint/PTI",
+          "title": "'Red alert' issued as dense fog blankets Delhi, visibility drops to zero at Safdarjung",
+          "url": "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/"
+        },
+        {
+          "outlet": "DD News",
+          "title": "Dense fog disrupts 35 flights in Delhi, delays over 67 trains",
+          "url": "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/"
+        },
+        {
+          "outlet": "Business Standard",
+          "title": "Air India, IndiGo offer full refunds as dense fog disrupts Delhi flights",
+          "url": "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html"
+        }
+      ]
+    },
+    "sports": {
+      "title": "CRICKET",
+      "body": "<b>India win the T20 series!</b> India beat Sri Lanka by 30 runs in Cuttack to lead the three-match series 2-0. Ishan Kishan hit 82. It was India's 2,000th international match.",
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "title": "Kishan's 82, Arshdeep's early strikes power India to series-clinching win over Sri Lanka in their 2,000th international match",
+          "url": "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match"
+        },
+        {
+          "outlet": "ThePrint",
+          "title": "Iyer lauds Kishan, bowlers as India take unassailable 2-0 lead",
+          "url": "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the next holiday pause in Ukraine, from 31 December to 2 January, goes ahead.",
+        "Whether thick fog returns to Delhi on Christmas Day, as forecast."
+      ]
+    },
+    "quote": {
+      "text": "Peace often starts with a pause.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+    "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+    "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/",
+    "https://www.cbsnews.com/news/santa-tracker-2026/",
+    "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+    "https://theprint.in/india/red-alert-issued-as-dense-fog-blankets-delhi-visibility-drops-to-zero-at-safdarjung/3135106/",
+    "https://ddnews.gov.in/en/dense-fog-disrupts-35-flights-in-delhi-delays-over-67-trains/",
+    "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html",
+    "https://www.tribuneindia.com/news/sports/kishans-82-arshdeeps-early-strikes-power-india-to-series-clinching-win-over-sri-lanka-in-their-2000th-international-match",
+    "https://theprint.in/sport/iyer-lauds-kishan-bowlers-as-india-take-unassailable-2-0-lead/3135985/",
+    "https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions",
+    "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How long does each holiday truce last?",
+        "options": [
+          "48 hours",
+          "Two weeks",
+          "One hour"
+        ],
+        "answer": 0,
+        "why": "Each pause lasts 48 hours, or two days.",
+        "story": "lead"
+      },
+      {
+        "q": "Why does a supermoon happen?",
+        "options": [
+          "The Moon gets bigger",
+          "The Moon's path is an oval",
+          "The Sun is closer"
+        ],
+        "answer": 1,
+        "why": "The Moon travels on an oval path, so sometimes it is closer to Earth.",
+        "story": "world"
+      },
+      {
+        "q": "How many flights were delayed on Wednesday in the US?",
+        "options": [
+          "About 100",
+          "About 1,000",
+          "More than 10,000"
+        ],
+        "answer": 2,
+        "why": "More than 10,000 flights were delayed on the busiest travel day.",
+        "story": "us"
+      },
+      {
+        "q": "What is fog?",
+        "options": [
+          "A cloud close to the ground",
+          "Smoke from fires",
+          "A kind of rain"
+        ],
+        "answer": 0,
+        "why": "Fog is a cloud that sits close to the ground.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The second holiday truce is planned for New Year.",
+        "true": true,
+        "why": "It is planned from 31 December to 2 January.",
+        "story": "lead"
+      },
+      {
+        "claim": "Delhi's air quality score was 370, which counts as good.",
+        "true": false,
+        "why": "A score of 370 counts as very poor.",
+        "story": "india"
+      },
+      {
+        "claim": "Parts of Iowa got more than a foot of snow.",
+        "true": true,
+        "why": "The paper says parts of Iowa got more than a foot of snow.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Ukraine",
+        "lat": 49.0,
+        "lon": 31.5,
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "New York City",
+        "lat": 40.71,
+        "lon": -74.01,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Delhi",
+        "lat": 28.61,
+        "lon": 77.21,
+        "countries": [
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "us",
+        "q": "How many million Americans were expected to travel around Christmas?",
+        "answer": 121,
+        "prefix": "",
+        "unit": "million",
+        "min": 20,
+        "max": 250,
+        "why": "More than 121 million people were expected to travel."
+      },
+      {
+        "story": "india",
+        "q": "How many metres ahead could people see at Safdarjung early on Thursday?",
+        "answer": 50,
+        "prefix": "",
+        "unit": "metres",
+        "min": 0,
+        "max": 500,
+        "why": "For hours they could see only about 50 metres ahead."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning, and happy Christmas! This is The Breakfast Table for Friday, 25 December 2026. Today: a holiday pause in a war, a storm on a busy travel day, and fog so thick that people in Delhi could not see.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's begin in Ukraine. Russia and Ukraine have been at war for nearly five years. This week they agreed to three short pauses in the fighting, each lasting 48 hours. A pause like this is called a truce.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "A holiday truce"
+        },
+        {
+          "who": "sam",
+          "text": "Who helped arrange them?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "The United States. The first pause started late on 23 December and was set to end on Christmas Day. The others are planned for New Year and for Orthodox Christmas, from 6 to 8 January, when many people there celebrate.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Did everyone stop fighting?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Not completely. Russia said Ukraine broke it 346 times. Ukraine's president said Russia attacked towns near the front line, but fired no missiles. Nobody could check either side's claims.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Ukraine's president wants one long pause instead, and European leaders asked for a full ceasefire until 8 January.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Now to the United States, where more than 121 million people were expected to travel around Christmas. Just as many set off, a powerful storm arrived.",
+          "section": "story",
+          "story": "us",
+          "chapter": "Storm on the road"
+        },
+        {
+          "who": "sam",
+          "text": "What kind of storm?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Snow in the middle of the country, and strong wind and rain on the East Coast. Parts of Iowa got more than a foot of snow. On Wednesday, the busiest travel day, more than 10,000 flights were delayed.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "sam",
+          "text": "Why would wind stop a plane?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "On Thursday, strong winds stopped planes at airports in New York City and nearby Newark. Some airlines let people change their tickets for free. More than 260,000 homes and businesses lost power that morning.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Our last story is in India, where something quieter caused trouble: fog. Fog is a cloud that sits close to the ground.",
+          "section": "story",
+          "story": "india",
+          "chapter": "Fog in Delhi"
+        },
+        {
+          "who": "sam",
+          "text": "How thick was it?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "At Delhi's main weather station, people could not see anything at all late on Wednesday. For hours early on Thursday, they could see only about 50 metres ahead. India's weather service issued a red alert, its most serious warning. Drivers slowed down and turned on their fog lights.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "Did that slow down trains and planes?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Yes. DD News said 35 flights were cancelled and more than 67 trains were late. The air was unhealthy too, with an air quality score of 370, which counts as very poor.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "How long does each holiday truce last?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "48 hours Each pause lasts 48 hours, or two days.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "What is fog?",
+          "section": "quiz_question",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "A cloud close to the ground Fog is a cloud that sits close to the ground.",
+          "section": "quiz_answer",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "What would we pack or plan if a storm hit on a travel day?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "That's all for today. Happy Christmas, and see you next time at The Breakfast Table!",
+          "section": "close"
+        }
+      ]
+    }
+  },
+  "threads": {
+    "lead": "russia-ukraine"
+  }
+}
