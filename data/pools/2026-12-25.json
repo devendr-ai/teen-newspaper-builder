@@ -988,6 +988,47 @@
       "primary": true
      }
     ]
+   },
+   {
+    "id": "uk-gdp-q3",
+    "headline": "UK growth revised down to 0.6% for July to September",
+    "what_happened": "The ONS revised UK growth for July to September 2026 to 0.6%, down from 0.7%, and October showed zero growth.",
+    "why_it_matters": "Slower growth and higher energy bills in January could squeeze households.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Office for National Statistics revised UK GDP growth for July to September 2026 to 0.6%, down from an initial estimate of 0.7%.",
+      "source_url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+     },
+     {
+      "fact": "Growth in April to June was unrevised at 0.5%; construction shrank in the third quarter and October showed zero growth.",
+      "source_url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+     },
+     {
+      "fact": "Household energy bills are set to rise sharply in January, and the Bank of England may raise rates early in 2027.",
+      "source_url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Q3 growth revised",
+      "value": 0.6,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+     }
+    ],
+    "geography": "United Kingdom",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "UK economy grows less than thought in third quarter as growth outlook weakens",
+      "url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens",
+      "published": "2026-12-22",
+      "primary": true
+     }
+    ]
    }
   ]
  },
