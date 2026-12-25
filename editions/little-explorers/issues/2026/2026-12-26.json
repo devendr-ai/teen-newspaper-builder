@@ -1,0 +1,285 @@
+{
+  "edition": "little-explorers",
+  "date": "2026-12-26",
+  "volume": 1,
+  "issue": 7,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  SPACE",
+      "headline": "A Big, Bright Moon for Christmas Eve",
+      "deck": "The Moon came closer to Earth than at any other full moon this year.",
+      "body": [
+        "Did you see the Moon on Christmas Eve? It was a full moon, round and bright. It was also a supermoon.",
+        "A supermoon is a full moon that comes when the Moon is close to Earth. The Moon goes around Earth on an oval path, like an egg shape. So sometimes it is nearer, and sometimes it is farther away.",
+        "On the night of December 23 to 24, the Moon was 356,740 kilometres away. That made it the closest full moon of the year. On May 31, the full moon was about 406,000 kilometres away.",
+        "A supermoon can look a bit bigger and brighter than a faraway full moon. You do not need a telescope to see one. You just need a clear sky.",
+        "Did you miss it? More supermoons are coming, on January 22 and February 20."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "HOW FAR AWAY WAS THE MOON?",
+        "caption": "The Christmas Eve full moon was closer to Earth than the full moon on May 31.",
+        "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+        "unit": "kilometres from Earth",
+        "items": [
+          {
+            "label": "May 31",
+            "value": 406000,
+            "evidence": "about 406,000 kilometres away"
+          },
+          {
+            "label": "December 23 to 24",
+            "value": 356740,
+            "evidence": "356,740 kilometres away"
+          }
+        ]
+      },
+      "why": "A supermoon shows us that the Moon does not stay the same distance from Earth.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "A magical 'Super-Supermoon' rises tonight",
+          "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  BETHLEHEM",
+      "headline": "Music Fills a Little Town at Christmas",
+      "deck": "Bands marched through Bethlehem, and more visitors came back.",
+      "body": [
+        "Bethlehem is a small town near the city of Jerusalem. Christians believe Jesus was born there.",
+        "On Christmas Eve, thousands of people came to its big square. Bands of scouts marched by. They played drums and bagpipes. Moms and dads lifted children up so they could see.",
+        "For two years, the town did not have its Christmas party, because of a war nearby. Now the party is back.",
+        "Many families in Bethlehem earn money from visitors. This December, about 140,000 Christian visitors were expected in the country next door, Israel. Last December, there were about 40,000."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "CHRISTMAS VISITORS",
+        "caption": "Christian visitors expected in Israel each December, from Israel's Tourism Ministry.",
+        "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+        "unit": "visitors",
+        "items": [
+          {
+            "label": "Last December",
+            "value": 40000,
+            "evidence": "about 40,000"
+          },
+          {
+            "label": "This December",
+            "value": 140000,
+            "evidence": "about 140,000 Christian visitors"
+          }
+        ]
+      },
+      "why": "When visitors come back, families in Bethlehem can earn money again.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Thousands gather for Christmas in Bethlehem",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  WEATHER",
+      "headline": "A Snowy Storm on a Busy Travel Day",
+      "deck": "Lots of planes were late as families flew home for Christmas.",
+      "body": [
+        "Many families travel to see each other at Christmas. This year, a big storm came at the same time.",
+        "It brought snow, wind and rain. Some places in Iowa got more than a foot of snow.",
+        "Lots of planes had to wait. On Wednesday, more than 10,000 flights were late. On Thursday, more than 7,400 flights were late.",
+        "In Minneapolis, a plane slid off a snowy runway. Everyone got off safely and rode a bus to the airport. No one was hurt. Some airlines let people change their trips for free."
+      ],
+      "chart": {
+        "title": "PLANES THAT WERE LATE",
+        "subtitle": "Flights across the country",
+        "labels": [
+          "Wednesday",
+          "Thursday"
+        ],
+        "values": [
+          10000,
+          7400
+        ],
+        "max": 12000,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "More than this many flights were late each day."
+      },
+      "why": "Storms remind us to check the weather before a trip.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+          "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Major winter storm disrupts US Christmas travel as hundreds of flights cancelled",
+          "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Australia: It was chilly at the beach in Sydney, where Christmas comes in summer. It was the city's coldest Christmas Day since 2012.",
+        "Climate: Scientists found that crushed rock spread on farm fields still pulls a gas that warms Earth out of the air, even when there is acid around."
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  BIRDS",
+      "headline": "Birds Help People Feel Happy",
+      "deck": "Scientists found that people near many kinds of birds were happier.",
+      "body": [
+        "Scientists in Germany asked a big question. Do birds make people happy?",
+        "They looked at answers from about 26,000 people in 26 countries in Europe. The people said how happy they were.",
+        "Then the scientists used maps to see what kinds of birds lived near each person.",
+        "People with many kinds of birds nearby were happier. Trees did not show the same link.",
+        "The scientists think lots of birds may be a sign of a healthy place, full of nature."
+      ],
+      "why": "Looking after places where birds live may help people feel good too.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Bird diversity linked to greater happiness in Europe, German study finds",
+          "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Supermoon",
+          "def": "A full moon that comes when the Moon is close to Earth. Today: A supermoon shone on Christmas Eve."
+        },
+        {
+          "word": "Oval",
+          "def": "A shape like a stretched circle, or an egg. Today: The Moon goes around Earth on an oval path."
+        },
+        {
+          "word": "Runway",
+          "def": "A long road where planes take off and land. Today: A plane slid off a snowy runway."
+        }
+      ]
+    }
+  },
+  "play": {
+    "quiz": [
+      {
+        "q": "What shape is the Moon's path around Earth?",
+        "options": [
+          "A square",
+          "An oval",
+          "A star"
+        ],
+        "answer": 1,
+        "why": "The Moon goes around Earth on an oval path.",
+        "story": "lead"
+      },
+      {
+        "q": "What did the scout bands play in Bethlehem?",
+        "options": [
+          "Drums and bagpipes",
+          "Pianos",
+          "Violins"
+        ],
+        "answer": 0,
+        "why": "Bands of scouts played drums and bagpipes.",
+        "story": "world"
+      },
+      {
+        "q": "Who were happier in the bird study?",
+        "options": [
+          "People near tall trees",
+          "People with no birds",
+          "People with many kinds of birds nearby"
+        ],
+        "answer": 2,
+        "why": "People with many kinds of birds nearby were happier.",
+        "story": "science_and_technology"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "You need a telescope to see a supermoon.",
+        "true": false,
+        "why": "You do not need a telescope. You just need a clear sky.",
+        "story": "lead"
+      },
+      {
+        "claim": "No one was hurt when a plane slid off a snowy runway.",
+        "true": true,
+        "why": "Everyone got off safely, and no one was hurt.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "world",
+        "place": "Bethlehem",
+        "lat": 31.7,
+        "lon": 35.2,
+        "countries": [
+          "Palestine",
+          "Israel"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "Minneapolis",
+        "lat": 44.98,
+        "lon": -93.27,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "science_and_technology",
+        "place": "Europe",
+        "lat": 50.0,
+        "lon": 10.0,
+        "countries": [
+          "Germany"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many kilometres away was the Moon on Christmas Eve?",
+        "answer": 356740,
+        "prefix": "",
+        "unit": "km",
+        "min": 100000,
+        "max": 600000,
+        "why": "It was the closest full moon of the year."
+      },
+      {
+        "story": "science_and_technology",
+        "q": "How many people answered the happiness questions?",
+        "answer": 26000,
+        "prefix": "",
+        "unit": "people",
+        "min": 0,
+        "max": 60000,
+        "why": "About 26,000 people in 26 countries answered."
+      }
+    ]
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+    "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+    "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+    "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+    "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+    "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+    "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+    "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+  ]
+}
