@@ -1,0 +1,213 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-26",
+  "volume": 1,
+  "issue": 40,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  WEST BANK",
+      "headline": "Crowds Fill Bethlehem's Square for Christmas",
+      "deck": "Bethlehem, near Jerusalem, welcomed thousands of people on Christmas Eve.",
+      "body": [
+        "Bethlehem sits in the West Bank, a Palestinian area in the Middle East, close to the city of Jerusalem. Christians believe Jesus was born there more than 2,000 years ago, and the Church of the Nativity stands over the spot.",
+        "On Christmas Eve, thousands of people filled Manger Square, the open space in front of the church. Scout bands marched with drums and bagpipes. Later came a Mass at midnight.",
+        "Most of the crowd came from nearby towns such as Beit Jala and Beit Sahour. By midday, only a few visitors had arrived from other countries.",
+        "For two years, the town called off Christmas because of the war in Gaza. Smaller celebrations returned last year, and this year felt bigger."
+      ],
+      "map": {
+        "title": "Where Bethlehem is",
+        "label_top": "ISRAEL",
+        "label_bottom": "WEST BANK: BETHLEHEM",
+        "footnote": "Bethlehem is close to Jerusalem.",
+        "caption": "Bethlehem is in the West Bank, a Palestinian area in the Middle East.",
+        "countries": [
+          "Israel",
+          "Palestine"
+        ],
+        "place": "Jerusalem"
+      },
+      "why": "Bethlehem depends on visitors, so a busier Christmas helps the families who live there.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Thousands gather for Christmas in Bethlehem",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  SWITZERLAND",
+      "headline": "Measles in Basel Sends Doctors Searching in Three Countries",
+      "deck": "Health workers are checking on people in three countries.",
+      "body": [
+        "Basel is a Swiss city on the borders with France and Germany. In mid-December, officials there found three cases of measles, an illness that spreads through the air when someone coughs, sneezes or talks.",
+        "One sick person had visited three hospitals, so officials listed 352 people who might have caught it, including 17 in France and 12 in Germany. By 22 December, 73 people were staying home, including nine babies too young for the vaccine."
+      ],
+      "chart": {
+        "title": "People who may have caught measles",
+        "subtitle": "Where some of them are",
+        "labels": [
+          "City",
+          "Region",
+          "France",
+          "Germany"
+        ],
+        "values": [
+          167,
+          134,
+          17,
+          12
+        ],
+        "max": 200,
+        "value_prefix": "",
+        "highlight_after": 2,
+        "caption": "City and Region are both in Switzerland."
+      },
+      "why": "Diseases can cross borders, so neighbours work together to stop them.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
+          "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ukraine: Ukraine asked for the Christmas pause in fighting to last two more weeks.",
+        "Australia: Sydney had its coldest Christmas Day since 2012."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia agrees to a longer pause in Ukraine.",
+        "Whether Basel finds more measles cases before New Year."
+      ]
+    }
+  },
+  "play": {
+    "quiz": [
+      {
+        "q": "Which big city is Bethlehem close to?",
+        "options": [
+          "Jerusalem",
+          "Basel",
+          "Sydney"
+        ],
+        "answer": 0,
+        "why": "The paper says Bethlehem is close to Jerusalem.",
+        "story": "lead"
+      },
+      {
+        "q": "What is the open space in front of the Church of the Nativity called?",
+        "options": [
+          "Market Square",
+          "Manger Square",
+          "Star Square"
+        ],
+        "answer": 1,
+        "why": "People gathered in Manger Square, in front of the church.",
+        "story": "lead"
+      },
+      {
+        "q": "Which two countries share borders with Basel?",
+        "options": [
+          "Italy and Spain",
+          "Austria and Poland",
+          "France and Germany"
+        ],
+        "answer": 2,
+        "why": "Basel is right on the borders with France and Germany.",
+        "story": "world"
+      },
+      {
+        "q": "How many people were staying home by 22 December?",
+        "options": [
+          "73",
+          "7",
+          "730"
+        ],
+        "answer": 0,
+        "why": "By 22 December, 73 people were staying home.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Scout bands marched with drums and bagpipes in Bethlehem.",
+        "true": true,
+        "why": "Scout bands marched with drums and bagpipes on Christmas Eve.",
+        "story": "lead"
+      },
+      {
+        "claim": "Most of the crowd in Bethlehem came from other countries.",
+        "true": false,
+        "why": "Most came from nearby towns; only a few visitors had come from abroad by midday.",
+        "story": "lead"
+      },
+      {
+        "claim": "Nine babies are among the people staying home in Basel.",
+        "true": true,
+        "why": "Nine of the 73 are babies too young for the vaccine.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Bethlehem",
+        "lat": 31.7,
+        "lon": 35.2,
+        "countries": [
+          "Palestine",
+          "Israel"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Basel",
+        "lat": 47.56,
+        "lon": 7.59,
+        "countries": [
+          "Switzerland",
+          "France",
+          "Germany"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many people did officials list as maybe having caught measles?",
+        "answer": 352,
+        "prefix": "",
+        "unit": "people",
+        "min": 0,
+        "max": 1000,
+        "why": "Officials listed 352 people after one sick person visited three hospitals."
+      },
+      {
+        "story": "world",
+        "q": "How many people in France were on the measles list?",
+        "answer": 17,
+        "prefix": "",
+        "unit": "people",
+        "min": 0,
+        "max": 60,
+        "why": "Officials listed 17 people in France among those who might have caught measles."
+      }
+    ]
+  },
+  "sources": [
+    "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+    "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+    "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+    "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+  ]
+}

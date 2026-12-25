@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-26",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "junior-daily": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "junior-explorer": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "lab-notebook": {
+   "status": "passed",
+   "reason": "due",
+   "poster": null
+  },
+  "little-explorers": {
+   "status": "passed",
+   "reason": "due",
+   "poster": "passed"
+  }
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {
+    "headline": "A US-brokered Christmas truce begins between Russia and Ukraine, with both sides alleging violations",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    ]
+   },
+   {
+    "headline": "On the truce's second day, Russia and Ukraine trade blame and Ukraine asks for two more weeks",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    ]
+   },
+   {
+    "headline": "SpaceX catches both parts of its Starship rocket for the first time",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+    ]
+   }
+  ],
+  "note": "primary pages were already read in full during research"
+ }
+}
