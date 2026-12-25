@@ -53,25 +53,6 @@
         "For two years, the town did not have its Christmas party, because of a war nearby. Now the party is back.",
         "Many families in Bethlehem earn money from visitors. This December, about 140,000 Christian visitors were expected in the country next door, Israel. Last December, there were about 40,000."
       ],
-      "visual": {
-        "type": "bars",
-        "title": "CHRISTMAS VISITORS",
-        "caption": "Christian visitors expected in Israel each December, from Israel's Tourism Ministry.",
-        "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
-        "unit": "visitors",
-        "items": [
-          {
-            "label": "Last December",
-            "value": 40000,
-            "evidence": "about 40,000"
-          },
-          {
-            "label": "This December",
-            "value": 140000,
-            "evidence": "about 140,000 Christian visitors"
-          }
-        ]
-      },
       "why": "When visitors come back, families in Bethlehem can earn money again.",
       "sources": [
         {
@@ -84,7 +65,13 @@
           "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
           "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
         }
-      ]
+      ],
+      "illustration": {
+        "title": "CHRISTMAS IN BETHLEHEM",
+        "subtitle": "Near Jerusalem",
+        "motif": "skyline",
+        "caption": "An illustration of a town. Thousands of people filled Bethlehem's big square on Christmas Eve."
+      }
     },
     "us": {
       "kicker": "UNITED STATES  •  WEATHER",

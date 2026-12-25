@@ -279,15 +279,15 @@
   "play": {
     "quiz": [
       {
-        "q": "What are the tower arms that caught Starship nicknamed?",
+        "q": "About what share of Bethlehem's residents depend on tourism-related businesses?",
         "options": [
-          "The chopsticks",
-          "The tongs",
-          "The pincers"
+          "About 20%",
+          "About 50%",
+          "About 80%"
         ],
-        "answer": 0,
-        "why": "The launch tower's mechanical arms are nicknamed the chopsticks.",
-        "story": "lead"
+        "answer": 2,
+        "why": "The local government says about 80% of residents depend on tourism-related businesses.",
+        "story": "history_and_geography"
       },
       {
         "q": "How long was each holiday truce in Ukraine planned to last?",

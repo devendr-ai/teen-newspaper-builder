@@ -1,0 +1,1705 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "ukraine-truce-day-two",
+    "headline": "On the truce's second day, Russia and Ukraine trade blame and Ukraine asks for two more weeks",
+    "what_happened": "On Christmas Day, the second day of a 48-hour US-brokered truce, officials on both sides reported attacks along the front line. Ukraine asked for the truce to be extended by two weeks into January; Moscow had not responded.",
+    "why_it_matters": "Whether the short holiday pause can be stretched into a longer ceasefire is the big question for millions of people living near the front.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Friday 25 December, the second day of a 48-hour Christmas truce, Russian and Ukrainian attacks killed and wounded civilians along the front line, according to officials on both sides.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "The US-brokered ceasefire took effect at 11:01 pm on Wednesday and was set to expire at 11:01 pm on Friday.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "It is the first of three short ceasefires planned to cover Christmas, New Year's and Orthodox Christmas.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Before the truce began, a Russian missile and drone barrage killed 17 people in Ukraine and forced authorities to close a key bridge in Kyiv.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Zelensky said Moscow held off on long-range strikes but accused Russia of breaking the truce with small drones, artillery and firearms.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Officials in Kramatorsk, in the partly occupied Donetsk region, said Russia attacked critical infrastructure, leaving the city without power.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Russia's Defence Ministry claimed, via TASS, that Ukraine broke the ceasefire 3,210 times in 24 hours; Euronews could not independently verify this.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "On Thursday, Putin said the ceasefire was being upheld, with no strikes deep inside Russia or Ukraine.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Ukraine has asked for the truce to be extended by two weeks into January.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "The UK, France, Germany, Italy, Poland, the European Commission and the European Council backed a ceasefire lasting the whole period between the two Christmases.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "Moscow had not yet responded to the calls to extend the truce.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "fact": "In Kyiv, residents enjoyed the relative calm near the Christmas tree at St Sophia Square despite power cuts, but few expected the pause to last.",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "hours in the truce",
+      "value": 48,
+      "unit": "hours",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "label": "violations claimed by Russia",
+      "value": 3210,
+      "unit": "violations",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     },
+     {
+      "label": "extension Ukraine asked for",
+      "value": 2,
+      "unit": "weeks",
+      "source_url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+     }
+    ],
+    "geography": "Russia and Ukraine; Kyiv, Kramatorsk (Donetsk region), Kherson, Zaporizhzhia",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews/AP",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "ukraine-christmas-truce",
+    "headline": "A US-brokered Christmas truce begins between Russia and Ukraine, with both sides alleging violations",
+    "what_happened": "The first of three US-brokered 48-hour holiday ceasefires began on 23 December at 11:01 pm local time and was set to run to the same time on Christmas Day. Russia and Ukraine accused each other of violations, while Putin said it was broadly holding.",
+    "why_it_matters": "It is the first agreed pause in a war that is nearly five years old, and European leaders and Ukraine want it turned into a continuous ceasefire to 8 January.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The truce is the first of three US-brokered 48-hour holiday ceasefires.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "It began on Wednesday 23 December at 11:01 pm local time (4:01 pm EST) and was set to expire at the same time on Christmas Day.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "It followed a deadly barrage of Russian missiles and drones that killed 17 people.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Russia and Ukraine agreed the previous week to three truces: Christmas (23-25 December, Catholic Christmas), New Year (31 December to 2 January) and Orthodox Christmas (6-8 January).",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "President Trump posted on Truth Social that the ceasefire was in effect and wrote: 'I expect both sides to fully honor their commitments.'",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Russia's Defense Ministry claimed 346 Ukrainian violations and said Moscow was 'strictly observing' the truce.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Putin said the ceasefire was being upheld, with no strikes deep inside Russian or Ukrainian territory, and called minor violations 'of no significant consequence'.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Zelenskyy accused Russia of violations with drones, artillery and firearms, mostly in frontline communities, but said Russia had not launched missiles, long-range drones or glide bombs.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "The claims could not be independently verified.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "The US began monitoring the truce through a system run by US European Command, according to Davyd Arakhamia of Ukraine's ruling party; Ukrainian and Russian intelligence officials are in the same group, which reports several times a day.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Kremlin spokesman Dmitry Peskov said Russia was not aware of the US monitoring mechanism, according to Reuters.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Zelenskyy proposed an unbroken truce for the whole period and urged Moscow not to resume the war, which is nearly five years old.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Leaders of France, Germany, Italy, Poland, the UK, the European Council and the European Commission called for a 'full and continuous ceasefire' on land, in the sky and at sea from 24 December to 8 January, and said they were ready to join negotiations.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "fact": "Emergency crews were still working on Thursday in Kyiv, Zaporizhzhia, Dnipro and other cities hit by Russian missile attacks.",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "hours in each truce",
+      "value": 48,
+      "unit": "hours",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "label": "violations claimed by Russia",
+      "value": 346,
+      "unit": "violations",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     },
+     {
+      "label": "planned truces",
+      "value": 3,
+      "unit": "truces",
+      "source_url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+     }
+    ],
+    "geography": "Russia and Ukraine; Kyiv, Zaporizhzhia, Dnipro, Kramatorsk in Donetsk region",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "CBS News/AP",
+      "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Ukraine and allies call on Russia to extend Christmas truce into January",
+      "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january",
+      "published": "2026-12-24",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "pope-christmas-blessing",
+    "headline": "Pope Leo XIV prays for children in war zones in his first Christmas blessing as pope",
+    "what_happened": "On Christmas Day, Pope Leo XIV gave the traditional Urbi et Orbi blessing from St Peter's Square in the Vatican, praying for victims of war in Gaza, Sudan and Ukraine and wishing people a Merry Christmas in 10 languages.",
+    "why_it_matters": "The pope leads the world's 1.4 billion Catholics, and his Christmas message is one of the most watched speeches of the year.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Pope Leo XIV, leader of the world's 1.4 billion Catholics, gave the Urbi et Orbi blessing on Friday 25 December in St Peter's Square, Vatican.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "He prayed for victims in Gaza, Sudan, Ukraine and other conflicts and called for an end to the 'darkness of humanity'.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "He spoke of the 'darkness and cold' faced by children in war-torn regions.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "He said civilian victims in Ukraine were becoming 'ever more numerous', cited 'insufficient humanitarian aid' in Gaza and a 'seemingly endless war' in Sudan.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "He wished people a Merry Christmas in 10 languages, including German, Spanish, Portuguese, Polish, Arabic, Chinese and Latin.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "Before the blessing he made a surprise appearance in the Popemobile.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "Pope Leo XIV is the first American pope.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "At Christmas Day Mass in St Peter's Basilica he warned of 'increasingly complex and urgent' challenges from artificial intelligence and called for more humane technological progress.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "In his first encyclical, 'Magnifica Humanitas', released in May, he named AI the biggest challenge facing humanity and called for strong AI rules.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "fact": "At Christmas Eve Mass he urged people to serve humanity 'especially where it is wounded and humiliated'.",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Catholics worldwide",
+      "value": 1.4,
+      "unit": "billion",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     },
+     {
+      "label": "languages of Christmas greetings",
+      "value": 10,
+      "unit": "languages",
+      "source_url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+     }
+    ],
+    "geography": "Vatican City, inside Rome, Italy; Gaza, Sudan, Ukraine",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in traditional Christmas blessing",
+      "url": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bethlehem-christmas",
+    "headline": "Bethlehem fills Manger Square for Christmas as visitors slowly return",
+    "what_happened": "On Christmas Eve, thousands gathered in Manger Square in Bethlehem, in the Israeli-occupied West Bank, for parades of scout bands and Midnight Mass at the Church of the Nativity. The town had cancelled Christmas for the first two years of the Gaza war.",
+    "why_it_matters": "Bethlehem depends on visitors, and its Christmas shows how war and peace reach a town's everyday life.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Thousands gathered in Manger Square in Bethlehem on Christmas Eve; scout bands played drums and bagpipes, and balloons and lights decorated the square.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Bethlehem is revered as the birthplace of Jesus; the Church of the Nativity is built over the site where Christians believe he was born.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "The Church of the Nativity was built on the spot where Jesus was said to have been born more than 2,000 years ago, and the celebrations end with a midnight Mass there.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     },
+     {
+      "fact": "Bethlehem cancelled Christmas celebrations for the first two years of the Gaza war, which began with Hamas' October 2023 attack; scaled-back celebrations resumed last year.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Israel captured the West Bank in the 1967 Mideast war; the Palestinian Authority has limited self-rule in parts of it, including Bethlehem.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, led a procession from Jerusalem to Bethlehem for Midnight Mass.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "About 140,000 Christian tourists were expected in Israel this December, up from about 40,000 in December 2025, according to Israel's Tourism Ministry.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "About 80% of Bethlehem's mostly Muslim residents depend on tourism-related businesses, according to the local government.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Christians are under 2% of the West Bank's roughly 3 million residents.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "At midday only a handful of foreign pilgrims had arrived; families lifted children for a better view of the parade.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Angela Mishrisky, 22, of Beit Jala, said: 'This year is much better than last year.'",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Some 600 Palestinian police and other personnel patrolled and closed key streets, according to a police spokesman.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     },
+     {
+      "fact": "Jocelyn Khair of Bethlehem said people wear embroidered thobe dresses as part of their heritage.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Christian tourists expected in Israel this December",
+      "value": 140000,
+      "unit": "tourists",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "label": "Christian tourists in December 2025",
+      "value": 40000,
+      "unit": "tourists",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "label": "Bethlehem residents depending on tourism",
+      "value": 80,
+      "unit": "%",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     }
+    ],
+    "geography": "Bethlehem, in the Israeli-occupied West Bank, near Jerusalem; Beit Jala and Beit Sahour nearby",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "PBS NewsHour/AP",
+      "title": "Thousands gather for Christmas in Bethlehem",
+      "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "France 24",
+      "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "cold-christmas-sydney-berlin",
+    "headline": "Sydney has its coldest Christmas Day since 2012 while Berlin swimmers take an icy dip",
+    "what_happened": "On Christmas Day, Sydney in Australia, where December is summer, had its coldest Christmas Day since 2012, with wind and rain warnings. In Berlin, Germany, ice swimmers took their traditional dip in a lake at about 3.5C.",
+    "why_it_matters": "It shows how Christmas falls in summer in the southern half of the world and in winter in the north.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Sydney residents shivered through their coldest Christmas Day since 2012, on Friday, with warnings for dangerous winds and heavy rain.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "After heavy rain on Christmas Eve, 17C felt like 13C, according to the Bureau of Meteorology.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "Swimmers in Santa hats gripped railings at Bronte Beach as rough winds brought big waves.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "North of Sydney, the Bureau warned of 'strong to gale-force winds and a powerful southerly swell' and urged people to stay away from the surf.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "Thousands were without power in parts of Sydney.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "The cold came a few weeks after temperatures reached almost 40C in parts of New South Wales.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "In Berlin, an ice swimming group took its traditional Christmas dip in the Orankesee lake, where the water was estimated at 3.5C.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "The club, the 'Berliner Seehunde' (Berlin Seals), says it has met every winter Sunday since 1980.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "fact": "Wolfgang Barth, 90, has been ice swimming for more than 30 years.",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Sydney temperature on Christmas Day",
+      "value": 17,
+      "unit": "C",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     },
+     {
+      "label": "Berlin lake water",
+      "value": 3.5,
+      "unit": "C",
+      "source_url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+     }
+    ],
+    "geography": "Sydney, New South Wales, Australia; Berlin, Germany",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
+      "url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "christmas-supermoon",
+    "headline": "The closest full moon of the year rises on 23-24 December",
+    "what_happened": "The last supermoon of 2026 rose on the night of 23 to 24 December, with the Moon 356,740 km from Earth, compared with about 406,000 km for the full moon of 31 May.",
+    "why_it_matters": "Supermoons show that the Moon's orbit is an oval, not a circle, so its distance from Earth changes.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The full moon fell on the night of 23 to 24 December, with 02:28 on 24 December given as the best time to view.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The Moon was 356,740 km from Earth; the full moon of 31 May this year was about 406,000 km away.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon can appear up to 14% larger and 30% brighter than a full moon at its farthest point (apogee).",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon is a full moon at or near the Moon's closest point to Earth (perigee), which happens because the Moon's orbit is elliptical, not a perfect circle.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "Euronews called it the closest full moon of the year and one of the nearest of the last 10 years.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "It is the last supermoon of 2026; the first two of 2027 are on 22 January and 20 February.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "No special equipment is needed, just a clear sky; a wide open spot such as a hill is best, and moonrise and moonset are the best times to look.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The Moon looks bigger near the horizon because of the 'Moon illusion', which experts can't fully explain.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "A supermoon makes tides only a few centimetres bigger than a normal full moon's.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "fact": "The December full moon is traditionally called the 'Cold Moon'.",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Moon's distance on 23-24 December",
+      "value": 356740,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "Moon's distance at 31 May full moon",
+      "value": 406000,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "larger",
+      "value": 14,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     },
+     {
+      "label": "brighter",
+      "value": 30,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+     }
+    ],
+    "geography": "Seen worldwide; Euronews video showed it over Rio de Janeiro, Brazil",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "A magical 'Super-Supermoon' rises tonight: Where and when to see the biggest full moon in 9 years in Europe",
+      "url": "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "un-interim-chief",
+    "headline": "Catherine Pollard will lead the UN for two months as the Security Council fails to pick Guterres's successor",
+    "what_happened": "Guyanese diplomat Catherine Pollard was sworn in on 23 December as interim UN secretary-general for a two-month term from 1 January, because the Security Council has failed 11 times since July to agree on a successor to Antonio Guterres, whose term ends on 31 December.",
+    "why_it_matters": "She would be the first woman to head the UN in its 81-year history, and the deadlock shows how the veto of the five permanent members shapes the choice.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Catherine Pollard, a 66-year-old diplomat from Guyana, was sworn in on Wednesday 23 December by General Assembly President Khalilur Rahman.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The General Assembly approved a two-month term beginning 1 January.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "She would be the first woman to head the UN in its 81-year history.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "She has worked at the UN since 1989 and currently oversees its budget as under-secretary-general for management strategy, policy and compliance, a post Guterres gave her in 2019.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The Security Council has held 11 unsuccessful votes since July on a successor to Antonio Guterres.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Seven candidates remain, and none has the backing of all five permanent members (the UK, China, France, Russia and the US), each of which holds a veto.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The Security Council resolution said Pollard should not be considered a candidate for the permanent post.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "The last time the UN could not agree on a new secretary-general was in 1961, after Dag Hammarskjold died in a plane crash.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Pollard said: 'it cannot be a period of interruption in our work.'",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Guterres ends his second and final term on Thursday 31 December 2026; he took office in January 2017.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "Guterres said the lack of progress on climate change was his greatest regret, and that he would return to Lisbon.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "Guterres said the Secretary-General has no powers, only a voice and some convening capacity.",
+      "source_url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power"
+     },
+     {
+      "fact": "It is unclear whether the remaining candidates will continue or whether new ones will enter.",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "fact": "Guterres welcomed Pollard's appointment, saying he had worked with her for the last 10 years and 'couldn't have a better impression.'",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "failed Security Council votes since July",
+      "value": 11,
+      "unit": "votes",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "candidates remaining",
+      "value": 7,
+      "unit": "candidates",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "years of UN history",
+      "value": 81,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     },
+     {
+      "label": "months of interim term",
+      "value": 2,
+      "unit": "months",
+      "source_url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+     }
+    ],
+    "geography": "United Nations headquarters, New York; Guyana; Portugal",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+      "published": "2026-12-23",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Antonio Guterres leaves UN after a decade between diplomacy and the limits of power",
+      "url": "https://www.euronews.com/2026/12/24/antonio-guterres-leaves-un-after-a-decade-between-diplomacy-and-the-limits-of-power",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "us-christmas-storm",
+    "headline": "A winter storm snarls Christmas Eve travel across the eastern US",
+    "what_happened": "A powerful storm brought blizzard-like snow to Iowa and Minnesota and strong winds and heavy rain to the East Coast as more than 121 million people travelled for Christmas. More than 10,000 flights were delayed on Wednesday and more than 3,000 on Thursday.",
+    "why_it_matters": "It shows how one weather system can disrupt holiday plans across a whole country, and how airlines and cities respond.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "More than 121 million people were expected to travel before and after Christmas.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "On Wednesday, the busiest travel day, more than 10,000 flights were delayed and 400 cancelled nationwide.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "On Thursday, FlightAware listed more than 3,000 delays and nearly 500 cancellations, especially at New York and Boston airports.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Heavy winds grounded planes at New York City airports and Newark, New Jersey, on Thursday morning, according to the FAA.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Blizzard-like conditions in central Iowa and southern Minnesota stranded drivers and caused hundreds of crashes; some spots in central Iowa got more than a foot (30 cm) of snow.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Interstate 35 from central Iowa to Minnesota closed early Thursday and later reopened.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "New York City's travel advisory runs through Friday, with up to 4 inches (10 cm) of rain and gusts up to 50 mph (80 kph) possible; a roadway through Central Park flooded.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Wind forced the upper level of the Verrazzano-Narrows Bridge to close.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "More than 260,000 utility customers were without power on Thursday morning, most in New Jersey, New York, Michigan, Connecticut and Washington.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Heavy rain from Thursday night was expected to cause flooding from New York to Maine.",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "fact": "Delta and JetBlue waived change and cancellation fees for travellers at airports including Boston, New York, Philadelphia and Washington, D.C.",
+      "source_url": "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/"
+     },
+     {
+      "fact": "On Thursday, FlightAware counted more than 7,400 flights delayed nationwide and 749 cancellations.",
+      "source_url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+     },
+     {
+      "fact": "At Minneapolis-St. Paul International Airport on Thursday morning, a Delta passenger plane slid off a snowy runway; passengers were bused to the terminal and no injuries were reported.",
+      "source_url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+     },
+     {
+      "fact": "Transportation Secretary Sean Duffy says US air travel is set for its busiest holiday season in 20 years, with more than 305,000 flights scheduled from 21 to 27 December.",
+      "source_url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+     },
+     {
+      "fact": "More than 195,000 customers were without power, with Maine the most affected state.",
+      "source_url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+     },
+     {
+      "fact": "Forecasters expected Christmas Day to be clearer.",
+      "source_url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "flights delayed Wednesday",
+      "value": 10000,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights delayed Thursday",
+      "value": 3000,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights cancelled Wednesday",
+      "value": 400,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "flights cancelled Thursday",
+      "value": 500,
+      "unit": "flights",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "people travelling",
+      "value": 121,
+      "unit": "million",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     },
+     {
+      "label": "customers without power",
+      "value": 260000,
+      "unit": "customers",
+      "source_url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s"
+     }
+    ],
+    "geography": "Eastern United States: New York, New Jersey, Boston, Iowa, Minnesota, Maine",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "PBS NewsHour/AP",
+      "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+      "url": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "CBS Philadelphia",
+      "title": "Airlines waive change fees ahead of Christmas storm",
+      "url": "https://www.cbsnews.com/philadelphia/news/airline-change-fees-philadelphia-airport-christmas-storm-weather/",
+      "published": "2026-12-23",
+      "primary": false
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Major winter storm disrupts US Christmas travel as hundreds of flights cancelled",
+      "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "norad-santa",
+    "headline": "NORAD tracks Santa for the 71st year",
+    "what_happened": "NORAD, the US-Canadian air defence command, ran its Santa tracker on 24 December, a tradition that began in 1955 when a child dialled a wrong number from a Sears advert.",
+    "why_it_matters": "A light-hearted tradition run by about 1,000 volunteers.",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "NORAD is a defence organisation of the US and Canadian militaries, based at Peterson Space Force Base in Colorado Springs.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     },
+     {
+      "fact": "Santa tracking began in 1955, when a child accidentally called the unlisted CONAD Operations Center after a Sears advert; 2026 is the 71st year.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     },
+     {
+      "fact": "About 1,000 volunteers help each year, and updates come in nine languages.",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "volunteers",
+      "value": 1000,
+      "unit": "volunteers",
+      "source_url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+     }
+    ],
+    "geography": "Colorado Springs, United States; Canada",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+      "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "us-ai-chip-bill",
+    "headline": "Trump says he will sign a bill limiting China's access to advanced US AI chips",
+    "what_happened": "Congress unanimously passed a bill tightening limits on China's access to advanced US computer chips, and President Trump said he would sign it while using his discretion to allow some sales. China vowed countermeasures.",
+    "why_it_matters": "Advanced chips power artificial intelligence, and who can buy them is part of a wider contest between the US and China.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Congress passed the bill unanimously; it tightens limits on China's access to advanced US computer chips.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "The bill gives the president discretion over which chips can still be sold and requires Congress to be told about export licences.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "It makes anti-smuggling features mandatory and pushes US allies, including the Netherlands, not to sell advanced chipmaking equipment to China.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "Advanced AI chips made by Nvidia reportedly ended up in China, which increased support for the bill.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "Trump said he will sign it but plans to allow some sales: 'We want to guard our lead chips, but other chips we want to sell.'",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "China's foreign ministry said the law would destabilise global chip supply chains and vowed 'resolute countermeasures'.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     },
+     {
+      "fact": "Washington and Beijing have agreed to extend their trade truce until 10 July 2027.",
+      "source_url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+     }
+    ],
+    "numbers": [],
+    "geography": "United States; China; the Netherlands",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Trump says he will sign bill curbing China's access to US AI chips",
+      "url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 24,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "north-india-rain-snow",
+    "headline": "Rain and snow sweep north India, with a sharp chill and dense fog to follow",
+    "what_happened": "The India Meteorological Department says two western disturbances will bring rain and snow to northwest India until 28 December, followed by a sharp fall in night temperatures and very dense fog from 28 to 31 December.",
+    "why_it_matters": "The weather will shape holiday travel, school-break plans and air quality for millions of families in north India.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The IMD says two active western disturbances will affect Northwest India.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html"
+     },
+     {
+      "fact": "Light to moderate rain and snow are likely over the western Himalayan region and nearby plains till 28 December, with a sharp dip in night temperatures after that.",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "fact": "Fairly widespread to widespread rain is expected over Punjab, Haryana, Delhi and Chandigarh till 27 December, with isolated thunderstorms, lightning and hail.",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "fact": "Minimum temperatures will rise about 2C over northwest India till 27 December; after 28 December a gradual fall of 6 to 8C is expected.",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "fact": "The IMD predicts very dense fog over Punjab, Haryana, Chandigarh and Delhi from 28 to 31 December.",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "fact": "In the past 24 hours dense fog cut visibility to under 200 metres in parts of Punjab and Haryana, with zero visibility in a few places.",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "fact": "Rain and snow are expected in Jammu and Kashmir, Himachal Pradesh and Uttarakhand, with heavy rain and snow warned for the Kashmir Valley.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html"
+     },
+     {
+      "fact": "Delhi woke on Christmas Day to light to dense fog; a dense fog alert covered Uttar Pradesh, Bihar and Delhi.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html"
+     },
+     {
+      "fact": "Mahesh Palawat of Skymet said light rain over the Christmas weekend could clear fog and improve air quality.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "fall in temperature after 28 December",
+      "value": 8,
+      "unit": "C",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     },
+     {
+      "label": "fog visibility",
+      "value": 200,
+      "unit": "metres",
+      "source_url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+     }
+    ],
+    "geography": "Northwest India: Punjab, Haryana, Delhi, Chandigarh; Jammu and Kashmir, Himachal Pradesh, Uttarakhand",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Week",
+      "title": "IMD warns North Indian states to brace for weather change due to western disturbance",
+      "url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html",
+      "published": "2026-12-25",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "Western disturbances to bring rain, snow to northwest India till Dec 28; sharp chill to follow",
+      "url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "delhi-air-very-poor",
+    "headline": "Delhi's air stays 'very poor' on Christmas morning",
+    "what_happened": "Delhi's air quality stayed in the 'very poor' range on Friday morning with a city AQI of 358; 17 of 59 stations recorded readings above 400.",
+    "why_it_matters": "Bad air affects children's health and outdoor play in winter.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Delhi's air quality stayed in the 'very poor' range, with a city-level AQI of 358 on Friday morning.",
+      "source_url": "https://www.business-standard.com/india-news/delhi-air-remains-very-poor-at-358-17-stations-record-severe-aqi-126122500079_1.html"
+     },
+     {
+      "fact": "Of the 59 monitoring stations in the capital, 49 recorded AQI above 300 and 17 above 400.",
+      "source_url": "https://www.business-standard.com/india-news/delhi-air-remains-very-poor-at-358-17-stations-record-severe-aqi-126122500079_1.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Delhi AQI",
+      "value": 358,
+      "unit": "AQI",
+      "source_url": "https://www.business-standard.com/india-news/delhi-air-remains-very-poor-at-358-17-stations-record-severe-aqi-126122500079_1.html"
+     }
+    ],
+    "geography": "Delhi, India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Business Standard",
+      "title": "Delhi air remains 'very poor' at 358; 17 stations record severe AQI",
+      "url": "https://www.business-standard.com/india-news/delhi-air-remains-very-poor-at-358-17-stations-record-severe-aqi-126122500079_1.html",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "india-women-odi-sweep",
+    "headline": "India's women sweep South Africa 3-0 as Mandhana and Shafali hit centuries",
+    "what_happened": "India's women beat South Africa by 154 runs in Bloemfontein to win the one-day series 3-0, with centuries from Smriti Mandhana and Shafali Verma.",
+    "why_it_matters": "It was India's last one-day series before the Champions Trophy.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India won the third ODI by 154 runs at Mangaung Oval in Bloemfontein to complete a 3-0 series win.",
+      "source_url": "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein"
+     },
+     {
+      "fact": "India made 378 for 5 in 50 overs and bowled South Africa out for 224 in 38.3 overs.",
+      "source_url": "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein"
+     },
+     {
+      "fact": "Smriti Mandhana scored 137 off 117 balls and Shafali Verma scored 131 off 119; they put on a 255-run stand.",
+      "source_url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+     },
+     {
+      "fact": "Mandhana's hundred equalled Meg Lanning's record of 15 ODI centuries in women's cricket.",
+      "source_url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+     },
+     {
+      "fact": "Shafali also took four wickets for 31 with her off-spin.",
+      "source_url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+     },
+     {
+      "fact": "A T20 series against South Africa comes next.",
+      "source_url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "winning margin",
+      "value": 154,
+      "unit": "runs",
+      "source_url": "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein"
+     },
+     {
+      "label": "opening stand",
+      "value": 255,
+      "unit": "runs",
+      "source_url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+     }
+    ],
+    "geography": "Bloemfontein, South Africa",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "India women sweep South Africa 3-0 with commanding 154-run victory in Bloemfontein",
+      "url": "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein",
+      "published": "2026-12-23",
+      "primary": true
+     },
+     {
+      "outlet": "ThePrint",
+      "title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+      "url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "science": {
+  "label": "SCIENCE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "starship-double-catch",
+    "headline": "SpaceX catches both parts of its Starship rocket for the first time",
+    "what_happened": "SpaceX's Super Heavy booster was caught on Monday 21 December minutes after launch, and the Starship upper stage was caught on Tuesday 22 December by the 'chopstick' arms at Starbase, Texas. The flight put 24 Starlink V3 internet satellites into orbit.",
+    "why_it_matters": "Rockets used to be thrown away after one flight, which made launches very expensive; catching and reflying both parts is the goal of a fully reusable rocket.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Tuesday 22 December, Starship's upper stage returned to Earth and was caught; the Super Heavy booster had been recovered a day earlier, on Monday 21 December.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Euronews calls it the first double catch for SpaceX.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "A livestream showed SpaceX's 'chopstick' arms grasping the rocket, and workers at the Starbase launch site in Texas cheered.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "The rocket launched on Monday afternoon and deployed 24 Starlink V3 internet satellites into orbit; the booster returned minutes after takeoff.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Elon Musk wrote on X that it was 'the first time in history that an orbital rocket has been recovered in its entirety'.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Musk said the ship and booster are in good shape and will be reflown.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX said it was the first time an orbital launch vehicle was fully recovered back on the launch pad.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "In November 2026 SpaceX caught the upper part of the rocket, but the booster return failed: its boostback burn ended early due to low fuel, and it splashed down in the Gulf.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX has previously caught three boosters.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Spaceships were previously single-use, which made each launch very expensive; SpaceX is working toward a fully reusable system.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Starlink satellites deployed",
+      "value": 24,
+      "unit": "satellites",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "label": "boosters caught before",
+      "value": 3,
+      "unit": "boosters",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "geography": "Starbase launch site, Texas, United States; Gulf of Mexico",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+      "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+      "published": "2026-12-22",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bird-diversity-happiness",
+    "headline": "Europeans who live among more kinds of birds are happier, a German study finds",
+    "what_happened": "Researchers at Germany's Senckenberg institute compared a survey of about 26,000 people in 26 European countries with maps of where bird species live, and found that people in places with more bird species were more satisfied with their lives.",
+    "why_it_matters": "It suggests that protecting varied, natural places with many birds may also be good for people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A German team led by Joel Methorst of the Senckenberg research institute studied birds and life satisfaction.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "They used the European Quality of Life Survey, with about 26,000 people in 26 European countries, which asks about income, education, neighbourhood and health.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Bird and other species data came from species distribution maps and satellite images.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Places with more bird species had more satisfied residents.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "A 10% increase in bird species was linked to a bigger rise in satisfaction than a 10% rise in income.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Fourteen more bird species were estimated to add as much satisfaction as about 124 euros a month, against an average income of 1,237 euros a month.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "No comparable link was found for mammals, trees or other natural features; only bird diversity showed a significant link.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "The researchers suggest birds are indicators of environmental quality, since many bird species live in near-natural, varied landscapes.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "The article notes life satisfaction is hard to measure statistically, and physical and psychological factors were not included.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Methorst said 'the happiest Europeans are those who can experience many different bird species in their day-to-day lives'.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "In a 2025 study, people who took a half-hour walk in the University of Tuebingen botanical garden had lower cortisol, heart rate and blood pressure afterwards; those told to focus on birdsong recovered somewhat better.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people surveyed",
+      "value": 26000,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "countries",
+      "value": 26,
+      "unit": "countries",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "extra bird species",
+      "value": 14,
+      "unit": "species",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "equal to monthly income",
+      "value": 124,
+      "unit": "euros",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     }
+    ],
+    "geography": "26 European countries; Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Bird diversity linked to greater happiness in Europe, German study finds",
+      "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "science & tech": {
+  "label": "SCIENCE & TECH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "starship-double-catch",
+    "headline": "SpaceX catches both parts of its Starship rocket for the first time",
+    "what_happened": "SpaceX's Super Heavy booster was caught on Monday 21 December minutes after launch, and the Starship upper stage was caught on Tuesday 22 December by the 'chopstick' arms at Starbase, Texas. The flight put 24 Starlink V3 internet satellites into orbit.",
+    "why_it_matters": "Rockets used to be thrown away after one flight, which made launches very expensive; catching and reflying both parts is the goal of a fully reusable rocket.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Tuesday 22 December, Starship's upper stage returned to Earth and was caught; the Super Heavy booster had been recovered a day earlier, on Monday 21 December.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Euronews calls it the first double catch for SpaceX.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "A livestream showed SpaceX's 'chopstick' arms grasping the rocket, and workers at the Starbase launch site in Texas cheered.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "The rocket launched on Monday afternoon and deployed 24 Starlink V3 internet satellites into orbit; the booster returned minutes after takeoff.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Elon Musk wrote on X that it was 'the first time in history that an orbital rocket has been recovered in its entirety'.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Musk said the ship and booster are in good shape and will be reflown.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX said it was the first time an orbital launch vehicle was fully recovered back on the launch pad.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "In November 2026 SpaceX caught the upper part of the rocket, but the booster return failed: its boostback burn ended early due to low fuel, and it splashed down in the Gulf.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "SpaceX has previously caught three boosters.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "fact": "Spaceships were previously single-use, which made each launch very expensive; SpaceX is working toward a fully reusable system.",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Starlink satellites deployed",
+      "value": 24,
+      "unit": "satellites",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     },
+     {
+      "label": "boosters caught before",
+      "value": 3,
+      "unit": "boosters",
+      "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+     }
+    ],
+    "geography": "Starbase launch site, Texas, United States; Gulf of Mexico",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+      "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+      "published": "2026-12-22",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bird-diversity-happiness",
+    "headline": "Europeans who live among more kinds of birds are happier, a German study finds",
+    "what_happened": "Researchers at Germany's Senckenberg institute compared a survey of about 26,000 people in 26 European countries with maps of where bird species live, and found that people in places with more bird species were more satisfied with their lives.",
+    "why_it_matters": "It suggests that protecting varied, natural places with many birds may also be good for people.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A German team led by Joel Methorst of the Senckenberg research institute studied birds and life satisfaction.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "They used the European Quality of Life Survey, with about 26,000 people in 26 European countries, which asks about income, education, neighbourhood and health.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Bird and other species data came from species distribution maps and satellite images.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Places with more bird species had more satisfied residents.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "A 10% increase in bird species was linked to a bigger rise in satisfaction than a 10% rise in income.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Fourteen more bird species were estimated to add as much satisfaction as about 124 euros a month, against an average income of 1,237 euros a month.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "No comparable link was found for mammals, trees or other natural features; only bird diversity showed a significant link.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "The researchers suggest birds are indicators of environmental quality, since many bird species live in near-natural, varied landscapes.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "The article notes life satisfaction is hard to measure statistically, and physical and psychological factors were not included.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "Methorst said 'the happiest Europeans are those who can experience many different bird species in their day-to-day lives'.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "fact": "In a 2025 study, people who took a half-hour walk in the University of Tuebingen botanical garden had lower cortisol, heart rate and blood pressure afterwards; those told to focus on birdsong recovered somewhat better.",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people surveyed",
+      "value": 26000,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "countries",
+      "value": 26,
+      "unit": "countries",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "extra bird species",
+      "value": 14,
+      "unit": "species",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     },
+     {
+      "label": "equal to monthly income",
+      "value": 124,
+      "unit": "euros",
+      "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+     }
+    ],
+    "geography": "26 European countries; Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Bird diversity linked to greater happiness in Europe, German study finds",
+      "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "climate & environment": {
+  "label": "CLIMATE & ENVIRONMENT",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "rock-weathering-farms",
+    "headline": "Crushed rock on farm fields keeps pulling CO2 from the air even with acid around, a study finds",
+    "what_happened": "Penn State researchers tested whether crushed limestone or basalt spread on farm fields still removes carbon dioxide when fertiliser acids and acid rain are present. Uptake fell, but the fields did not become a source of CO2.",
+    "why_it_matters": "Spreading rock on farms is one idea for removing some of the CO2 that warms the planet, so knowing whether it works in real conditions matters.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Researchers at Pennsylvania State University studied crushed limestone and silicate rocks such as basalt spread on farm fields.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "As the rock weathers, or breaks down, it consumes carbon dioxide from the atmosphere.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "Acids from fertiliser and acid rain reduced the CO2 uptake but did not turn the fields into a source of CO2; the study found no evidence of net CO2 release.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "Compared with natural conditions, limestone weathering drew down 12% less CO2 and silicate weathering 22% less.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "The team collected water samples on seven dates across a watershed of 168 square kilometres (65 square miles).",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "The study was published in the Journal of Geophysical Research: Biogeosciences.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "In one downstream sample, limestone was forming again in the streambed; if that happened on farmland, it could cancel out some of the CO2 removal.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "fact": "The study covers one watershed, and more research is needed to work out how much CO2 can be removed.",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "less CO2 drawn down by limestone",
+      "value": 12,
+      "unit": "%",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "label": "less CO2 drawn down by silicate rock",
+      "value": 22,
+      "unit": "%",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     },
+     {
+      "label": "watershed area",
+      "value": 168,
+      "unit": "square km",
+      "source_url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+     }
+    ],
+    "geography": "Pennsylvania, United States",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Phys.org",
+      "title": "Rock added to farm fields can remove CO2 from atmosphere without becoming a source",
+      "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+      "published": "2026-12-23",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "label": "HEALTH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "swiss-measles-outbreak",
+    "headline": "A measles outbreak in Basel puts 73 people in quarantine, including nine babies",
+    "what_happened": "Three measles cases in the Basel region of Switzerland led health officials to trace 352 contacts and quarantine 73 people at home, including nine babies too young to be vaccinated.",
+    "why_it_matters": "Measles is one of the most contagious diseases, and the outbreak shows why vaccination coverage of 95% matters.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "In mid-December, authorities in Basel-Stadt and Basel-Landschaft reported three confirmed measles cases.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "As of 22 December, 73 people were quarantined at home, including nine infants under six months old.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Before diagnosis, one infected person visited three hospitals, including University Children's Hospital Basel.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Officials identified 352 potentially at-risk contacts: 167 in Basel-Stadt, 134 in Basel-Landschaft, 22 in other cantons, 17 in France and 12 in Germany.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "The nine infants are too young to be vaccinated; none has been confirmed with measles.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Measles spreads mainly through the air when an infected person coughs, sneezes or speaks; Swiss health officials say infectious droplets can stay in indoor air for up to two hours.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Early symptoms are fever, cough, runny nose and tiredness; the red rash comes later. There is no specific antiviral treatment.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Up to 21 days can pass between infection and symptoms, so monitoring continues.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "The WHO declared measles eliminated in Switzerland in 2019; vaccination coverage there is about 94%, just below the WHO's recommended 95%.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Swiss health officials recommend two doses, at nine months and 12 months.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "fact": "Officials hope to contain the outbreak by the end of the year, with an updated assessment due in the first week of January 2027.",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people in quarantine",
+      "value": 73,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "label": "contacts traced",
+      "value": 352,
+      "unit": "contacts",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "label": "vaccination coverage",
+      "value": 94,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "label": "WHO target",
+      "value": 95,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     },
+     {
+      "label": "days before symptoms",
+      "value": 21,
+      "unit": "days",
+      "source_url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+     }
+    ],
+    "geography": "Basel region, Switzerland, next to France and Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
+      "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+      "published": "2026-12-25",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "history & geography": {
+  "label": "HISTORY & GEOGRAPHY",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "bethlehem-christmas",
+    "headline": "Bethlehem fills Manger Square for Christmas as visitors slowly return",
+    "what_happened": "On Christmas Eve, thousands gathered in Manger Square in Bethlehem, in the Israeli-occupied West Bank, for parades of scout bands and Midnight Mass at the Church of the Nativity. The town had cancelled Christmas for the first two years of the Gaza war.",
+    "why_it_matters": "Bethlehem depends on visitors, and its Christmas shows how war and peace reach a town's everyday life.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Thousands gathered in Manger Square in Bethlehem on Christmas Eve; scout bands played drums and bagpipes, and balloons and lights decorated the square.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Bethlehem is revered as the birthplace of Jesus; the Church of the Nativity is built over the site where Christians believe he was born.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "The Church of the Nativity was built on the spot where Jesus was said to have been born more than 2,000 years ago, and the celebrations end with a midnight Mass there.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     },
+     {
+      "fact": "Bethlehem cancelled Christmas celebrations for the first two years of the Gaza war, which began with Hamas' October 2023 attack; scaled-back celebrations resumed last year.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Israel captured the West Bank in the 1967 Mideast war; the Palestinian Authority has limited self-rule in parts of it, including Bethlehem.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, led a procession from Jerusalem to Bethlehem for Midnight Mass.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "About 140,000 Christian tourists were expected in Israel this December, up from about 40,000 in December 2025, according to Israel's Tourism Ministry.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "About 80% of Bethlehem's mostly Muslim residents depend on tourism-related businesses, according to the local government.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Christians are under 2% of the West Bank's roughly 3 million residents.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "At midday only a handful of foreign pilgrims had arrived; families lifted children for a better view of the parade.",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Angela Mishrisky, 22, of Beit Jala, said: 'This year is much better than last year.'",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "fact": "Some 600 Palestinian police and other personnel patrolled and closed key streets, according to a police spokesman.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     },
+     {
+      "fact": "Jocelyn Khair of Bethlehem said people wear embroidered thobe dresses as part of their heritage.",
+      "source_url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Christian tourists expected in Israel this December",
+      "value": 140000,
+      "unit": "tourists",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "label": "Christian tourists in December 2025",
+      "value": 40000,
+      "unit": "tourists",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     },
+     {
+      "label": "Bethlehem residents depending on tourism",
+      "value": 80,
+      "unit": "%",
+      "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+     }
+    ],
+    "geography": "Bethlehem, in the Israeli-occupied West Bank, near Jerusalem; Beit Jala and Beit Sahour nearby",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "PBS NewsHour/AP",
+      "title": "Thousands gather for Christmas in Bethlehem",
+      "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+      "published": "2026-12-24",
+      "primary": true
+     },
+     {
+      "outlet": "France 24",
+      "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+      "published": "2026-12-24",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
