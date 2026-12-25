@@ -1,0 +1,457 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-26",
+  "volume": 1,
+  "issue": 36,
+  "threads": {
+    "lead": "russia-ukraine"
+  },
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UKRAINE",
+      "headline": "Ukraine Asks for Two More Weeks of Calm",
+      "deck": "The Christmas truce brought a quieter holiday to some families, but not to all.",
+      "body": [
+        "A truce is an agreed pause in fighting. Russia and Ukraine began one late on Wednesday, helped by the United States. It was planned to last 48 hours, ending late on Christmas Day.",
+        "For some families, that pause meant a calmer Christmas. In Kyiv, Ukraine's capital, people gathered near the big Christmas tree, though many homes still had power cuts.",
+        "Near the front line, where the two armies face each other, it was harder. Officials on both sides said attacks hurt ordinary people. In Kramatorsk, officials said a Russian attack cut the power. Russia said Ukraine broke the truce 3,210 times, but nobody could check that.",
+        "Ukraine now wants the calm to last longer. It asked for the truce to be stretched by two weeks into January. European leaders back one long pause between the two Christmases. Russia had not yet replied."
+      ],
+      "map": {
+        "title": "Where the Christmas truce applied",
+        "label_top": "RUSSIA",
+        "label_bottom": "UKRAINE",
+        "footnote": "The truce was planned to last 48 hours.",
+        "caption": "Kramatorsk, in eastern Ukraine, lost its power during the pause, officials said.",
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ],
+        "place": "Kyiv"
+      },
+      "why": "A longer pause could let more families spend the holidays without fear.",
+      "sources": [
+        {
+          "outlet": "Euronews/AP",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  BETHLEHEM",
+      "headline": "Visitors Begin to Return to Bethlehem for Christmas",
+      "deck": "The town where Christians believe Jesus was born filled its main square again.",
+      "body": [
+        "Bethlehem is a small town in the West Bank, a Palestinian area near Jerusalem. Christians believe Jesus was born there, and a church called the Church of the Nativity stands over the spot.",
+        "Because of the war in Gaza, Bethlehem cancelled its Christmas celebrations for two years. Smaller celebrations came back last year. This Christmas Eve, thousands of people filled Manger Square. Scout bands played drums and bagpipes, and parents lifted children up to see.",
+        "Visitors matter a lot to families there. The local government says about 8 in 10 people in Bethlehem depend on businesses linked to tourism. Israel's Tourism Ministry expected about 140,000 Christian visitors this December, up from about 40,000 a year earlier.",
+        "Most of the crowd were local people. By midday only a handful of pilgrims, people who travel to a holy place, had arrived from abroad. One young woman who works in a hotel said this year is much better than last year."
+      ],
+      "chart": {
+        "title": "Christian visitors expected in Israel",
+        "subtitle": "In the month of December",
+        "labels": [
+          "December 2025",
+          "December 2026"
+        ],
+        "values": [
+          40000,
+          140000
+        ],
+        "max": 160000,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "The ministry expected many more Christian visitors this year."
+      },
+      "connect": "History: Israel took control of the West Bank in a war in 1967. Today Palestinian leaders run only some parts of it, including Bethlehem.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Thousands gather for Christmas in Bethlehem",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  TECHNOLOGY",
+      "headline": "A New Law Will Limit China's Access to Powerful US Chips",
+      "deck": "President Trump says he will sign it, but still wants to sell some chips.",
+      "body": [
+        "Computer chips are the tiny brains inside phones, laptops and games. The most powerful ones run artificial intelligence, or AI. Congress, which makes America's laws, has passed a bill to make it harder for China to get the most advanced US chips. Every member who voted said yes.",
+        "Support grew after reports that advanced chips made by Nvidia, a US company, had ended up in China. The bill also asks allies such as the Netherlands not to sell China the machines used to make chips.",
+        "President Trump said he will sign it. He also said he will use the power it gives him to allow some sales. China said the law would harm the world's chip supply and promised to respond."
+      ],
+      "why": "Who can buy the best chips helps decide which countries lead in AI.",
+      "also": [
+        "After a big storm, a Delta plane slid off a snowy runway in Minneapolis on Thursday. Nobody was hurt.",
+        "NORAD, a US and Canadian defence group, tracked Santa for the 71st year."
+      ],
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Trump says he will sign bill curbing China's access to US AI chips",
+          "url": "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Major winter storm disrupts US Christmas travel as hundreds of flights cancelled",
+          "url": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Where is Santa right now? NORAD tracker maps his 2026 Christmas flight",
+          "url": "https://www.cbsnews.com/news/santa-tracker-2026/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Vatican: Pope Leo XIV used his Christmas blessing to pray for children facing cold and darkness in war zones such as Gaza, Sudan and Ukraine.",
+        "Switzerland: Health officials in Basel asked 73 people, including nine babies, to stay home after three cases of measles, an illness that spreads through the air."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "Why might a family in Ukraine hope a truce lasts longer?",
+        "How could fewer visitors change life for a town like Bethlehem?",
+        "What could our family do on a rainy, foggy holiday day at home?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  WEATHER",
+      "headline": "Rain and Snow Head for North India, Then a Cold Snap",
+      "deck": "Weather experts say very thick fog could follow from 28 to 31 December.",
+      "body": [
+        "Weather systems called western disturbances bring winter rain and snow to north India. The India Meteorological Department, the country's weather service, says two of them are arriving now.",
+        "They will bring rain and snow to the mountains and nearby plains until 28 December. Punjab, Haryana, Delhi and Chandigarh can expect rain until 27 December, with thunder and hail in a few places. Jammu and Kashmir, Himachal Pradesh and Uttarakhand could get rain and snow.",
+        "After that, the nights will get much colder. The weather service expects temperatures to drop by 6 to 8 degrees after 28 December. It also expects very thick fog over Punjab, Haryana, Chandigarh and Delhi from 28 to 31 December.",
+        "There may be some good news. One forecaster said light rain this weekend could clear fog and make the air cleaner."
+      ],
+      "why": "The weather will shape holiday travel and outdoor plans for millions of families in north India.",
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "title": "Western disturbances to bring rain, snow to northwest India till Dec 28; sharp chill to follow",
+          "url": "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/"
+        },
+        {
+          "outlet": "The Week",
+          "title": "IMD warns North Indian states to brace for weather change due to western disturbance",
+          "url": "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html"
+        }
+      ]
+    },
+    "sports": {
+      "title": "CRICKET",
+      "body": "<b>India's women win 3-0!</b> India beat South Africa by 154 runs in Bloemfontein to sweep the one-day series. Smriti Mandhana hit 137 and Shafali Verma hit 131.",
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "title": "India women sweep South Africa 3-0 with commanding 154-run victory in Bloemfontein",
+          "url": "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein"
+        },
+        {
+          "outlet": "ThePrint",
+          "title": "Mandhana, Shafali's hit centuries as India complete 3-0 clean sweep of South Africa",
+          "url": "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether Russia agrees to make the Christmas truce in Ukraine last into January.",
+        "Whether very thick fog returns to Delhi from 28 December, as forecast."
+      ]
+    },
+    "quote": {
+      "text": "A quiet day can be the best gift of all.",
+      "by": ""
+    }
+  },
+  "play": {
+    "quiz": [
+      {
+        "q": "How long was the Christmas truce in Ukraine planned to last?",
+        "options": [
+          "48 hours",
+          "Two weeks",
+          "One month"
+        ],
+        "answer": 0,
+        "why": "The paper says the truce was planned to last 48 hours.",
+        "story": "lead"
+      },
+      {
+        "q": "Where do Christians believe Jesus was born?",
+        "options": [
+          "Jerusalem",
+          "Bethlehem",
+          "Kyiv"
+        ],
+        "answer": 1,
+        "why": "The paper says Christians believe Jesus was born in Bethlehem.",
+        "story": "world"
+      },
+      {
+        "q": "Which country does the new US law aim to keep from getting the most advanced chips?",
+        "options": [
+          "The Netherlands",
+          "India",
+          "China"
+        ],
+        "answer": 2,
+        "why": "Congress passed a bill to make it harder for China to get the most advanced US chips.",
+        "story": "us"
+      },
+      {
+        "q": "What does the weather service expect over Delhi from 28 to 31 December?",
+        "options": [
+          "Very thick fog",
+          "A heatwave",
+          "Sandstorms"
+        ],
+        "answer": 0,
+        "why": "The weather service expects very thick fog over Delhi from 28 to 31 December.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Ukraine asked for the truce to be stretched by two weeks.",
+        "true": true,
+        "why": "Ukraine asked for two more weeks, into January.",
+        "story": "lead"
+      },
+      {
+        "claim": "Bethlehem's main square on Christmas Eve was full of visitors from abroad.",
+        "true": false,
+        "why": "Most of the crowd were local people; only a handful of pilgrims had come from abroad by midday.",
+        "story": "world"
+      },
+      {
+        "claim": "Weather experts expect north India to get much colder after 28 December.",
+        "true": true,
+        "why": "Temperatures are expected to drop by 6 to 8 degrees after 28 December.",
+        "story": "india"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Kyiv",
+        "lat": 50.45,
+        "lon": 30.52,
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Bethlehem",
+        "lat": 31.7,
+        "lon": 35.2,
+        "countries": [
+          "Palestine",
+          "Israel"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Chandigarh",
+        "lat": 30.73,
+        "lon": 76.78,
+        "countries": [
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many Christian visitors did Israel expect this December?",
+        "answer": 140000,
+        "prefix": "",
+        "unit": "visitors",
+        "min": 0,
+        "max": 300000,
+        "why": "That is up from about 40,000 a year earlier."
+      },
+      {
+        "story": "lead",
+        "q": "How many times did Russia say Ukraine broke the truce?",
+        "answer": 3210,
+        "prefix": "",
+        "unit": "times",
+        "min": 0,
+        "max": 8000,
+        "why": "Russia made this claim, but nobody could check it."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Saturday, 26 December 2026. Today: a holiday pause in a war, a town full of music, and a weather change coming to north India.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start in Ukraine. A truce is an agreed pause in fighting. Russia and Ukraine began one late on Wednesday, helped by the United States. It was planned to last 48 hours, ending late on Christmas Day.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "A Christmas pause"
+        },
+        {
+          "who": "sam",
+          "text": "Did it make Christmas calmer for families there?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "For some, yes. In Kyiv, Ukraine's capital, people gathered near the big Christmas tree in St Sophia Square. Many homes still had power cuts, and few people expected the quiet to last.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "And near the fighting?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "It was harder there. Officials on both sides said attacks hurt ordinary people. In Kramatorsk, officials said a Russian attack left the city without electricity. Now Ukraine has asked for the truce to be stretched by two weeks into January. Russia had not yet replied.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Next, Bethlehem. It is a small town in the West Bank, near Jerusalem. Christians believe Jesus was born there, and a church called the Church of the Nativity stands over the spot.",
+          "section": "story",
+          "story": "world",
+          "chapter": "Bethlehem's Christmas"
+        },
+        {
+          "who": "sam",
+          "text": "Wasn't Christmas cancelled there?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "For two years, because of the war in Gaza. Smaller celebrations came back last year. This Christmas Eve, thousands of people filled Manger Square. Scout bands played drums and bagpipes, and parents lifted children up to see.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "sam",
+          "text": "Why do visitors matter so much?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "The local government says about 8 in 10 people in Bethlehem depend on businesses linked to tourism. Israel's Tourism Ministry expected about 140,000 Christian visitors this December, up from about 40,000 a year earlier.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Most of the crowd were local people, though. By midday only a handful of pilgrims, people who travel to a holy place, had arrived from abroad. One young woman who works in a hotel said this year is much better than last year.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Now to north India. Weather systems called western disturbances bring winter rain and snow there. The weather service says two of them are arriving now.",
+          "section": "story",
+          "story": "india",
+          "chapter": "Rain, then cold"
+        },
+        {
+          "who": "sam",
+          "text": "What will that feel like at home?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Punjab, Haryana, Delhi and Chandigarh can expect rain until 27 December, with thunder and hail in a few places. The mountains could get snow. After 28 December, temperatures are expected to drop by 6 to 8 degrees.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "And fog?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Very thick fog is expected over Punjab, Haryana, Chandigarh and Delhi from 28 to 31 December. But one forecaster said light rain this weekend could clear fog and make the air cleaner.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "How long was the Christmas truce in Ukraine planned to last?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "48 hours The paper says the truce was planned to last 48 hours.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "What does the weather service expect over Delhi from 28 to 31 December?",
+          "section": "quiz_question",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "Very thick fog The weather service expects very thick fog over Delhi from 28 to 31 December.",
+          "section": "quiz_answer",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "Why might a family in Ukraine hope a truce lasts longer?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "Thanks for listening, and enjoy your weekend!",
+          "section": "close"
+        }
+      ]
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+    "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+    "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+    "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+    "https://www.cbsnews.com/news/santa-tracker-2026/",
+    "https://www.tribuneindia.com/news/chandigarh/western-disturbances-to-bring-rain-snow-to-northwest-india-till-dec-28-sharp-chill-to-follow/",
+    "https://www.theweek.in/news/india/2026/12/25/imd-warns-north-indian-states-to-brace-for-weather-change-due-to-western-disturbance.html",
+    "https://www.tribuneindia.com/news/india-women-cricket-team/india-women-sweep-south-africa-3-0-with-commanding-154-run-victory-in-bloemfontein",
+    "https://theprint.in/sport/mandhana-shafalis-hit-centuries-as-india-complete-3-0-clean-sweep-of-south-africa/3134073/",
+    "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+    "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+  ]
+}
