@@ -1,0 +1,499 @@
+{
+  "edition": "lab-notebook",
+  "date": "2026-12-26",
+  "volume": 1,
+  "issue": 7,
+  "threads": {
+    "world": "russia-ukraine"
+  },
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  ENGINEERING",
+      "headline": "SpaceX Catches a Whole Orbital Rocket, Booster and Ship",
+      "deck": "Mechanical arms at Starbase in Texas caught Starship's two stages a day apart. The real test of reusability comes when both fly again.",
+      "body": [
+        "For most of the space age, rockets have been like paper cups: used once, then thrown away. Every launch needs new hardware, which is a big part of why reaching orbit costs so much.",
+        "Starship is built in two stages. The Super Heavy booster provides the first push off the pad; the upper stage, called the ship, carries the payload on to orbit. On Monday 21 December, Starship launched from Starbase, SpaceX's site in Texas, and put 24 Starlink V3 internet satellites into orbit. Minutes after liftoff, the booster flew back and was caught by the launch tower's mechanical arms, nicknamed the chopsticks. On Tuesday 22 December, the ship returned and was caught too.",
+        "SpaceX said it was the first time an orbital launch vehicle had been fully recovered back on its launch pad. The key word is fully: SpaceX had caught three boosters before, but never both stages from one flight.",
+        "The previous attempt shows how narrow the margins are. In November, SpaceX caught the ship, but the booster's boostback burn, which steers it home, ended early because of low fuel, and it splashed down in the Gulf of Mexico. Catching both stages is only half of reusability. Elon Musk says the ship and booster are in good shape and will be reflown; the evidence that matters next is how quickly, and how cheaply, they can fly again."
+      ],
+      "map": {
+        "title": "Where both stages came home",
+        "label_top": "UNITED STATES",
+        "label_bottom": "TEXAS: STARBASE",
+        "footnote": "Both stages were caught at the site they launched from.",
+        "caption": "Starbase sits on the Texas coast, by the Gulf of Mexico, where November's booster splashed down.",
+        "countries": [
+          "United States",
+          "Mexico"
+        ]
+      },
+      "why": "Reusing both stages could cut the cost of reaching orbit, which shapes everything from internet satellites to science missions. The catch proves recovery; reflights will show whether reuse actually pays off.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  RUSSIA AND UKRAINE",
+      "headline": "A 48-Hour Truce, 3,210 Claimed Violations and a Request for Two More Weeks",
+      "deck": "Both sides said the other broke the Christmas ceasefire. Neither side's figures could be independently checked, and Moscow had not answered calls to extend it.",
+      "body": [
+        "A ceasefire is only as strong as the evidence that it is holding. The US-brokered Christmas truce between Russia and Ukraine took effect at 11:01 pm on Wednesday 23 December and was due to end at the same time on Christmas Day. It is the first of three short pauses planned for Christmas, New Year and Orthodox Christmas.",
+        "Measuring whether a truce holds is harder than it sounds. On 25 December, officials on both sides said attacks had killed and wounded civilians along the front line. President Zelensky said Russia had held off on long-range strikes but used small drones, artillery and firearms. Officials in Kramatorsk, in the partly occupied Donetsk region, said a Russian attack on critical infrastructure left the city without power.",
+        "Russia gave its own count. Its Defence Ministry, quoted by the state agency TASS, said Ukraine broke the ceasefire 3,210 times in 24 hours. Euronews could not verify that figure. On Thursday, President Putin said the truce was being upheld, with no strikes deep inside either country.",
+        "Those claims point in opposite directions, so the details matter. A count of violations depends on what is counted, a drone overhead or a shell landing, and who does the counting. Earlier reports said the US was monitoring the truce through a group run by US European Command, though the Kremlin said it was not aware of it.",
+        "What happens next is a political choice. Ukraine asked for the truce to be extended by two weeks into January, and the UK, France, Germany, Italy, Poland and EU leaders backed one ceasefire covering the whole period between the two Christmases. Moscow had not responded."
+      ],
+      "illustration": {
+        "title": "WHERE THE PAUSE WAS TESTED",
+        "subtitle": "Front line, 23-25 Dec",
+        "motif": "border",
+        "caption": "Both sides reported attacks near the front line during the 48-hour truce. Neither side's claims could be independently verified."
+      },
+      "connect": "History: the war is nearly five years old. Geography and culture: Catholic and Orthodox Christians celebrate Christmas on different dates, which is why one planned truce covers Christmas on 25 December and another covers Orthodox Christmas, from 6 to 8 January.",
+      "sources": [
+        {
+          "outlet": "Euronews/AP",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+        },
+        {
+          "outlet": "CBS News/AP",
+          "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        }
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  ECOLOGY",
+      "headline": "More Bird Species Nearby, Higher Life Satisfaction",
+      "deck": "A German team matched a survey of 26,000 Europeans with maps of where birds live. Bird variety predicted satisfaction better than income did; trees and mammals showed no link.",
+      "body": [
+        "Can you measure whether nature makes people happier? A team led by Joel Methorst of Germany's Senckenberg research institute tried, by combining two very different kinds of data.",
+        "The first was the European Quality of Life Survey, which is run every four years. It asked about 26,000 people in 26 European countries how satisfied they were with their lives, and also recorded their income, education, neighbourhood and health. The second came from species distribution maps and satellite images, which show which bird species live near each place.",
+        "Putting the two together revealed a pattern. People in places with more bird species were more satisfied. A 10% increase in the number of bird species was linked to a bigger rise in satisfaction than a 10% rise in income. The team estimated that 14 extra bird species were worth about as much satisfaction as an extra 124 euros a month, when the average income across the 26 countries was 1,237 euros a month.",
+        "The specific result is the most interesting part. No similar link appeared for mammals, trees or other natural features; only bird diversity was significant. The researchers suggest birds act as indicators: many species thrive only in varied, near-natural landscapes, so lots of birds may signal a healthy environment overall.",
+        "The limits matter too. This is a correlation from survey data, not an experiment, and life satisfaction is hard to measure. The article notes that physical and psychological factors were not included. A separate 2025 study offers a hint of a mechanism: people who walked for half an hour in a botanical garden had lower stress hormone levels, heart rate and blood pressure afterwards."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW THE STUDY WAS BUILT",
+        "caption": "A statistical link from survey and map data. It does not prove that birds cause higher satisfaction.",
+        "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+        "items": [
+          {
+            "label": "Survey: about 26,000 people in 26 countries rate their lives",
+            "evidence": "asked about 26,000 people in 26 European countries how satisfied they were with their lives"
+          },
+          {
+            "label": "Maps and satellite images show nearby bird species",
+            "evidence": "species distribution maps and satellite images, which show which bird species live near each place"
+          },
+          {
+            "label": "Compare: more bird species, more satisfied people",
+            "evidence": "People in places with more bird species were more satisfied"
+          }
+        ]
+      },
+      "why": "If varied bird life really tracks well-being, protecting habitats could be good for people as well as wildlife. But the study shows an association; it cannot say whether birds, or the landscapes they live in, make the difference.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Bird diversity linked to greater happiness in Europe, German study finds",
+          "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+        }
+      ]
+    },
+    "climate_and_environment": {
+      "kicker": "CLIMATE & ENVIRONMENT  •  CARBON REMOVAL",
+      "headline": "Crushed Rock on Farms Still Pulls In CO2 When Acids Are Around",
+      "deck": "A Penn State study found that fertiliser acids and acid rain cut the carbon dioxide that spread rock removes, by 12% for limestone and 22% for silicate rock, but did not reverse it.",
+      "body": [
+        "Rocks are slowly breaking down all the time, and that breakdown, called weathering, quietly takes carbon dioxide out of the air. Enhanced rock weathering tries to speed this up by spreading crushed rock, such as limestone or a silicate rock like basalt, on farm fields. As the rock weathers, it consumes CO2 from the atmosphere.",
+        "There has been a worry about this idea. Farms are full of acids, from fertiliser and from acid rain. If those acids dissolved the rock instead of carbonic acid formed from CO2, the process might remove less carbon than hoped, or even release it.",
+        "Researchers at Pennsylvania State University tested that worry in the field. They collected water samples on seven dates across a 168 square kilometre watershed, the area of land that drains into one river system, and published their results in the Journal of Geophysical Research: Biogeosciences.",
+        "The acids did make a difference. Compared with natural conditions, limestone weathering drew down 12% less CO2, and silicate weathering drew down 22% less. But the fields did not turn into a source of carbon dioxide: the study found no evidence of a net release.",
+        "There are caveats. Enhanced weathering was slightly slower than natural weathering. In one downstream sample, limestone was forming again in the streambed, and if that happened on farmland it could cancel out some of the removal. The study covers one watershed, so more research is needed to work out how much CO2 this method could remove."
+      ],
+      "illustration": {
+        "title": "ROCK ON THE FIELDS",
+        "subtitle": "Pennsylvania, US",
+        "motif": "farm",
+        "caption": "Acids reduced CO2 uptake by 12% for limestone and 22% for silicate rock, but did not turn the fields into a CO2 source."
+      },
+      "why": "Cutting emissions is the main way to slow warming, but many scientists also look at ways to remove CO2 already in the air. Tests in real fields, with real acids, show how much a method like this can be trusted to deliver.",
+      "sources": [
+        {
+          "outlet": "Phys.org",
+          "title": "Rock added to farm fields can remove CO2 from atmosphere without becoming a source",
+          "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html"
+        }
+      ]
+    },
+    "health": {
+      "kicker": "HEALTH  •  MEASLES",
+      "headline": "Three Measles Cases in Basel, 352 Contacts in Three Countries",
+      "deck": "Swiss officials quarantined 73 people, including nine babies too young to be vaccinated, after one patient visited three hospitals before diagnosis.",
+      "body": [
+        "Measles spreads very easily, and a small outbreak in Switzerland shows why health officials react quickly to just a few cases. In mid-December, the cantons of Basel-Stadt and Basel-Landschaft reported three confirmed cases.",
+        "The virus spreads mainly through the air when an infected person coughs, sneezes or speaks. Switzerland's Federal Office of Public Health says infectious droplets can stay in indoor air for up to two hours. That is what made one case so worrying: before diagnosis, the patient visited three hospitals, including the University Children's Hospital Basel.",
+        "Contact tracing followed. Officials identified 352 people who might have been exposed: 167 in Basel-Stadt, 134 in Basel-Landschaft, 22 elsewhere in Switzerland, 17 in France and 12 in Germany. By 22 December, 73 people were in home quarantine, including nine infants under six months old who are too young for the vaccine. None of them had been confirmed with measles.",
+        "Timing is the hard part. Up to 21 days can pass between infection and symptoms, so officials cannot yet give the all-clear. Early signs are fever, cough, runny nose and tiredness, with the red rash coming later, and there is no specific antiviral treatment.",
+        "The WHO declared measles eliminated in Switzerland in 2019. Swiss vaccination coverage is about 94%, just below the 95% the WHO recommends. An updated assessment is due in the first week of January."
+      ],
+      "illustration": {
+        "title": "TRACING AN OUTBREAK",
+        "subtitle": "Basel, Switzerland",
+        "motif": "hospital",
+        "caption": "Of 352 contacts, 17 were in France and 12 in Germany. Measles can take up to 21 days to show symptoms."
+      },
+      "why": "Babies too young to be vaccinated rely on the people around them being immune. That is why officials watch vaccination coverage closely: Switzerland's 94% is just below the WHO's 95% target, and one case here led to tracing in three countries.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
+          "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants"
+        }
+      ]
+    },
+    "history_and_geography": {
+      "kicker": "HISTORY & GEOGRAPHY  •  BETHLEHEM",
+      "headline": "Bethlehem's Christmas Shows How Conflict Reaches a Town's Economy",
+      "deck": "Thousands filled Manger Square after two cancelled Christmases. In a town where about 80% of residents depend on tourism, visitor numbers are the story.",
+      "body": [
+        "Bethlehem's importance comes from history. Christians revere it as the birthplace of Jesus, and the Church of the Nativity is built over the spot where they believe he was born, more than 2,000 years ago. That history made a small town near Jerusalem a destination for pilgrims.",
+        "Its geography has a more recent history. Israel captured the West Bank in the 1967 war; today the Palestinian Authority has limited self-rule in parts of it, including Bethlehem. Christians make up under 2% of the West Bank's roughly 3 million residents.",
+        "Conflict hits the town's economy directly. Bethlehem cancelled its Christmas celebrations for the first two years of the Gaza war, which began with Hamas' October 2023 attack. About 80% of its mostly Muslim residents depend on tourism-related businesses, according to the local government.",
+        "This year, thousands gathered in Manger Square, though most were local, with only a handful of foreign pilgrims by midday. Israel's Tourism Ministry expected about 140,000 Christian tourists this December, up from about 40,000 in December 2025."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "CHRISTIAN TOURISTS EXPECTED IN ISRAEL",
+        "unit": "tourists in December",
+        "caption": "Israel's Tourism Ministry figures: an expectation for 2026, compared with about 40,000 in December 2025.",
+        "source_url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+        "items": [
+          {
+            "label": "December 2025",
+            "value": 40000,
+            "evidence": "up from about 40,000 in December 2025"
+          },
+          {
+            "label": "December 2026",
+            "value": 140000,
+            "evidence": "expected about 140,000 Christian tourists this December"
+          }
+        ]
+      },
+      "why": "Bethlehem shows how history and geography shape a modern economy: a town's fame rests on events Christians date to more than 2,000 years ago, while its income depends on whether visitors can reach it today.",
+      "analyst": "The 140,000 figure is an expectation for all of Israel, not a count of visitors to Bethlehem. What data would you need to know how many actually reached the town? How could you tell whether the rise came from calmer conditions or from something else?",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour/AP",
+          "title": "Thousands gather for Christmas in Bethlehem",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Vatican: In his Christmas Day blessing, Pope Leo XIV, the first American pope, prayed for victims of war in Gaza, Sudan and Ukraine; at Mass he warned of 'increasingly complex and urgent' challenges from AI.",
+        "United States: Congress unanimously passed a bill tightening China's access to advanced US AI chips; President Trump said he will sign it but allow some sales, and China vowed countermeasures.",
+        "Space: The full moon of 23 to 24 December was the closest of the year, 356,740 km from Earth, because the Moon's orbit is an ellipse rather than a circle.",
+        "Australia: Sydney had its coldest Christmas Day since 2012, only weeks after parts of New South Wales reached almost 40C."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Reusability",
+          "def": "The ability to use something again instead of replacing it. Today: SpaceX caught both stages of Starship, a step towards full reusability."
+        },
+        {
+          "word": "Correlation",
+          "def": "A pattern in which two things change together, without showing that one causes the other. Today: bird variety and life satisfaction showed a correlation across Europe."
+        },
+        {
+          "word": "Weathering",
+          "def": "The slow breaking down of rock by water, air and chemicals. Today: crushed rock on farms takes in CO2 as it undergoes weathering."
+        },
+        {
+          "word": "Contact tracing",
+          "def": "Finding the people an infected person may have passed a disease to. Today: officials traced 352 measles contacts in three countries."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "Measles is so contagious that health experts estimate one infected person can pass it to about nine out of ten people nearby who are not immune."
+    },
+    "explainer": {
+      "title": "Why a correlation is not a cause",
+      "body": [
+        "When two things rise and fall together, it is tempting to think one causes the other. Scientists call the pattern a correlation, and they are careful with it, because there are other explanations.",
+        "One is a hidden third factor, sometimes called a confounder. Ice cream sales and sunburns rise together, but ice cream does not cause sunburn: hot, sunny weather drives both. In the bird study, a varied, green landscape could be what makes people feel good, with birds simply being a sign of it.",
+        "Another is reverse causation, where the arrow points the other way. And sometimes a pattern is just chance, especially when researchers test many possible links at once.",
+        "Researchers deal with this in several ways. They measure and adjust for factors they suspect, such as income and health. They look for results that hold in different places and groups. And where possible they run experiments, changing one thing on purpose, like the botanical garden walk, to see what follows."
+      ],
+      "sources": []
+    },
+    "quiz": {
+      "title": "Five questions on this issue",
+      "body": [
+        "<b>1.</b> What did SpaceX catch on 21 and 22 December?",
+        "(a) Only the booster  (b) Both the booster and the ship  (c) Only the ship",
+        "<b>2.</b> How many violations of the truce did Russia's Defence Ministry claim in 24 hours?",
+        "(a) 346  (b) 3,210  (c) 32,100",
+        "<b>3.</b> In the bird study, which natural feature was linked to higher life satisfaction?",
+        "(a) Bird variety  (b) Tree cover  (c) Mammal variety",
+        "<b>4.</b> How much less CO2 did silicate rock remove when acids were present?",
+        "(a) 2%  (b) 12%  (c) 22%",
+        "<b>5.</b> What is Switzerland's measles vaccination coverage?",
+        "(a) About 84%  (b) About 94%  (c) About 99%",
+        "<b>Answers.</b> 1 (b): both stages, the first full recovery of an orbital rocket on its launch pad, SpaceX said. 2 (b): 3,210, a figure Euronews could not verify. 3 (a): only bird diversity showed a significant link. 4 (c): 22%, against 12% for limestone. 5 (b): about 94%, just below the WHO's 95% target."
+      ],
+      "sources": []
+    },
+    "discussion": {
+      "title": "Questions worth arguing about",
+      "body": [
+        "Russia counted 3,210 truce violations in a day, while Putin said the truce was being upheld. How should anyone judge whether a ceasefire is working when each side gives its own figures? Who should do the counting, and what should count?",
+        "The bird study found a link between bird variety and life satisfaction, but not proof of cause. Would that be enough evidence for a town to spend money protecting bird habitats? What else would you want to know first?",
+        "Crushed rock on farms removes less CO2 when acids are present, but still removes some. How sure should scientists be before a carbon-removal method is used on a large scale? Who should pay to check that it works?"
+      ],
+      "sources": []
+    },
+    "quote": {
+      "text": "Catching a rocket is a result; flying it again is the evidence.",
+      "by": "The Editor"
+    }
+  },
+  "play": {
+    "quiz": [
+      {
+        "q": "What are the tower arms that caught Starship nicknamed?",
+        "options": [
+          "The chopsticks",
+          "The tongs",
+          "The pincers"
+        ],
+        "answer": 0,
+        "why": "The launch tower's mechanical arms are nicknamed the chopsticks.",
+        "story": "lead"
+      },
+      {
+        "q": "How long was each holiday truce in Ukraine planned to last?",
+        "options": [
+          "24 hours",
+          "48 hours",
+          "Two weeks"
+        ],
+        "answer": 1,
+        "why": "The Christmas truce was a 48-hour pause.",
+        "story": "world"
+      },
+      {
+        "q": "How many people took part in the survey used in the bird study?",
+        "options": [
+          "About 2,600",
+          "About 260,000",
+          "About 26,000"
+        ],
+        "answer": 2,
+        "why": "The survey asked about 26,000 people in 26 European countries.",
+        "story": "science_and_technology"
+      },
+      {
+        "q": "Did the acids turn the farm fields into a source of CO2?",
+        "options": [
+          "No, they only reduced the CO2 removed",
+          "Yes, the fields released more CO2",
+          "The study did not look"
+        ],
+        "answer": 0,
+        "why": "The study found no evidence of a net release of CO2.",
+        "story": "climate_and_environment"
+      },
+      {
+        "q": "Why were nine babies in Basel at particular risk?",
+        "options": [
+          "They had visited France",
+          "They were too young for the vaccine",
+          "They had the rash already"
+        ],
+        "answer": 1,
+        "why": "The nine infants were under six months old and too young to be vaccinated.",
+        "story": "health"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "SpaceX had never caught a booster before December.",
+        "true": false,
+        "why": "SpaceX had caught three boosters before, but never both stages from one flight.",
+        "story": "lead"
+      },
+      {
+        "claim": "Up to 21 days can pass between catching measles and showing symptoms.",
+        "true": true,
+        "why": "That is why Basel officials could not yet give the all-clear.",
+        "story": "health"
+      },
+      {
+        "claim": "About 80% of Bethlehem's residents depend on tourism-related businesses.",
+        "true": true,
+        "why": "The local government gives that figure.",
+        "story": "history_and_geography"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Starbase, Texas",
+        "lat": 25.99,
+        "lon": -97.16,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Kramatorsk",
+        "lat": 48.72,
+        "lon": 37.56,
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "story": "climate_and_environment",
+        "place": "Pennsylvania",
+        "lat": 40.8,
+        "lon": -77.86,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "health",
+        "place": "Basel",
+        "lat": 47.56,
+        "lon": 7.59,
+        "countries": [
+          "Switzerland",
+          "France",
+          "Germany"
+        ]
+      },
+      {
+        "story": "history_and_geography",
+        "place": "Bethlehem",
+        "lat": 31.7,
+        "lon": 35.2,
+        "countries": [
+          "Palestine",
+          "Israel"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "health",
+        "q": "How many possible measles contacts did officials identify?",
+        "answer": 352,
+        "prefix": "",
+        "unit": "people",
+        "min": 0,
+        "max": 1000,
+        "why": "They were spread across Switzerland, France and Germany."
+      },
+      {
+        "story": "science_and_technology",
+        "q": "About how many euros a month were 14 extra bird species estimated to be worth in satisfaction?",
+        "answer": 124,
+        "prefix": "",
+        "unit": "euros",
+        "min": 0,
+        "max": 500,
+        "why": "The average income across the 26 countries was 1,237 euros a month."
+      }
+    ],
+    "analyst": {
+      "domino": null,
+      "call": null
+    },
+    "easy": {
+      "lead": {
+        "headline": "SpaceX Catches Its Whole Rocket",
+        "body": [
+          "Most rockets are used only once. That makes going to space very expensive.",
+          "SpaceX's Starship has two parts: a booster at the bottom and a ship on top. On 21 December, it launched from Starbase in Texas with 24 satellites. Minutes later, the booster flew back. Giant arms on the tower, called the chopsticks, caught it. The next day, they caught the ship too.",
+          "SpaceX said no rocket that reached orbit had been caught whole on its launch pad before. Now the big test is flying both parts again."
+        ]
+      },
+      "world": {
+        "headline": "A Short Pause in the War in Ukraine",
+        "body": [
+          "Russia and Ukraine agreed to stop fighting for 48 hours at Christmas. The United States helped arrange it.",
+          "Both sides said the other broke the pause. Russia said Ukraine broke it 3,210 times in one day. Nobody could check that number. Ukraine said Russian attacks hurt people near the front line.",
+          "Ukraine asked for the pause to last two more weeks. European leaders agreed. Russia had not answered."
+        ]
+      },
+      "science_and_technology": {
+        "headline": "More Kinds of Birds, Happier People",
+        "body": [
+          "Scientists in Germany looked at a survey of about 26,000 people in 26 countries in Europe. People said how happy they were with their lives.",
+          "The scientists then used maps to see which birds lived near each person. People near more kinds of birds were happier. Trees and other animals did not show this link.",
+          "The study shows a pattern, not proof. Lots of birds may be a sign of a healthy natural place."
+        ]
+      },
+      "climate_and_environment": {
+        "headline": "Rocks That Help Clean the Air",
+        "body": [
+          "When rocks slowly break down, they take carbon dioxide, a gas that warms Earth, out of the air. Some farmers spread crushed rock on fields to speed this up.",
+          "Farms also have acids from fertiliser and rain. Scientists at Penn State checked if acids stop the rock working.",
+          "The acids made the rock take in less gas: 12% less for limestone and 22% less for another kind of rock. But the fields still took in gas overall."
+        ]
+      },
+      "health": {
+        "headline": "Measles Cases Lead to a Big Search",
+        "body": [
+          "Measles is a sickness that spreads through the air. In Basel, Switzerland, three people caught it.",
+          "One of them visited three hospitals before knowing. So officials looked for everyone who might have caught it. They found 352 people, some in France and Germany. By 22 December, 73 people were staying home, including nine babies too young for the vaccine.",
+          "It can take up to 21 days for measles to show, so doctors are still watching."
+        ]
+      },
+      "history_and_geography": {
+        "headline": "Visitors Return to Bethlehem",
+        "body": [
+          "Christians believe Jesus was born in Bethlehem. The town is in the West Bank, near Jerusalem.",
+          "Because of the war in Gaza, Bethlehem cancelled Christmas for two years. This year, thousands of people filled its main square.",
+          "Visitors matter a lot there. About 80% of the people depend on tourism. Israel expected about 140,000 Christian visitors this December, up from about 40,000 a year before."
+        ]
+      }
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+    "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+    "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+    "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+    "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+    "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+    "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+    "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+    "https://www.euronews.com/2026/12/25/trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai-chips",
+    "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe",
+    "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+  ]
+}
