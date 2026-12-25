@@ -1,0 +1,311 @@
+{
+  "edition": "junior-explorer",
+  "date": "2026-12-26",
+  "volume": 1,
+  "issue": 7,
+  "blocks": {
+    "lead": {
+      "kicker": "BIG STORY  •  SPACE",
+      "headline": "A Tower With Giant Arms Catches a Whole Rocket",
+      "deck": "SpaceX caught both parts of its Starship rocket.",
+      "body": [
+        "Most rockets fly only once, which makes trips to space very expensive.",
+        "SpaceX's Starship has two parts. The bottom part, the booster, pushes it off the ground. The top part, the ship, keeps going. On Monday, Starship blasted off from Starbase, SpaceX's launch site in Texas, with 24 Starlink satellites, about as many as the kids in one class.",
+        "Minutes after takeoff, the booster flew back to the launch site. A tower caught it with two huge metal arms, nicknamed the chopsticks. On Tuesday, the ship came home too, and the chopsticks caught it as well.",
+        "SpaceX said it was the first time a rocket that reached orbit was caught whole. Its boss says both parts will fly again."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW STARSHIP CAME HOME",
+        "caption": "Both parts were caught at Starbase in Texas, the place they took off from.",
+        "source_url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+        "items": [
+          {
+            "label": "Starship blasts off from Starbase in Texas",
+            "evidence": "Starship blasted off from Starbase, SpaceX's launch site in Texas"
+          },
+          {
+            "label": "Minutes later, the booster flies back and is caught",
+            "evidence": "Minutes after takeoff, the booster flew back to the launch site"
+          },
+          {
+            "label": "On Tuesday, the chopsticks catch the ship too",
+            "evidence": "On Tuesday, the ship came home too, and the chopsticks caught it as well"
+          }
+        ]
+      },
+      "why": "A rocket that flies again and again could make space trips cheaper.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        }
+      ]
+    },
+    "science": {
+      "kicker": "SCIENCE  •  NATURE",
+      "headline": "More Kinds of Birds, Happier People",
+      "deck": "Scientists in Germany linked living near many kinds of birds with feeling good.",
+      "body": [
+        "Do birds make people happy? Scientists at the Senckenberg research institute in Germany wanted to find out. They used a big survey of about 26,000 people in 26 countries in Europe. That is about as many people as fill a big sports arena.",
+        "The survey asked people how happy they were with their lives. It also asked about their money, schooling, neighbourhood and health. Then the scientists used maps of where different birds live, and pictures from satellites, to count the kinds of birds near each person.",
+        "People who lived near more kinds of birds were happier. Having more kinds of birds was linked to a bigger happiness boost than having more money! There was no link like this for trees or for other animals, such as mammals.",
+        "Why birds? The scientists think lots of bird species is a sign of a healthy, natural place. The study shows a link, not proof that birds cause the happiness."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW THE BIRD STUDY WORKED",
+        "caption": "The study found a link. It does not prove that birds cause happiness.",
+        "source_url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+        "items": [
+          {
+            "label": "Survey asks about 26,000 people how happy they are",
+            "evidence": "They used a big survey of about 26,000 people in 26 countries in Europe"
+          },
+          {
+            "label": "Maps and satellites show which birds live nearby",
+            "evidence": "used maps of where different birds live, and pictures from satellites"
+          },
+          {
+            "label": "Compare: more kinds of birds, happier people",
+            "evidence": "People who lived near more kinds of birds were happier"
+          }
+        ]
+      },
+      "why": "Looking after places where many birds live may help people feel good too.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Bird diversity linked to greater happiness in Europe, German study finds",
+          "url": "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "AROUND THE WORLD  •  AUSTRALIA AND GERMANY",
+      "headline": "A Chilly Beach Christmas and an Icy Lake Swim",
+      "deck": "Sydney, where Christmas comes in summer, had its coldest Christmas Day in years.",
+      "body": [
+        "Christmas does not feel the same everywhere. In Sydney, a big city in Australia, Christmas comes in summer. This year, though, it felt more like winter.",
+        "Sydney had its coldest Christmas Day since 2012. The temperature was 17 degrees Celsius, about 63 degrees Fahrenheit, but the wind made it feel like 13 degrees, as chilly as a fall day in many US towns.",
+        "Some swimmers still went to Bronte Beach in Santa hats, holding onto railings as big waves rolled in. Thousands of homes lost electricity.",
+        "Just a few weeks earlier, it was almost 40 degrees Celsius in parts of the state around Sydney. That is as hot as a very hot summer day.",
+        "Far away, in Berlin, Germany, it really was winter. A club called the Berlin Seals took its Christmas swim in a lake. The water was about 3.5 degrees Celsius, about as cold as water from the fridge.",
+        "The club says it has met to swim every winter Sunday since 1980. One swimmer, Wolfgang Barth, is 90 years old. He has been ice swimming for more than 30 years."
+      ],
+      "illustration": {
+        "title": "TWO CHRISTMASES",
+        "subtitle": "Sydney and Berlin",
+        "motif": "globe",
+        "caption": "Sydney is in the southern half of the world, where December is summer. Berlin is in the northern half, where it is winter."
+      },
+      "connect": "Geography: Earth is tilted. In December, the southern half of Earth leans toward the Sun, so Sydney has summer. The northern half leans away, so Berlin has winter.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
+          "url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ukraine: Russia and Ukraine paused fighting for 48 hours at Christmas, and Ukraine asked for the pause to last two more weeks.",
+        "Bethlehem: Thousands of people filled Manger Square on Christmas Eve in the town where Christians believe Jesus was born.",
+        "Switzerland: Health workers in Basel asked 73 people to stay home after three people caught measles, a sickness that spreads through the air.",
+        "Vatican: Pope Leo XIV, the first pope from the United States, wished people a Merry Christmas in 10 languages.",
+        "Space: The closest full moon of the year, a supermoon, rose on the night of December 23 to 24."
+      ]
+    },
+    "sports": {
+      "title": "SPORTS CORNER",
+      "body": "Play <b>Chopstick Catch</b> with a friend. One player is the tower and stands with both arms held out, like the giant chopsticks at Starbase. The other player gently tosses a soft ball or a rolled-up pair of socks into the air. The tower must catch it between both arms, not with their hands. Count how many catches you make in a row. Then swap jobs. Is it easier to catch something that falls slowly or fast?",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Booster",
+          "def": "The bottom part of a rocket that pushes it off the ground. Today: Starship's booster flew back and was caught by the tower."
+        },
+        {
+          "word": "Orbit",
+          "def": "The curved path an object takes around a planet. Today: SpaceX said it was the first time a rocket that reached orbit was caught whole."
+        },
+        {
+          "word": "Survey",
+          "def": "A set of questions asked to many people. Today: Scientists used a survey of about 26,000 people in Europe."
+        },
+        {
+          "word": "Species",
+          "def": "A group of living things of the same kind. Today: Places with many bird species may be healthy, natural places."
+        }
+      ]
+    },
+    "challenge": {
+      "title": "COUNT YOUR BIRDS",
+      "body": [
+        "Scientists linked more kinds of birds with happier people. Now you can be a bird scientist at home!",
+        "Pick a window, a yard or a park. With a grown-up, sit quietly for 10 minutes. Make a chart with three columns: what the bird looks like, what it sounds like, and how many you saw.",
+        "Do not worry if you do not know the birds' names. Draw them instead: big or small, what colours, long tail or short tail. Each different-looking bird counts as a new kind.",
+        "Try again at a different time of day, such as early morning and late afternoon. Which time had more kinds of birds?",
+        "Bonus: close your eyes for one minute and just listen. How many different bird songs can you hear? Then write down how you feel after your bird watch.",
+        "Second challenge, the rocket catch: build a tower from blocks or cardboard tubes, about as tall as a ruler. Tape two pencils or straws near the top so they stick out like arms.",
+        "Make a paper rocket by rolling a sheet of paper into a tube and taping it. Lower it slowly from above and try to rest it on the arms without knocking the tower over.",
+        "Was it easier when the arms were close together or far apart? Real engineers test ideas like this again and again before they work."
+      ]
+    },
+    "did_you_know": {
+      "text": "The Moon looks bigger when it is low near the horizon than when it is high in the sky. It is not really bigger. This trick is called the Moon illusion, and experts still cannot fully explain it."
+    },
+    "explainer": {
+      "title": "HOW A ROCKET GETS TO SPACE",
+      "body": [
+        "A rocket works by pushing. It burns fuel very fast, and that makes hot gas. The gas rushes out of the bottom of the rocket, and that pushes the rocket up. You can feel the same thing when you let go of a balloon full of air and it zooms away.",
+        "Every push has an equal push back the other way. The gas is pushed down, so the rocket is pushed up. Scientists call this Newton's third law of motion, after Isaac Newton, who described it more than 300 years ago.",
+        "Getting to space is hard because Earth's gravity pulls everything down. A rocket has to go very, very fast to escape that pull and reach orbit, the path around Earth.",
+        "That is why rockets come in parts, called stages. The biggest part, at the bottom, does the hardest work at the start. When its fuel is used up, it drops away, so the rest of the rocket is lighter and can go faster.",
+        "In the past, those dropped parts were thrown away. Now some companies fly them back to Earth so they can be used again, a bit like using the same water bottle again instead of buying a new one each day."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "When SpaceX flies its caught booster and ship again.",
+        "Whether Russia agrees to make the pause in fighting in Ukraine last longer.",
+        "The next supermoons, on January 22 and February 20."
+      ]
+    },
+    "quote": {
+      "text": "What goes up can come back down, and fly again.",
+      "by": "The Junior Explorer"
+    }
+  },
+  "play": {
+    "quiz": [
+      {
+        "q": "What are the tower's giant arms nicknamed?",
+        "options": [
+          "The forks",
+          "The chopsticks",
+          "The claws"
+        ],
+        "answer": 1,
+        "why": "The huge metal arms are nicknamed the chopsticks.",
+        "story": "lead"
+      },
+      {
+        "q": "How many people were in the survey the bird scientists used?",
+        "options": [
+          "About 26,000",
+          "About 260",
+          "About 2 million"
+        ],
+        "answer": 0,
+        "why": "The survey had about 26,000 people in 26 countries.",
+        "story": "science"
+      },
+      {
+        "q": "What was the temperature in Sydney on Christmas Day?",
+        "options": [
+          "40 degrees Celsius",
+          "3.5 degrees Celsius",
+          "17 degrees Celsius"
+        ],
+        "answer": 2,
+        "why": "The paper says it was 17 degrees Celsius in Sydney.",
+        "story": "world"
+      },
+      {
+        "q": "Which part of Starship pushes the rocket off the ground?",
+        "options": [
+          "The booster",
+          "The ship",
+          "The tower"
+        ],
+        "answer": 0,
+        "why": "The bottom part, the booster, pushes the rocket off the ground.",
+        "story": "lead"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Starship carried 24 Starlink satellites into space.",
+        "true": true,
+        "why": "It carried 24 Starlink internet satellites.",
+        "story": "lead"
+      },
+      {
+        "claim": "The scientists found that more trees made people happier.",
+        "true": false,
+        "why": "There was no link like this for trees; the link was with kinds of birds.",
+        "story": "science"
+      },
+      {
+        "claim": "Wolfgang Barth, who swam in the icy lake, is 90 years old.",
+        "true": true,
+        "why": "The paper says Wolfgang Barth is 90.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Starbase, Texas",
+        "lat": 25.99,
+        "lon": -97.16,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Sydney",
+        "lat": -33.87,
+        "lon": 151.21,
+        "countries": [
+          "Australia",
+          "Germany"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many Starlink satellites did Starship carry?",
+        "answer": 24,
+        "prefix": "",
+        "unit": "satellites",
+        "min": 0,
+        "max": 80,
+        "why": "That is about as many as the kids in one school class."
+      },
+      {
+        "story": "world",
+        "q": "How warm was the lake water for the Berlin swimmers, in degrees Celsius?",
+        "answer": 3.5,
+        "prefix": "",
+        "unit": "degrees",
+        "min": 0,
+        "max": 20,
+        "why": "The water was about 3.5 degrees Celsius."
+      }
+    ]
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+    "https://www.euronews.com/2026/12/25/bird-diversity-linked-to-greater-happiness-in-europe-german-study-finds",
+    "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
+    "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
+    "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+    "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+    "https://www.euronews.com/2026/12/23/the-beaver-supermoon-rises-tonight-where-and-when-to-see-the-lunar-spectacle-in-europe"
+  ]
+}
