@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-27",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "current-affairs-digest": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "junior-daily": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "young-global-citizen": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  }
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {
+    "headline": "Russia strikes Kyiv less than an hour after the Christmas truce ends",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+    ],
+    "note": "full article was already read during research; its details are in the pool"
+   },
+   {
+    "headline": "El Niño rains bring deadly floods to Ecuador, Peru and Paraguay",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+    ],
+    "note": "full article was already read during research; its details are in the pool"
+   },
+   {
+    "headline": "SpaceX catches both parts of its Starship rocket for the first time",
+    "status": "budget_reserved",
+    "source_urls": [],
+    "note": "not used in any paper today"
+   }
+  ]
+ }
+}

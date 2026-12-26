@@ -1,0 +1,441 @@
+{
+  "edition": "breakfast-table",
+  "date": "2026-12-27",
+  "volume": 1,
+  "issue": 37,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UKRAINE",
+      "headline": "Kyiv Homes Lose Water and Heat After Truce",
+      "deck": "Missiles struck soon after the Christmas pause ended.",
+      "body": [
+        "A truce is an agreed pause in fighting. Russia and Ukraine stopped their big attacks for 48 hours over Christmas, in a pause the United States helped arrange. Each side still said the other broke it.",
+        "The pause ended late on Christmas Day. President Zelenskyy said that less than an hour later, Russia fired 11 ballistic missiles and dozens of drones, mostly at Kyiv, Ukraine's capital.",
+        "The missiles hit the things that keep homes running. Zelenskyy said power plants and a pumping station that sends water to Kyiv were hit. Water stopped in large parts of the city, and at least 3,000 apartment buildings had no heating. Russia said it aimed at a power plant linked to making weapons.",
+        "Two more short truces are planned, for New Year and Orthodox Christmas in early January. Ukraine's foreign minister said Russia used the pauses to plan its next attacks."
+      ],
+      "map": {
+        "title": "Where the missiles struck",
+        "label_top": "RUSSIA",
+        "label_bottom": "UKRAINE",
+        "footnote": "Kyiv is Ukraine's capital city.",
+        "caption": "Most of the missiles and drones were aimed at Kyiv, officials said.",
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ],
+        "place": "Kyiv"
+      },
+      "why": "Water and heat are what families need most in winter.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  JAPAN",
+      "headline": "Japan Will Pay More to Keep US Troops on Its Soil",
+      "deck": "About 55,000 American service members are based in Japan.",
+      "body": [
+        "The United States keeps soldiers, sailors and airmen in Japan, one of its key bases in the Indo-Pacific region. About 55,000 are there today. Japan helps pay the costs, such as electricity and water at the bases.",
+        "Now Japan has agreed to pay about 57% more over the next five years. Each year, it will pay about 332 billion yen on average, up from about 211 billion yen. The yen is Japan's money.",
+        "Part of the money pays the local people who work at the bases. Their number will grow from 23,178 to 25,462. President Trump has been asking friendly countries to pay more toward US troops. At first, his team asked Japan for about three times what it pays now.",
+        "The two governments are expected to sign the deal soon. Japan's leaders then plan to ask its parliament to approve it next year."
+      ],
+      "chart": {
+        "title": "What Japan pays each year for US bases",
+        "subtitle": "Average per year, billions of yen",
+        "labels": [
+          "Now",
+          "New deal"
+        ],
+        "values": [
+          211,
+          332
+        ],
+        "max": 400,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "Averages for each five-year deal, from Japan's foreign ministry."
+      },
+      "connect": "Geography: Japan is a chain of islands in the Pacific Ocean, close to China and Korea. Its leaders say China's growing military is their biggest worry.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+          "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  WEATHER",
+      "headline": "Another Storm Could Slow Families Driving Home",
+      "deck": "Heavy rain, wind and some snow are forecast on both coasts.",
+      "body": [
+        "Many families are heading home after Christmas, and the weather may get in the way again. A fast storm is moving across the South. Forecasters say it could grow into a nor'easter, a strong storm on the East Coast, on Sunday night and Monday.",
+        "That could bring heavy rain, strong winds and travel delays from Washington, D.C., to New York City and Boston. The ground is already soaked from record rain on Christmas Eve, so floods are a worry.",
+        "In the West, a long band of wet air called an atmospheric river is bringing heavy rain to Northern California. Up to two feet of snow could fall in the mountains, making the roads over them very hard to drive."
+      ],
+      "why": "A storm on the busiest days for trips home can mean long waits and changed plans.",
+      "also": [
+        "Another strong Pacific storm is expected to reach Northern California on Monday morning.",
+        "Forecasters say a strong El Niño is helping send storms toward the West Coast."
+      ],
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Potential nor'easter could cause another holiday travel headache",
+          "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ecuador: Floods and landslides linked to El Niño, a warm patch of the Pacific Ocean, killed at least 17 people on the country's coast.",
+        "Egypt: Archaeologists found the coffins of a son and a wife of the pharaoh Ramses II, untouched for more than 3,200 years."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "What would change in our home if the water and heating stopped for a day?",
+        "Why might two countries share the cost of soldiers who protect them both?",
+        "Would you rather cook on a gas cylinder or gas from a pipe, and why?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  GUJARAT",
+      "headline": "Gujarat Will Help Families Swap Gas Cylinders for Gas Pipes",
+      "deck": "Homes can get up to 6,000 rupees for making the switch.",
+      "body": [
+        "Many Indian families cook with LPG, gas that comes in heavy cylinders. Another kind, piped natural gas or PNG, flows into the kitchen through a pipe, like water.",
+        "Gujarat's government wants more homes to use the pipes. Its new plan, launched on 25 December, will pay families in the Ujjwala scheme, which helps poorer households get cooking gas, 6,000 rupees to switch. Other homes will get 3,000 rupees.",
+        "The state also wants piped gas to reach every taluka, a local area, and more vehicles to run on gas too. It is making it faster to get permission to lay the pipes, and pipe work will be allowed day and night."
+      ],
+      "why": "How a family cooks each day could change in many Gujarat homes if more of them switch.",
+      "sources": [
+        {
+          "outlet": "Business Standard",
+          "title": "Gujarat offers up to 6,000 rupees to households switching from LPG to PNG",
+          "url": "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html"
+        }
+      ]
+    },
+    "sports": {
+      "title": "CRICKET",
+      "body": "<b>India lead 2-0!</b> India beat Sri Lanka by 30 runs in Cuttack and cannot lose the T20 series. Smriti Mandhana went into Saturday's match in South Africa needing 77 runs to become the first player, man or woman, to make 5,000 T20 international runs.",
+      "sources": [
+        {
+          "outlet": "The Tribune",
+          "title": "Tilak Varma backs out-of-form Iyer ahead of Pune T20I",
+          "url": "https://tribuneindia.com/news/ind-vs-sl-3rd-t20i/just-a-matter-of-one-or-two-innings-tilak-varma-backs-out-of-form-iyer-ahead-of-pune-t20i"
+        },
+        {
+          "outlet": "The Tribune",
+          "title": "Smriti Mandhana eyes historic 5,000-run T20I milestone",
+          "url": "https://tribuneindia.com/news/sports/smriti-mandhana-eyes-historic-5000-run-t20i-milestone-as-javed-akhtar-sends-best-wishes"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the planned New Year truce in Ukraine goes ahead.",
+        "How much rain and wind the storm brings to the East Coast on Monday."
+      ]
+    },
+    "quote": {
+      "text": "Warm homes and running water are worth caring about together.",
+      "by": ""
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+    "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+    "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+    "https://www.business-standard.com/economy/news/gujarat-offers-up-to-6-000-to-households-switching-from-lpg-to-png-126122500704_1.html",
+    "https://tribuneindia.com/news/ind-vs-sl-3rd-t20i/just-a-matter-of-one-or-two-innings-tilak-varma-backs-out-of-form-iyer-ahead-of-pune-t20i",
+    "https://tribuneindia.com/news/sports/smriti-mandhana-eyes-historic-5000-run-t20i-milestone-as-javed-akhtar-sends-best-wishes",
+    "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+    "https://www.euronews.com/2026/12/26/new-discovery-at-saqqara-one-of-egypts-most-important-burial-grounds-reveals-royal-sarcoph"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How long did the Christmas truce in Ukraine last?",
+        "options": [
+          "One week",
+          "48 hours",
+          "One month"
+        ],
+        "answer": 1,
+        "why": "The paper says the pause lasted 48 hours over Christmas.",
+        "story": "lead"
+      },
+      {
+        "q": "About how many American service members are based in Japan?",
+        "options": [
+          "55,000",
+          "5,000",
+          "500,000"
+        ],
+        "answer": 0,
+        "why": "The paper says about 55,000 are based there today.",
+        "story": "world"
+      },
+      {
+        "q": "What is a nor'easter?",
+        "options": [
+          "A hot desert wind",
+          "A kind of snow tyre",
+          "A strong storm on the East Coast"
+        ],
+        "answer": 2,
+        "why": "The paper explains a nor'easter is a strong storm on the East Coast.",
+        "story": "us"
+      },
+      {
+        "q": "How does piped natural gas reach the kitchen?",
+        "options": [
+          "In heavy cylinders",
+          "Through a pipe",
+          "By truck each morning"
+        ],
+        "answer": 1,
+        "why": "PNG flows into the kitchen through a pipe, like water.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "At least 3,000 apartment buildings in Kyiv had no heating after the attacks.",
+        "true": true,
+        "why": "Zelenskyy said at least 3,000 buildings had no heating.",
+        "story": "lead"
+      },
+      {
+        "claim": "Japan agreed to pay less for US bases.",
+        "true": false,
+        "why": "Japan agreed to pay about 57% more over five years.",
+        "story": "world"
+      },
+      {
+        "claim": "Gujarat's plan gives families in the Ujjwala scheme 6,000 rupees to switch.",
+        "true": true,
+        "why": "Ujjwala families get 6,000 rupees; other homes get 3,000.",
+        "story": "india"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Kyiv",
+        "lat": 50.45,
+        "lon": 30.52,
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Japan",
+        "lat": 35.68,
+        "lon": 139.69,
+        "countries": [
+          "Japan",
+          "United States"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "East Coast",
+        "lat": 40.71,
+        "lon": -74.01,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Gujarat",
+        "lat": 23.02,
+        "lon": 72.57,
+        "countries": [
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many local people will work at US bases in Japan under the new deal?",
+        "answer": 25462,
+        "prefix": "",
+        "unit": "workers",
+        "min": 0,
+        "max": 60000,
+        "why": "Japan's money helps pay the local people who work at the bases."
+      },
+      {
+        "story": "lead",
+        "q": "How many ballistic missiles did Zelenskyy say Russia fired after the truce?",
+        "answer": 11,
+        "prefix": "",
+        "unit": "missiles",
+        "min": 0,
+        "max": 50,
+        "why": "He said Russia fired them less than an hour after the pause ended."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Sunday, 27 December 2026. Today: why water and heat matter in a war, a storm on the road home, and a new way to cook in Gujarat.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start in Ukraine. A truce is an agreed pause in fighting. Russia and Ukraine stopped their big attacks for 48 hours over Christmas, in a pause the United States helped arrange.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "Kyiv after the pause"
+        },
+        {
+          "who": "sam",
+          "text": "So what happened when the pause ended?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "President Zelenskyy said that less than an hour later, Russia fired 11 ballistic missiles and dozens of drones, mostly at Kyiv, the capital. The city's mayor asked people to go to shelters.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "What did the missiles hit?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Zelenskyy said power plants and a pumping station that sends water to Kyiv were hit. Water stopped in large parts of the city, and at least 3,000 apartment buildings had no heating in the cold. Russia said it aimed at a power plant linked to making weapons.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Are there more pauses coming?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Two more short truces are planned, for New Year and for Orthodox Christmas in early January. Ukraine's foreign minister said Russia used the pauses to plan its next attacks.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Now to America. Lots of families are driving home after Christmas. Is the weather going to help?",
+          "section": "story",
+          "story": "us",
+          "chapter": "Storms on the way home"
+        },
+        {
+          "who": "maya",
+          "text": "Maybe not. A fast storm moving across the South could grow into a nor'easter, a strong storm on the East Coast, on Sunday night and Monday. That could mean heavy rain, strong winds and delays from Washington, D.C., to Boston.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "sam",
+          "text": "Why are people worried about floods?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Because the ground is already soaked from record rain on Christmas Eve, so new rain has nowhere to go. In the West, a long band of wet air called an atmospheric river is bringing heavy rain to Northern California, and up to two feet of snow could fall in the mountains.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "Our last story is about cooking. Many Indian families cook with LPG, gas that comes in heavy cylinders. Piped natural gas, or PNG, flows into the kitchen through a pipe, like water.",
+          "section": "story",
+          "story": "india",
+          "chapter": "Gas through a pipe"
+        },
+        {
+          "who": "sam",
+          "text": "And Gujarat wants more people to use the pipe?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "Yes. A new plan launched on 25 December will pay families in the Ujjwala scheme, which helps poorer households get cooking gas, 6,000 rupees to switch. Other homes will get 3,000 rupees.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "Is it just about the money?",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "maya",
+          "text": "No. The state also wants piped gas to reach every taluka, a local area, and is making it faster to get permission to lay pipes. Pipe work will be allowed day and night.",
+          "section": "story",
+          "story": "india"
+        },
+        {
+          "who": "sam",
+          "text": "How long did the Christmas truce in Ukraine last?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "48 hours The paper says the pause lasted 48 hours over Christmas.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "How does piped natural gas reach the kitchen?",
+          "section": "quiz_question",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "Through a pipe PNG flows into the kitchen through a pipe, like water.",
+          "section": "quiz_answer",
+          "quiz": 3
+        },
+        {
+          "who": "maya",
+          "text": "What would change in our home if the water and heating stopped for a day?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "That's all for today. Thanks for listening, and have a lovely Sunday!",
+          "section": "close"
+        }
+      ]
+    }
+  },
+  "threads": {
+    "lead": "russia-ukraine"
+  }
+}
