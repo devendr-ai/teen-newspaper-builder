@@ -1,0 +1,215 @@
+{
+  "edition": "junior-daily",
+  "date": "2026-12-27",
+  "volume": 1,
+  "issue": 41,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  SOUTH AMERICA",
+      "headline": "El Niño Rains Flood Towns From Ecuador to Paraguay",
+      "deck": "Warm water in the Pacific is changing the weather across South America.",
+      "body": [
+        "El Niño is a natural weather pattern that keeps coming back. It warms the tropical Pacific Ocean, off South America's west coast. The UN weather agency says this one is the strongest since modern records began in 1950.",
+        "That warm water changes the air above it. Normally, winds push warm water west across the Pacific. During El Niño those winds weaken, so warm water stays in the east, heats the air and makes storms easier to form.",
+        "In Ecuador, floods and landslides on the northwest coast, in Esmeraldas province, killed at least 17 people. Rescue teams went to help, and shelters opened for families.",
+        "Farther south, the Paraguay River rose to a record level in Asunción, the capital, and covered its docks. People in the town of Alberdi were asked to leave before the river rises."
+      ],
+      "map": {
+        "title": "Where El Niño rains are falling",
+        "label_top": "ECUADOR",
+        "label_bottom": "PARAGUAY",
+        "footnote": "Peru, between them, has had deadly mudslides too.",
+        "caption": "Ecuador is on the Pacific coast. Paraguay has no coast; its big river flows through Asunción.",
+        "countries": [
+          "Ecuador",
+          "Peru",
+          "Paraguay"
+        ]
+      },
+      "why": "El Niño shows how warm water in one ocean can change the weather for people far away.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+          "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+        },
+        {
+          "outlet": "NASA",
+          "title": "El Niño: Pacific Wind and Current Changes Bring Warm, Wild Weather",
+          "url": "https://www.naturalhazards.nasa.gov/features/ElNino"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  AUSTRIA",
+      "headline": "Rusty Iron Bars Point to a Celtic Boat Lost in the Danube",
+      "deck": "Workers digging for gravel found a cargo about 2,200 years old.",
+      "body": [
+        "The Danube is a long river that flows across Europe. In 2019, workers digging gravel beside it at Deinham, in Upper Austria, found rusty metal bars pointed at both ends. They looked like scrap, but they were iron from the Celts, people who lived across Europe long ago.",
+        "Researchers have now counted at least 500 bars, and 193 are unbroken. They think a heavily loaded boat sank there 2,200 years ago. The iron may have come from what is now Bavaria in Germany, but that is not yet proven."
+      ],
+      "chart": {
+        "title": "Celtic iron bars from the Danube",
+        "subtitle": "Number of bars",
+        "labels": [
+          "Bars found",
+          "Unbroken"
+        ],
+        "values": [
+          500,
+          193
+        ],
+        "max": 600,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "At least 500 bars have been counted."
+      },
+      "why": "Lost cargo like this shows how people traded along rivers long before roads and trucks.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "500 Celtic iron bars found in the Danube hint at 2,200-year-old shipwreck",
+          "url": "https://www.euronews.com/2026/12/26/500-celtic-iron-bars-found-in-the-danube-hint-at-2200-year-old-shipwreck"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Ukraine: Russia fired missiles at Kyiv less than an hour after a two-day Christmas pause in fighting ended.",
+        "United States: Another big storm could bring heavy rain and wind to the East Coast on Sunday night and Monday."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether the Paraguay River keeps rising in Alberdi.",
+        "Whether a New Year pause in fighting begins in Ukraine."
+      ]
+    }
+  },
+  "sources": [
+    "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+    "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding",
+    "https://www.naturalhazards.nasa.gov/features/ElNino",
+    "https://www.euronews.com/2026/12/26/500-celtic-iron-bars-found-in-the-danube-hint-at-2200-year-old-shipwreck",
+    "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+    "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Which ocean does El Niño warm?",
+        "options": [
+          "The Atlantic",
+          "The Pacific",
+          "The Indian"
+        ],
+        "answer": 1,
+        "why": "El Niño warms the water of the tropical Pacific Ocean.",
+        "story": "lead"
+      },
+      {
+        "q": "Which river rose to a record level in Asunción?",
+        "options": [
+          "The Paraguay River",
+          "The Danube",
+          "The Amazon"
+        ],
+        "answer": 0,
+        "why": "The Paraguay River rose to a record level in Asunción.",
+        "story": "lead"
+      },
+      {
+        "q": "Who were the people who made the iron bars?",
+        "options": [
+          "The Romans",
+          "The Vikings",
+          "The Celts"
+        ],
+        "answer": 2,
+        "why": "The bars were iron from the Celts.",
+        "story": "world"
+      },
+      {
+        "q": "What were the workers digging for when they found the bars?",
+        "options": [
+          "Gravel",
+          "Gold",
+          "Water"
+        ],
+        "answer": 0,
+        "why": "Workers digging gravel beside the Danube found the bars.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "During El Niño, the winds that push warm water west get weaker.",
+        "true": true,
+        "why": "The winds weaken, so warm water stays in the east.",
+        "story": "lead"
+      },
+      {
+        "claim": "The floods in Ecuador hit its east, far from the coast.",
+        "true": false,
+        "why": "They hit Esmeraldas province on the northwest coast.",
+        "story": "lead"
+      },
+      {
+        "claim": "Researchers think a boat carrying the bars sank about 2,200 years ago.",
+        "true": true,
+        "why": "They think a heavily loaded boat sank there 2,200 years ago.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Esmeraldas",
+        "lat": 0.97,
+        "lon": -79.65,
+        "countries": [
+          "Ecuador",
+          "Peru",
+          "Paraguay"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Danube River",
+        "lat": 48.35,
+        "lon": 13.87,
+        "countries": [
+          "Austria",
+          "Germany"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "world",
+        "q": "How many Celtic iron bars have researchers counted?",
+        "answer": 500,
+        "prefix": "",
+        "unit": "bars",
+        "min": 0,
+        "max": 1500,
+        "why": "At least 500 bars have been counted, and 193 are unbroken."
+      },
+      {
+        "story": "world",
+        "q": "How many of the Celtic iron bars are unbroken?",
+        "answer": 193,
+        "prefix": "",
+        "unit": "bars",
+        "min": 0,
+        "max": 500,
+        "why": "Of at least 500 bars, 193 are still in one piece."
+      }
+    ]
+  }
+}
