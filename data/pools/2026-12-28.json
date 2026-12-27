@@ -1,0 +1,599 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 24,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "us-cuba-tensions",
+    "headline": "US lawmakers warn Trump against attacking Cuba; Caribbean leaders offer to mediate",
+    "what_happened": "US lawmakers from both parties warned the Trump administration against military action in Cuba after the US moved at least 22 tanker aircraft to Florida bases about 145 km from Cuba. Trump says he will decide in the coming weeks. On Sunday most leaders of CARICOM, a 15-member Caribbean bloc, offered to mediate between Cuba and the US.",
+    "why_it_matters": "A US attack could hurt Cubans and people from other Caribbean countries living on the island, who already face blackouts, medicine shortages and water cuts.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "US lawmakers from both parties warned the Trump administration against military action in Cuba.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "The US military moved at least 22 tanker aircraft to bases in Florida, about 145 km (90 miles) from Cuba, in the 24 hours before Saturday, 27 December, according to media reports.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "Trump said he would decide 'in the coming weeks' whether military operations against Cuba were necessary.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "Cuban President Miguel Diaz-Canel said on Saturday: 'there will be no surrender and no surprises here.' Cuba has updated its defence plans.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "fact": "US Southern Command carried out war games near Cuba that week, including near Guantanamo Bay. Video showed a US warship about 12 km (7.5 miles) off Cuba's coast on 24 December.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "fact": "Lawmakers said Cuba poses no imminent threat and that action without Congress's approval could be unconstitutional. Republican Senator Rand Paul asked: 'Can we not start a new war please?'",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "Gregory Meeks, incoming House Foreign Affairs chair, pledged legislation in the new Congress, starting 3 January, to bar funds for an illegal war against Cuba. Hakeem Jeffries wrote that 'a war of aggression is not the answer'.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "The US has had a trade and economic embargo on Cuba since 1962. In January 2026 the US tightened it by threatening tariffs on oil suppliers, which choked off Venezuelan and Mexican fuel shipments and caused frequent blackouts.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "fact": "UN resident coordinator Pablo Ruiz Hiebra said Cuba faces its 'most difficult year' in decades, citing prolonged blackouts, shortages of about 76% of essential medicines, and water cuts lasting over two weeks for more than 2.3 million people.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "CARICOM, the Caribbean Community, is a 15-member regional bloc. On Sunday a majority of its leaders offered to mediate between Cuba and the US, warning military action could harm Cubans and Caribbean nationals working or studying on the island. They said they 'stand ready to engage' with both governments.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "fact": "Guyana reserved its position and Trinidad and Tobago disassociated itself from the CARICOM statement; Trinidad and Tobago said it was withdrawing its diplomats from Havana.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "fact": "Mexico's President Claudia Sheinbaum called for an end to the US blockade; Brazil condemned US statements about using force; China demanded the US stop threatening military action.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "tanker aircraft moved to Florida",
+      "value": 22,
+      "unit": "aircraft",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "label": "distance Florida bases to Cuba",
+      "value": 145,
+      "unit": "km",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "label": "CARICOM members",
+      "value": 15,
+      "unit": "countries",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     },
+     {
+      "label": "people with water cuts over two weeks",
+      "value": 2.3,
+      "unit": "million",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     }
+    ],
+    "geography": "Cuba, island nation in the Caribbean about 145 km from Florida; Havana is its capital; Guantanamo Bay in eastern Cuba; CARICOM countries in the Caribbean.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+      "published": "2026-12-27",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "US lawmakers warn Trump against attacking Cuba; Caribbean leaders offer to mediate",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "ebola-drc",
+    "headline": "Ebola outbreak in DR Congo passes 7,000 deaths from nearly 14,000 cases",
+    "what_happened": "More than 7,000 people have died out of nearly 14,000 confirmed Ebola cases in the Democratic Republic of Congo since the outbreak was declared in mid-May, local health authorities say. It is the deadliest outbreak in the country's history.",
+    "why_it_matters": "There is no approved vaccine for this Bundibugyo strain, but four of eight affected provinces have gone 42 days without new cases.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "More than 7,000 people out of nearly 14,000 confirmed cases have died since the outbreak was officially declared in mid-May, according to the latest data from local health authorities.",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "fact": "The outbreak is already the deadliest in the DRC's history and has killed more than half of those diagnosed.",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "fact": "The worst-hit areas are Ituri in the northeast and North Kivu in the east, provinces already rocked by fighting between the military and armed groups.",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "fact": "The disease has been present in eight provinces. Four have gone 42 days without new cases, which the WHO says is the threshold for being considered free of the virus.",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "fact": "WHO chief Tedros Adhanom Ghebreyesus called these 'positive signs' but said 'vigilance remains crucial to prevent a resurgence of the virus.'",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "fact": "There is no approved vaccine for the Bundibugyo strain, which explains the high fatality rate. Medical trials have begun.",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "confirmed cases (nearly)",
+      "value": 14000,
+      "unit": "cases",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "label": "deaths (more than)",
+      "value": 7000,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "label": "provinces with the disease",
+      "value": 8,
+      "unit": "provinces",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     },
+     {
+      "label": "provinces 42 days without new cases",
+      "value": 4,
+      "unit": "provinces",
+      "source_url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+     }
+    ],
+    "geography": "Democratic Republic of the Congo, central Africa; Ituri province (northeast) and North Kivu (east).",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+      "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "el-nino-paraguay-bolivia",
+    "headline": "El Nino brings deadly heat to Bolivia and a record-high Paraguay River",
+    "what_happened": "A heatwave in southern Bolivia caused 13 deaths in three days. In Paraguay the Paraguay River reached 9.03 metres at the capital's port, above the 1983 record of 9.01 metres, and authorities announced the preventive evacuation of a town of about 7,500 people.",
+    "why_it_matters": "El Nino weather has caused more than 200 deaths across Latin America and the WMO expects it to last at least until March 2027.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A heatwave in southern Bolivia caused 13 deaths in three days in Bermejo and Villa Montes, in Tarija department, which borders Argentina. Officials are still investigating whether heat directly caused all of them.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "Bolivia's weather service forecast 36C to 42C in Tarija from 21 to 25 December.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "Bolivia's impacts are uneven: rain in the northwest, centre and east, drought in the Andean regions and extreme heat in the south.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "Paraguay announced the preventive evacuation of a town of about 7,500 people because the Paraguay River could cut it off.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "The Paraguay River reached 9.03 metres at the capital's port, above the 1983 record of 9.01 metres.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "In Paraguay at least 45,475 families have been affected nationwide, and 11,793 people have moved to one of 166 shelters. 41,276 people were displaced in Asuncion.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "The floods affect 16 of Paraguay's 17 departments, and the government declared a 'climate catastrophe' lasting 120 days.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "In Peru, December heat raised electricity use by 24%, and Lima districts have had power cuts.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "El Nino has caused more than 200 deaths across Latin America, including more than 100 in Ecuador; 17 people died in landslides in Esmeraldas during the Christmas storms.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "fact": "The World Meteorological Organization expects El Nino to continue at least until March 2027, with high temperatures and extreme weather across the region.",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Paraguay River at the capital's port",
+      "value": 9.03,
+      "unit": "metres",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "label": "1983 record",
+      "value": 9.01,
+      "unit": "metres",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "label": "people in shelters in Paraguay",
+      "value": 11793,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     },
+     {
+      "label": "shelters",
+      "value": 166,
+      "unit": "shelters",
+      "source_url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+     }
+    ],
+    "geography": "Paraguay River at Asuncion, Paraguay's capital; Tarija department in southern Bolivia bordering Argentina; Peru; Ecuador's Esmeraldas.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "El Nino-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+      "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "serbia-presidential-vote",
+    "headline": "Serbia votes for a president, with a student-backed academic seen as front-runner",
+    "what_happened": "Serbians voted on Sunday in a snap presidential election boycotted by Aleksandar Vucic's Serbian Progressive Party. Radomir Saicic, a 65-year-old chemistry academic running for the Students' List, is seen as the front-runner. Turnout was about 30% by 7 pm, an independent monitor estimated.",
+    "why_it_matters": "The student movement won parliament in October and the presidency matters for its control of the administration.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Polling stations in Serbia's snap presidential election closed at 2000 local time on Sunday. More than 6.4 million people were eligible to vote.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "fact": "Independent monitor CRTA estimated that only around 30% of registered voters had cast ballots by 7 pm, compared with 64.89% at the same hour in October's parliamentary election.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "fact": "Radomir Saicic, a 65-year-old chemistry academic running for the Students List, is seen as the front-runner. The other candidates are Ivica Dacic, outgoing interior minister, and businessman Bogoljub Karic.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "fact": "Vucic's Serbian Progressive Party (SNS) decided to boycott the election following a spate of detentions and investigations into alleged abuses of power.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "fact": "The Students List won a landslide over the SNS in the parliamentary election about two months earlier, after 14 years of SNS rule.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "fact": "If no candidate receives more than 50% of the votes, the two leading contenders go into a run-off. The president serves a five-year term in a largely ceremonial role.",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "turnout by 7 pm",
+      "value": 30,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     },
+     {
+      "label": "eligible voters",
+      "value": 6.4,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
+     }
+    ],
+    "geography": "Serbia, Belgrade.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Polls close in Serbia vote boycotted by Vucic's party after student movement victory",
+      "url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "zelenskyy-new-year-warning",
+    "headline": "Zelenskyy warns of a possible massive Russian attack before New Year",
+    "what_happened": "Ukrainian President Zelenskyy said intelligence shows Russia is preparing new strikes and a massive attack a few days before New Year is possible. The second of three 48-hour US-mediated ceasefires is scheduled for 31 December to 2 January.",
+    "why_it_matters": "The holiday truces have not stopped attacks on energy and water systems.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Zelenskyy said Ukrainian intelligence 'obtained clear information that Russia is preparing new strikes' and a massive attack a few days before New Year's is possible.",
+      "source_url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+     },
+     {
+      "fact": "The second of three 48-hour ceasefires, agreed under US mediation, is scheduled for 31 December to 2 January.",
+      "source_url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+     }
+    ],
+    "numbers": [],
+    "geography": "Ukraine, Kyiv.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 24,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "noreaster-east-coast",
+    "headline": "Powerful nor'easter set to hit 60 million people as families travel home",
+    "what_happened": "A strong nor'easter was forecast to hit about 60 million people in at least 14 states and Washington, D.C., from North Carolina to Maine, with heavy rain, strong winds and coastal flooding likely from late Sunday through Tuesday, peaking Monday.",
+    "why_it_matters": "It comes as holiday travellers return home and follows earlier storms that already soaked the ground.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A nor'easter is named for its powerful winds that blow from the northeast.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "The storm was forecast to affect about 60 million people in at least 14 states and Washington, D.C., from North Carolina to Maine.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "All 21 New Jersey counties were under flood, high wind and coastal flood watches.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "Up to 3 inches of rain could fall in areas already hit by up to 5 inches from storms before Friday; 12 to 16 inches (30 to 41 cm) of snow was expected in parts of the Catskills and Adirondacks; gusts up to 40 mph (64 kph).",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "Heavy rain, strong winds and coastal flooding were likely late Sunday through Tuesday; New York's governor said the peak would be Monday.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "New York Gov. Kathy Hochul urged travellers to pack vehicles with emergency supplies, watch local forecasts and ideally stay off roads at Monday's peak. She said 'back-to-back storms pose their own risks.'",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "The storm was expected to disrupt holiday travellers returning Monday. Winds and high tides were likely to cause coastal flooding, beach erosion, power outages and tree damage; saturated ground could make trees more vulnerable.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "fact": "Heavy rain and high-elevation snow were expected Monday in northern to central California.",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people in the storm's path",
+      "value": 60,
+      "unit": "million",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     },
+     {
+      "label": "states",
+      "value": 14,
+      "unit": "states",
+      "source_url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+     }
+    ],
+    "geography": "US East Coast from North Carolina to Maine; New Jersey; New York; Washington, D.C., Philadelphia, New York City, Boston.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "PBS NewsHour",
+      "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+      "url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "iss-spacewalk",
+    "headline": "Astronauts make second spacewalk to repair the space station's cooling system",
+    "what_happened": "NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency made a second spacewalk on Sunday to repair one of the ISS's two external cooling loops, which shut down on 21 December.",
+    "why_it_matters": "The cooling loops help regulate temperatures on board the station.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "NASA's Anil Menon and Joshua Kutryk of the Canadian Space Agency carried out a second spacewalk on Sunday 27 December to repair one of the ISS's two external cooling loops, which help regulate temperatures on board. That loop unexpectedly shut down on 21 December.",
+      "source_url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+     },
+     {
+      "fact": "On 24 December the pair spent 6 hours and 20 minutes outside but could not finish because a stuck clamp kept a cooling line connector locked in place.",
+      "source_url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+     },
+     {
+      "fact": "NASA planned for the crew to remove a failed pump module and, if time allowed, install a spare pump module. A third spacewalk may be needed on 29 December.",
+      "source_url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+     },
+     {
+      "fact": "Humans have lived on the ISS continuously since November 2000.",
+      "source_url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+     }
+    ],
+    "numbers": [],
+    "geography": "International Space Station, in orbit.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 24,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "srinagar-snow",
+    "headline": "Heaviest snow in over a decade cuts Kashmir's road and air links",
+    "what_happened": "Srinagar received nearly 30 cm of snow in a single day, the highest in more than a decade, officials said. All flights to and from Srinagar airport were cancelled on Sunday and the Srinagar-Jammu highway was shut, leaving trains as the main link.",
+    "why_it_matters": "Families and tourists were stranded, power was cut in many areas and seven people died on Saturday.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Srinagar received nearly 30 cm (nearly one foot) of snow in a single day, the highest amount in a single day in more than a decade, officials said.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "Road and air links between Kashmir and the rest of India were cut for a second straight day on Sunday. Traffic on the Srinagar-Jammu highway was suspended because of shooting stones and landslides.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "The airport said no flight operations would take place to or from Srinagar International Airport on Sunday; earlier only flights up to 11 am had been cancelled, but continuous snowfall forced suspension of all flights for the day.",
+      "source_url": "https://www.business-standard.com/india-news/all-flights-to-and-from-srinagar-airport-cancelled-amid-heavy-snowfall-126122700243_1.html"
+     },
+     {
+      "fact": "Railways are running special trains to move tourists stranded by the road and air closures; Vande Bharat trains were at one point the only link to Kashmir.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "Electricity was suspended in many areas of Srinagar after wires snapped and trees were uprooted.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "Heavy snow and rain killed seven people on Saturday, including three in an avalanche in Gurez, Bandipora district.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "Rain and snow over the past three days was one of the highest for December in more than 35 years; Kulgam and other low-lying areas face a flood-like situation.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     },
+     {
+      "fact": "Chief Minister Omar Abdullah urged residents to avoid unnecessary travel and avalanche-prone areas, use snow chains where needed and contact control rooms in emergencies. He reached Srinagar on a Vande Bharat train on Saturday.",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "snow in one day in Srinagar",
+      "value": 30,
+      "unit": "cm",
+      "source_url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+     }
+    ],
+    "geography": "Srinagar, Kashmir valley, Jammu and Kashmir, India; Srinagar-Jammu highway.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+      "url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/",
+      "published": "2026-12-27",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "All flights to and from Srinagar airport cancelled amid heavy snowfall",
+      "url": "https://www.business-standard.com/india-news/all-flights-to-and-from-srinagar-airport-cancelled-amid-heavy-snowfall-126122700243_1.html",
+      "published": "2026-12-27",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "india-sweep-sri-lanka",
+    "headline": "India beat Sri Lanka by 17 runs in Pune to sweep T20 series 3-0",
+    "what_happened": "India made 259 for 6 and bowled Sri Lanka out for 242 in Pune on Sunday to win the third T20 international by 17 runs and the series 3-0. The match had 39 sixes, the second-most in a men's T20 international.",
+    "why_it_matters": "India, the T20 World Cup champions, next play three ODIs against Zimbabwe from 3 January in Kolkata.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India made 259/6 after choosing to bat; Sri Lanka were all out for 242 in 19.4 overs chasing 260. India won by 17 runs and took the series 3-0, at the MCA Stadium in Pune.",
+      "source_url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+     },
+     {
+      "fact": "Vaibhav Sooryavanshi made 66 off 25 balls; Shreyas Iyer made 51 off 26 balls; Tilak Varma made a half-century off 26 balls.",
+      "source_url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+     },
+     {
+      "fact": "The match had 39 sixes, the second-most in a men's T20I, and 13 different batters hit at least one six, beating the previous men's record of 12.",
+      "source_url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+     },
+     {
+      "fact": "India will next play three ODIs against Zimbabwe, starting January 3 at Eden Gardens, Kolkata.",
+      "source_url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "sixes in the match",
+      "value": 39,
+      "unit": "sixes",
+      "source_url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+     }
+    ],
+    "geography": "Pune, India.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "3rd T20I: India beat Sri Lanka by 17 runs to complete 3-0 series sweep in record-breaking contest",
+      "url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
