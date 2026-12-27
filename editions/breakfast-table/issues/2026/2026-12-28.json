@@ -1,0 +1,439 @@
+{
+ "edition": "breakfast-table",
+ "date": "2026-12-28",
+ "volume": 1,
+ "issue": 38,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "Cuban Homes Short of Power Wait on a US Decision",
+   "deck": "US lawmakers and Caribbean leaders are calling for talks, not war.",
+   "body": [
+    "Cuba is an island country close to the United States. For many years the US has blocked most trade with Cuba, and this year it cut off much of the fuel Cuba buys from other countries.",
+    "Without fuel, daily life at home gets hard. The UN's top official in Cuba says families face long blackouts, when the electricity goes off. About three out of four important medicines are in short supply, and more than 2.3 million people have had their water cut for over two weeks.",
+    "Now families are also worried about a possible attack. President Trump says he will decide in the coming weeks whether to use the military against Cuba. Cuba's president says his country will not give in.",
+    "Many people are asking for another way. US lawmakers from both main parties warned against a war. Most leaders of CARICOM, a group of 15 Caribbean countries, offered to help both sides talk."
+   ],
+   "map": {
+    "title": "Cuba and the United States",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Florida is about 145 km from Cuba.",
+    "caption": "Cuba is an island in the Caribbean Sea, just south of Florida.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "When the lights, water and medicine run short, every family in a country feels it, and talks could help.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  SOUTH AMERICA",
+   "headline": "South America's River Floods Send Families to Shelters",
+   "deck": "The Paraguay River has risen past its old record as El Niño brings wild weather.",
+   "body": [
+    "El Niño is a weather pattern that is bringing extreme weather to much of South America this month. In Paraguay, it has filled the Paraguay River with so much rain that it reached 9.03 metres at the capital's port, just above its record from 1983.",
+    "That high water has pushed families out of their homes. Nearly 12,000 people have moved into 166 shelters, and officials asked a whole town of about 7,500 people to leave early, before the river could cut it off. In Argentina, more than 9,000 people have had to leave as rivers rise.",
+    "Next door in Bolivia, the problem is heat, not water. Forecasters expected temperatures of 36C to 42C in the south, and officials are looking into 13 deaths there. In Peru, December heat pushed electricity use up by 24%.",
+    "The World Meteorological Organization expects El Niño to last until at least March."
+   ],
+   "chart": {
+    "title": "How high the Paraguay River rose",
+    "subtitle": "Water level at Asunción's port, metres",
+    "labels": [
+     "1983 record",
+     "Now"
+    ],
+    "values": [
+     9.01,
+     9.03
+    ],
+    "max": 10,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "The river is now 2 centimetres above its old record."
+   },
+   "connect": "Geography: El Niño does different things in different places. In Bolivia it is bringing rain to the north and east, drought to the Andes mountains and extreme heat to the south.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  EAST COAST",
+   "headline": "A Nor'easter Arrives as Families Head Home",
+   "deck": "About 60 million people from North Carolina to Maine are in its path.",
+   "body": [
+    "A nor'easter is a storm named for its strong winds that blow from the northeast. A powerful one was set to hit 14 states and Washington, D.C., from late Sunday to Tuesday, just as many families travel home after the holidays.",
+    "Forecasters warned of heavy rain, winds of up to 64 km an hour and floods along the coast. Earlier storms had already soaked the ground, which can make trees fall more easily and knock out power.",
+    "New York's governor, Kathy Hochul, said the storm would be worst on Monday. She asked drivers to pack emergency supplies, check the forecast and stay off the roads at the peak if they can."
+   ],
+   "why": "Storms on travel days can change a family's plans, so checking the weather first keeps everyone safer.",
+   "also": [
+    "Heavy rain and mountain snow were expected in northern and central California on Monday.",
+    "Two astronauts made a second spacewalk to fix a cooling system on the International Space Station."
+   ],
+   "sources": [
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+     "url": "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+     "url": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Serbia: People voted for a new president on Sunday, and a chemistry professor backed by a student movement was seen as the favourite.",
+    "DR Congo: The WHO calls it a positive sign that half the provinces Ebola reached have now gone 42 days without a new case."
+   ]
+  },
+  "discussion": {
+   "title": "TALK ABOUT IT",
+   "body": [
+    "How would our day change if the electricity went off for many hours?",
+    "Why might neighbouring countries offer to help two others talk?",
+    "What should a family pack before a long drive in a storm?"
+   ],
+   "sources": []
+  },
+  "india": {
+   "kicker": "INDIA  •  KASHMIR",
+   "headline": "Deep Snow Cuts Kashmir Off by Road and Air",
+   "deck": "Trains became the main way in and out of the valley.",
+   "body": [
+    "Srinagar is the biggest city in Kashmir, a valley in India's far north. This weekend it got nearly 30 cm of snow in one day, the most in more than ten years, officials said.",
+    "So much snow closed the roads and the airport. Every flight to and from Srinagar was cancelled on Sunday, and the main highway to Jammu was shut by falling stones and landslides. Special trains were sent to carry stranded tourists home.",
+    "It was not only snow. Rain and snow over three days were among the heaviest for December in more than 35 years, and some low-lying areas, such as Kulgam, are close to flooding.",
+    "At home, many people lost electricity when trees fell and wires snapped. The weather killed seven people on Saturday. The chief minister, Omar Abdullah, asked people to avoid travel unless it is needed and to stay away from places where avalanches, sudden slides of snow, can happen."
+   ],
+   "why": "Heavy snow can cut families off, so trains and warnings matter a lot in places like Kashmir.",
+   "sources": [
+    {
+     "outlet": "The Tribune",
+     "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+     "url": "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "All flights to and from Srinagar airport cancelled amid heavy snowfall",
+     "url": "https://www.business-standard.com/india-news/all-flights-to-and-from-srinagar-airport-cancelled-amid-heavy-snowfall-126122700243_1.html"
+    }
+   ]
+  },
+  "sports": {
+   "title": "CRICKET",
+   "body": "<b>India sweep Sri Lanka 3-0!</b> India made 259 runs and won the last T20 match in Pune by 17 runs. The game had 39 sixes, the second-most in a men's T20 international. Vaibhav Sooryavanshi hit 66 runs from just 25 balls.",
+   "sources": [
+    {
+     "outlet": "The Tribune",
+     "title": "3rd T20I: India beat Sri Lanka by 17 runs to complete 3-0 series sweep in record-breaking contest",
+     "url": "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest"
+    }
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the US and Cuba accept the Caribbean offer to help them talk.",
+    "How much rain and wind the nor'easter brings to the East Coast on Monday."
+   ]
+  },
+  "quote": {
+   "text": "Talking things through is how neighbours, and families, stay close.",
+   "by": ""
+  }
+ },
+ "sources": [
+  "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+  "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+  "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+  "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+  "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system",
+  "https://www.tribuneindia.com/news/j-k/srinagar-receives-nearly-30-cm-of-snow-in-a-single-day-highest-in-over-10-years/",
+  "https://www.business-standard.com/india-news/all-flights-to-and-from-srinagar-airport-cancelled-amid-heavy-snowfall-126122700243_1.html",
+  "https://www.tribuneindia.com/news/cricket-records/3rd-t20i-india-beat-sri-lanka-by-17-runs-to-complete-3-0-series-sweep-in-record-breaking-contest",
+  "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+  "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "About how many important medicines are in short supply in Cuba?",
+    "options": [
+     "One out of ten",
+     "Three out of four",
+     "All of them"
+    ],
+    "answer": 1,
+    "why": "The paper says about three out of four important medicines are in short supply.",
+    "story": "lead"
+   },
+   {
+    "q": "How high did the Paraguay River reach at the capital's port?",
+    "options": [
+     "9.03 metres",
+     "3 metres",
+     "20 metres"
+    ],
+    "answer": 0,
+    "why": "It reached 9.03 metres, just above its 1983 record.",
+    "story": "world"
+   },
+   {
+    "q": "Where do a nor'easter's strong winds come from?",
+    "options": [
+     "The southwest",
+     "The west",
+     "The northeast"
+    ],
+    "answer": 2,
+    "why": "A nor'easter is named for strong winds that blow from the northeast.",
+    "story": "us"
+   },
+   {
+    "q": "How did stranded tourists leave Kashmir when roads and flights stopped?",
+    "options": [
+     "By boat",
+     "By special trains",
+     "By bus"
+    ],
+    "answer": 1,
+    "why": "Special trains were sent to carry stranded tourists home.",
+    "story": "india"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "CARICOM is a group of 15 Caribbean countries.",
+    "true": true,
+    "why": "The paper says CARICOM is a group of 15 Caribbean countries.",
+    "story": "lead"
+   },
+   {
+    "claim": "In Bolivia, the big problem in the south is heavy rain.",
+    "true": false,
+    "why": "In the south of Bolivia the problem is heat, not water.",
+    "story": "world"
+   },
+   {
+    "claim": "Srinagar got nearly 30 cm of snow in one day.",
+    "true": true,
+    "why": "Officials said it was the most in more than ten years.",
+    "story": "india"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Cuba",
+    "lat": 21.5,
+    "lon": -79.5,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Asunción",
+    "lat": -25.28,
+    "lon": -57.63,
+    "countries": [
+     "Paraguay",
+     "Bolivia",
+     "Peru"
+    ]
+   },
+   {
+    "story": "us",
+    "place": "New York City",
+    "lat": 40.71,
+    "lon": -74.01,
+    "countries": [
+     "United States"
+    ]
+   },
+   {
+    "story": "india",
+    "place": "Srinagar",
+    "lat": 34.08,
+    "lon": 74.8,
+    "countries": [
+     "India"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "us",
+    "q": "About how many people were in the nor'easter's path?",
+    "answer": 60,
+    "prefix": "",
+    "unit": "million",
+    "min": 5,
+    "max": 200,
+    "why": "About 60 million people from North Carolina to Maine were in its path."
+   },
+   {
+    "story": "world",
+    "q": "How many shelters have people in Paraguay moved into?",
+    "answer": 166,
+    "prefix": "",
+    "unit": "shelters",
+    "min": 10,
+    "max": 600,
+    "why": "Nearly 12,000 people have moved into 166 shelters."
+   }
+  ],
+  "brief": {
+   "format": 2,
+   "lines": [
+    {
+     "who": "maya",
+     "text": "Good morning! This is The Breakfast Table for Monday, 28 December 2026. Today: what life is like in Cuba right now, a big storm on the way home, and deep snow in Kashmir.",
+     "section": "welcome"
+    },
+    {
+     "who": "maya",
+     "text": "Let's start in Cuba, an island country close to the United States. For many years the US has blocked most trade with Cuba, and this year it cut off much of the fuel Cuba buys.",
+     "section": "story",
+     "story": "lead",
+     "chapter": "Life in Cuba"
+    },
+    {
+     "who": "sam",
+     "text": "What does that mean for families at home?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Without fuel, the electricity goes off for a long time. The UN's top official in Cuba says about three out of four important medicines are in short supply, and more than 2.3 million people have had their water cut for over two weeks.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "And now people are worried about an attack?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Yes. President Trump says he will decide in the coming weeks whether to use the military. But US lawmakers from both main parties warned against a war, and most leaders of CARICOM, a group of 15 Caribbean countries, offered to help both sides talk.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "Now to America. Lots of families are heading home after the holidays. What's the weather doing?",
+     "section": "story",
+     "story": "us",
+     "chapter": "A storm on the way"
+    },
+    {
+     "who": "maya",
+     "text": "A nor'easter is coming. That's a storm named for its strong winds that blow from the northeast. About 60 million people, in 14 states and Washington, D.C., were in its path.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "Why could it knock out power?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Earlier storms already soaked the ground, and soaked ground can make trees fall more easily. New York's governor said the storm would be worst on Monday, and asked drivers to pack emergency supplies and stay off the roads at the peak if they can.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Our last story is in Kashmir, a valley in India's far north. Srinagar, its biggest city, got nearly 30 centimetres of snow in one day, the most in more than ten years, officials said.",
+     "section": "story",
+     "story": "india",
+     "chapter": "Snow in Kashmir"
+    },
+    {
+     "who": "sam",
+     "text": "How did people get around?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "It was hard. Every flight to and from Srinagar was cancelled on Sunday, and the main highway was shut by falling stones and landslides. So special trains were sent to carry stranded tourists home.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "What did the chief minister say?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "Omar Abdullah asked people to avoid travel unless it is needed, and to stay away from places where avalanches, sudden slides of snow, can happen.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "About how many important medicines are in short supply in Cuba?",
+     "section": "quiz_question",
+     "quiz": 0
+    },
+    {
+     "who": "maya",
+     "text": "Three out of four The paper says about three out of four important medicines are in short supply.",
+     "section": "quiz_answer",
+     "quiz": 0
+    },
+    {
+     "who": "sam",
+     "text": "How did stranded tourists leave Kashmir when roads and flights stopped?",
+     "section": "quiz_question",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "By special trains Special trains were sent to carry stranded tourists home.",
+     "section": "quiz_answer",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "How would our day change if the electricity went off for many hours?",
+     "section": "discussion"
+    },
+    {
+     "who": "sam",
+     "text": "That's all for today. Thanks for listening, stay warm and dry, and have a lovely Monday!",
+     "section": "close"
+    }
+   ]
+  }
+ }
+}

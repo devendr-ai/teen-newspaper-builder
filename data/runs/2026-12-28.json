@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "junior-daily": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  }
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 1,
+  "stories": [
+   {
+    "headline": "US lawmakers warn Trump against attacking Cuba; Caribbean leaders offer to mediate",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    ]
+   }
+  ]
+ }
+}
