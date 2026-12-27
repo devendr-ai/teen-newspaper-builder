@@ -1,0 +1,206 @@
+{
+ "edition": "junior-daily",
+ "date": "2026-12-28",
+ "volume": 1,
+ "issue": 42,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "US Planes Gather in Florida, 145 km From Cuba",
+   "deck": "Caribbean neighbours have offered to help the two sides talk.",
+   "body": [
+    "Cuba is an island country in the Caribbean Sea. Its closest big neighbour is the United States: the state of Florida is only about 145 km away.",
+    "In that short gap, worry is growing. News reports say the US moved at least 22 tanker planes, which refuel other aircraft in the air, to bases in Florida. US forces also held practice drills near Guantánamo Bay, in eastern Cuba.",
+    "President Trump says he will decide in the coming weeks whether to use the military against Cuba. Cuba's president, Miguel Díaz-Canel, said there will be “no surrender.” Some US lawmakers say Cuba is no danger to America.",
+    "Cuba's neighbours are worried too. CARICOM, a group of 15 Caribbean countries, said an attack could hurt their people who work or study in Cuba. Most of its leaders offered to help the two sides talk."
+   ],
+   "map": {
+    "title": "Cuba and its big neighbour",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Florida is about 145 km from Cuba.",
+    "caption": "Cuba sits in the Caribbean Sea, just south of the US state of Florida.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "When close neighbours fall out, people in many nearby countries can be affected.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  DR CONGO",
+   "headline": "Ebola Fades in Some Parts of DR Congo",
+   "deck": "Four of the eight provinces it reached now have no new cases.",
+   "body": [
+    "Ebola is a dangerous illness caused by a virus. Since May it has spread in the Democratic Republic of the Congo, a large country in central Africa. Nearly 14,000 people have caught it, and more than half have died.",
+    "The worst-hit places are Ituri and North Kivu, in the east, where there is also fighting. But four of the eight provinces it reached have had no new cases for 42 days, the mark for being free of the virus."
+   ],
+   "chart": {
+    "title": "Ebola in DR Congo's provinces",
+    "subtitle": "Number of provinces",
+    "labels": [
+     "Had Ebola",
+     "No new cases"
+    ],
+    "values": [
+     8,
+     4
+    ],
+    "max": 10,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "Provinces with no new cases for 42 days count as free of the virus."
+   },
+   "why": "The World Health Organization says staying watchful is still vital, so the virus does not come back.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
+     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Serbia: Voters chose a new president on Sunday, and a chemistry professor backed by students was seen as the favourite.",
+    "United States: A big storm with strong winds from the northeast was set to hit about 60 million people on the East Coast."
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the US and Cuba agree to talk with help from their Caribbean neighbours.",
+    "Who wins Serbia's election, and whether a second round is needed."
+   ]
+  }
+ },
+ "sources": [
+  "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+  "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+  "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+  "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
+  "https://pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "About how far is Florida from Cuba?",
+    "options": [
+     "About 145 km",
+     "About 1,450 km",
+     "About 14 km"
+    ],
+    "answer": 0,
+    "why": "Florida is only about 145 km from Cuba.",
+    "story": "lead"
+   },
+   {
+    "q": "How many countries are in CARICOM?",
+    "options": [
+     "5",
+     "25",
+     "15"
+    ],
+    "answer": 2,
+    "why": "CARICOM is a group of 15 Caribbean countries.",
+    "story": "lead"
+   },
+   {
+    "q": "In which part of Africa is the Democratic Republic of the Congo?",
+    "options": [
+     "Central Africa",
+     "North Africa",
+     "South Africa"
+    ],
+    "answer": 0,
+    "why": "The paper says it is a large country in central Africa.",
+    "story": "world"
+   },
+   {
+    "q": "How many days with no new cases mean a place is free of Ebola?",
+    "options": [
+     "7 days",
+     "42 days",
+     "100 days"
+    ],
+    "answer": 1,
+    "why": "Four provinces have had no new cases for 42 days, the mark for being free of the virus.",
+    "story": "world"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "Tanker planes refuel other aircraft in the air.",
+    "true": true,
+    "why": "The paper says tanker planes refuel other aircraft in the air.",
+    "story": "lead"
+   },
+   {
+    "claim": "Guantánamo Bay is in western Cuba.",
+    "true": false,
+    "why": "Guantánamo Bay is in eastern Cuba.",
+    "story": "lead"
+   },
+   {
+    "claim": "Ebola has reached eight provinces of DR Congo.",
+    "true": true,
+    "why": "Four of the eight provinces it reached have had no new cases for 42 days.",
+    "story": "world"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Cuba",
+    "lat": 21.5,
+    "lon": -79.5,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "North Kivu",
+    "lat": -0.8,
+    "lon": 29.0,
+    "countries": [
+     "Democratic Republic of the Congo"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "How many tanker planes did the US move to Florida, news reports say?",
+    "answer": 22,
+    "prefix": "",
+    "unit": "planes",
+    "min": 0,
+    "max": 80,
+    "why": "Reports say at least 22 tanker planes were moved to bases in Florida."
+   },
+   {
+    "story": "world",
+    "q": "About how many people in DR Congo have caught Ebola since May?",
+    "answer": 14000,
+    "prefix": "",
+    "unit": "people",
+    "min": 1000,
+    "max": 50000,
+    "why": "Nearly 14,000 people have caught the illness since May."
+   }
+  ]
+ }
+}
