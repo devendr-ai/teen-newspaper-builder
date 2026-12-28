@@ -1,0 +1,813 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "us-cuba-strike",
+    "headline": "US jets strike a military site in Havana; Cuba cuts diplomatic ties with the US",
+    "what_happened": "Early on Monday 28 December US F-35 jets struck a military facility and naval shipyard in the Port of Havana that Trump said was building attack drones. Cuba says one person was injured, denies having offensive weapons, and has cut diplomatic relations with the US. The UN chief said the attack violated international law.",
+    "why_it_matters": "It is a US military attack on a close neighbour already short of fuel, medicines and water, and many countries and US lawmakers are urging restraint and talks.",
+    "importance": 10,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The US operation began at 2 a.m. Eastern time on Monday, 28 December 2026, and was led by US Southern Command, with F-35 jets, according to Defense Secretary Pete Hegseth.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "Trump said the target was the Military Facility and Naval Shipyard in the Port of Havana; officials said four warehouse units there housed Cuban military underwater and aerial drones.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "Trump said Cuba had been 'building, assembling, and testing various attack drones' that could threaten the US, and called it a 'precision strike' on an 'offensive drone and missile program'.",
+      "source_url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+     },
+     {
+      "fact": "Trump told Fox News the jets dropped 32 guided bombs. Officials said the strikes were launched from outside Cuban airspace, and Trump said no ground troops were involved.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "Cuba's President Miguel Diaz-Canel said one person was injured. Firefighters put out a small blaze.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "fact": "Diaz-Canel called it a 'limited but completely unjustified attack' and said Cuba 'has neither acquired nor developed offensive weapons to attack U.S. territory.'",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "Cuban Foreign Minister Bruno Rodriguez announced at a Monday press conference: 'I hereby declare the severance of diplomatic relations with the government of the United States of America.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "fact": "Cuba said US diplomats would be ordered to leave Havana.",
+      "source_url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+     },
+     {
+      "fact": "Diaz-Canel said Cuba will 'respond forcefully to any aggression'; Cuba's armed forces were said to be 'fully combat-ready'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "fact": "Trump threatened a 'much more powerful and severe attack' if Cuba retaliates.",
+      "source_url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+     },
+     {
+      "fact": "Two US officials said the operation was limited and no further strikes were planned.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "The US Embassy in Havana told all American citizens in Cuba to shelter in place, saying the situation is 'complex, unpredictable and can change quickly.'",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "A political analyst in Havana said 'a great calm' had settled over the city and that 'No one was expecting this attack.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "fact": "UN Secretary-General Antonio Guterres condemned the attack as a violation of international law and said: 'The path forward must be de-escalation, dialogue, and diplomacy.'",
+      "source_url": "https://news.un.org/en/story/2026/12/1169081"
+     },
+     {
+      "fact": "Cuba's UN ambassador Ernesto Soberon Guzman asked for emergency meetings of the UN Security Council and General Assembly and said Cuba had no plans to attack the US.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "fact": "European Commission President Ursula von der Leyen called for 'maximum restraint, rapid de-escalation and respect for international law'. Canada's Mark Carney said Ottawa was 'deeply concerned'. Russia and Iran condemned the attack.",
+      "source_url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent"
+     },
+     {
+      "fact": "Mexico's President Claudia Sheinbaum reaffirmed non-intervention and rejection of the use of force; Brazil said 'Attacking Cuba is attacking the sovereignty of all Latin America.'",
+      "source_url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent"
+     },
+     {
+      "fact": "House Minority Leader Hakeem Jeffries said House Democrats would 'immediately advance a war powers resolution' to stop hostilities; Republican Senator Mike Lee asked for a briefing and why no war declaration was sought.",
+      "source_url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+     },
+     {
+      "fact": "Republican Senator Jerry Moran said there was no indication Cuba posed an imminent threat.",
+      "source_url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+     },
+     {
+      "fact": "The US and Cuba have been adversaries since 1959; their history includes the 1961 Bay of Pigs invasion and the 1962 missile crisis.",
+      "source_url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+     },
+     {
+      "fact": "Before the strike the US had tightened sanctions and intercepted fuel shipments to Cuba, which has faced power outages and medical shortages.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "The UN's senior official in Cuba, Pablo Ruiz Hiebra, said this could be Cuba's most difficult year in recent history: 76 per cent of essential medicines are unavailable and more than 2.3 million people have had water cuts lasting over two weeks.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169081"
+     },
+     {
+      "fact": "The UN has helped 1.7 million people in Cuba, and needs are expected to keep rising.",
+      "source_url": "https://news.un.org/en/story/2026/12/1169081"
+     },
+     {
+      "fact": "In the days before the strike the US moved at least 22 tanker aircraft to bases in Florida, about 145 km (90 miles) from Cuba.",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     },
+     {
+      "fact": "Lawmakers from both parties had said over the weekend that action in Cuba would be unconstitutional without Congress.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "fact": "Republican Senator Mike Lee said he wants a briefing on the strikes' necessity and duration and asked why no authorisation for the use of military force or declaration of war was sought.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "guided bombs dropped (Trump)",
+      "value": 32,
+      "unit": "bombs",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "label": "people injured (Cuba)",
+      "value": 1,
+      "unit": "person",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+     },
+     {
+      "label": "people with long water cuts",
+      "value": 2.3,
+      "unit": "million",
+      "source_url": "https://news.un.org/en/story/2026/12/1169081"
+     },
+     {
+      "label": "essential medicines unavailable",
+      "value": 76,
+      "unit": "%",
+      "source_url": "https://news.un.org/en/story/2026/12/1169081"
+     },
+     {
+      "label": "Florida bases to Cuba",
+      "value": 145,
+      "unit": "km",
+      "source_url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+     }
+    ],
+    "geography": "Havana, Cuba's capital, on the north coast; the Port of Havana. Cuba is about 145 km from Florida across the Florida Straits.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Why the United States attacked Cuba after months of pressure",
+      "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Cuba to cut diplomatic ties with US following military strike",
+      "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "International condemnation of Trump's attack on Cuba grows as EU stays silent",
+      "url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "UN News",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/en/story/2026/12/1169081",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "France 24",
+      "title": "Live: Trump says US military objective 'has been accomplished'",
+      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "US jets strike a military site in Havana; Cuba cuts diplomatic ties with the US",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "serbia-saicic",
+    "headline": "Student-backed chemistry professor Radomir Saicic wins Serbia's presidency",
+    "what_happened": "Radomir Saicic, 65, a chemistry professor backed by Serbia's student movement, won the presidential election with 84.75% of the vote, according to preliminary results. Turnout was about a third of voters.",
+    "why_it_matters": "It completes a big change in Serbian politics, where Aleksandar Vucic dominated for 14 years before the student movement's win in October.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Radomir Saicic, the candidate of Serbia's student movement, won with 84.75% of the vote, according to the Republic Electoral Commission, with 98.5% of polling stations counted.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Ivica Dacic, the outgoing interior minister, got 8.5% and businessman Bogoljub Karic got 4.19%.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Saicic is 65, a chemistry professor and a political newcomer.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "The independent watchdog CRTA put turnout at 33.2%, less than half the nearly 70% in October's election and below the 58% of the 2022 presidential election.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "A CRTA analyst said low turnout reflected the holiday season, an opposition boycott, the small field and the expected winner.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Aleksandar Vucic dominated Serbian politics for 14 years. He cut short his presidential term to run for prime minister and was heavily defeated by the Student List in October.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Vucic's Serbian Progressive Party did not field or endorse a candidate.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Saicic said he would give the same attention to everyone, whether or not they voted for him.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "European Commission President von der Leyen said Serbians had 'confirmed the Student List's strong mandate.'",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "The campaign was overshadowed by a 12 December blast at an arms factory in Baric that killed at least 20 people and injured nearly 1,800. Some Western media reports suggest Russia's GRU may be behind it; Moscow denies this.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "Saicic said all aspects of the blast 'must be illuminated, which includes determining responsibility'.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "fact": "EU enlargement commissioner Marta Kos said she looked forward to working together to uphold European values.",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Saicic vote share",
+      "value": 84.75,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "label": "Dacic vote share",
+      "value": 8.5,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "label": "Karic vote share",
+      "value": 4.19,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "label": "turnout",
+      "value": 33.2,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     },
+     {
+      "label": "October turnout",
+      "value": 70,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+     }
+    ],
+    "geography": "Serbia, in south-east Europe (the Balkans); capital Belgrade.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "peru-power-emergency",
+    "headline": "Peru declares an electricity emergency until May over El Nino heat",
+    "what_happened": "Peru declared a nationwide electricity emergency from 1 January to 31 May 2027 because El Nino heat could push up power use and stress the grid.",
+    "why_it_matters": "It shows how a warm ocean pattern can reach into homes through the power supply.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Peru published a decree on 28 December 2026 declaring an electricity emergency for the whole country between 1 January and 31 May 2027.",
+      "source_url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks"
+     },
+     {
+      "fact": "The government says El Nino affects power networks and wants to get ahead of supply problems from higher use and heat stressing equipment.",
+      "source_url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks"
+     },
+     {
+      "fact": "Regions where top temperatures beat the same month's average from the previous year by more than 2 degrees C get special conditions.",
+      "source_url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks"
+     },
+     {
+      "fact": "The Ministry of Energy and Mines will run campaigns asking people to use non-essential appliances at times of lower demand.",
+      "source_url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "temperature trigger",
+      "value": 2,
+      "unit": "degrees C",
+      "source_url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks"
+     }
+    ],
+    "geography": "Peru, on the Pacific coast of South America.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Peru declares nationwide electricity emergency until May 2027 over El Nino risks",
+      "url": "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "greaves-darts",
+    "headline": "Beau Greaves becomes the first woman to reach the World Darts Championship's fourth round",
+    "what_happened": "England's Beau Greaves, 22, beat Jack Drayton 4-2 at Alexandra Palace in London to become the first woman to reach the fourth round of the World Darts Championship. She next plays former world champion Rob Cross.",
+    "why_it_matters": "Men and women play in the same event, and she has gone further than any woman before.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Beau Greaves, 22, beat Jack Drayton 4-2, coming back from 2-1 down.",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     },
+     {
+      "fact": "She became the first woman to reach the fourth round of the World Darts Championship.",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     },
+     {
+      "fact": "She next faces former world champion Rob Cross in the last 16.",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     },
+     {
+      "fact": "She hit 10 maximums (180s) and averaged 98.97.",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     },
+     {
+      "fact": "She called making history 'mind-blowing' and said 'I'm honestly speechless.'",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "maximums hit",
+      "value": 10,
+      "unit": "",
+      "source_url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+     }
+    ],
+    "geography": "Alexandra Palace, London, England.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Sky Sports",
+      "title": "World Darts Championship: Beau Greaves continues 'mind-blowing' run",
+      "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "chip-export-law",
+    "headline": "Trump lets a law limiting AI chip sales to China pass without his signature",
+    "what_happened": "Trump said he would not sign the Export Controls Modernization Act, which tightens sales of advanced AI chips to China, but would let it become law. Congress passed it with no votes against; it is expected to become law in early January.",
+    "why_it_matters": "Chips power phones, computers and AI; the law raises fines and requires ways to track where chips go, and China has threatened to retaliate.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Export Controls Modernization Act of 2026 tightens the export of certain US technology, including AI chips.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "It requires certain products to carry a 'chip security mechanism' that lets the US government check whether they have been illegally sent to 'destinations of concern'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "It raises certain fines for export violations from $300,000 to $1.2m, about four times as much.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "The Senate passed it on 20 December by unanimous consent, with no senator objecting; the House passed it the next day, 331 to zero.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "Trump said he would 'allow this misguided Legislation to move forward, but will not sign it.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "Trump said the bill was 'not necessary' and 'does serious damage to our relationship with China.'",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     },
+     {
+      "fact": "On Christmas Eve Trump had said he would read the bill 'very carefully' and sign it; Sunday's statement was a reversal.",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     },
+     {
+      "fact": "The president has 10 days, not counting Sundays, to sign or veto a bill; if he does neither while Congress is in session, it becomes law automatically.",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     },
+     {
+      "fact": "The law is expected to take effect in early January.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "China's Foreign Ministry spokesperson Guo Jiakun urged the US 'to stop politicising and weaponising economic, trade and technological issues' and warned China would retaliate.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "fact": "Trump said the bill would hurt US farmers because China would retaliate, and that a planned Chinese farm-goods purchase was now 'DEAD'.",
+      "source_url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     },
+     {
+      "fact": "Chip stocks fell on Monday, with Nvidia down nearly 3%.",
+      "source_url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "old maximum fine",
+      "value": 300000,
+      "unit": "$",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "label": "new maximum fine",
+      "value": 1200000,
+      "unit": "$",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "label": "House vote in favour",
+      "value": 331,
+      "unit": "votes",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     },
+     {
+      "label": "House votes against",
+      "value": 0,
+      "unit": "votes",
+      "source_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+     }
+    ],
+    "geography": "Washington DC, United States; China.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Trump says he won't sign chip export control bill, but will allow it to move forward",
+      "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+      "published": "2026-12-27",
+      "primary": true
+     },
+     {
+      "outlet": "CNBC",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Trump lets a law limiting AI chip sales to China pass without his signature",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "wall-street-cuba",
+    "headline": "Wall Street slips and the dollar rises after US strikes on Cuba",
+    "what_happened": "US stock prices on Wall Street slipped and the dollar rose after the US strikes on Cuba.",
+    "why_it_matters": "",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "US stock prices on Wall Street slipped and the dollar rose after the US strikes on Cuba.",
+      "source_url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+     }
+    ],
+    "numbers": [],
+    "geography": "United States",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Wall Street slips and dollar rises after US strikes on Cuba",
+      "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+      "published": "2026-12-28",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "trump-fed",
+    "headline": "Trump calls the Federal Reserve the 'biggest' enemy of the US as he demands rate cuts",
+    "what_happened": "Trump called the Federal Reserve, America's central bank, the 'biggest' enemy of the US, ahead of China and Russia, as he demanded interest rate cuts.",
+    "why_it_matters": "",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Trump called the Federal Reserve, America's central bank, the 'biggest' enemy of the US, ahead of China and Russia, as he demanded interest rate cuts.",
+      "source_url": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
+     }
+    ],
+    "numbers": [],
+    "geography": "United States",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+      "url": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
+      "published": "2026-12-28",
+      "primary": false
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "hasina-border",
+    "headline": "Sheikh Hasina tries to return to Bangladesh from India but is stopped at the border",
+    "what_happened": "Bangladesh's ousted prime minister Sheikh Hasina, who lives in India, went to the Petrapole border post in West Bengal on Monday but could not enter Bangladesh; she said the gates on the Bangladesh side at Benapole were locked. She returned to the Indian side and said she would try again.",
+    "why_it_matters": "India is caught in the middle: it hosts Hasina, while Bangladesh says she must come back through the legal process under its extradition treaty with India. Trade at a busy border crossing was halted.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Sheikh Hasina arrived at the Petrapole immigration centre on the West Bengal-Bangladesh border on Monday morning, 28 December, and could not enter Bangladesh.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+     },
+     {
+      "fact": "Bangladesh authorities locked the Benapole border gates; Hasina said her delegation received no communication.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+     },
+     {
+      "fact": "Hasina said: 'I will try my best to return; I want to go back home.' She asked international organisations to help her return.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+     },
+     {
+      "fact": "Indian security officials were with her at the border.",
+      "source_url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+     },
+     {
+      "fact": "She said she was not allowed to enter her country and would try again.",
+      "source_url": "https://www.tribuneindia.com/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border"
+     },
+     {
+      "fact": "She returned to the Petrapole land port in West Bengal after being unable to cross at Benapole.",
+      "source_url": "https://business-standard.com/amp/world-news/bangladesh-on-edge-as-hasina-s-return-bid-fails-bnp-activists-stage-sit-in-126122800450_1.html"
+     },
+     {
+      "fact": "Dhaka's position is that if Hasina and other accused whose trials have concluded are to return, they must come through the legal process under the extradition treaty with India.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+     },
+     {
+      "fact": "Hasina was sentenced to death in absentia over the 2024 crackdown on protesters, which she denies.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+     },
+     {
+      "fact": "Cross-border trade at Petrapole was halted as Bangladeshi agents refused goods ahead of her planned return.",
+      "source_url": "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return"
+     }
+    ],
+    "numbers": [],
+    "geography": "Petrapole (India, West Bengal) and Benapole (Bangladesh), a land border crossing.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Week",
+      "title": "'I will try again': Sheikh Hasina says she was denied entry into her home country",
+      "url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "Not allowed to enter my country, will try again, says Bangladesh ex-PM Sheikh Hasina",
+      "url": "https://www.tribuneindia.com/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Bangladesh on edge as Hasina's return bid fails",
+      "url": "https://business-standard.com/amp/world-news/bangladesh-on-edge-as-hasina-s-return-bid-fails-bnp-activists-stage-sit-in-126122800450_1.html",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+      "published": "2026-12-27",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "India-Bangladesh trade halted at Petrapole border",
+      "url": "https://www.tribuneindia.com/news/india/trade-at-petrapole-border-closed-as-bangladesh-agents-refuse-goods-amid-hasinas-planned-return",
+      "published": "2026-12-27",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Sheikh Hasina tries to return to Bangladesh from India but is stopped at the border",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html",
+      "https://www.tribuneindia.com/hasinareturn/sheikh-hasinas-return-to-bangladesh-live-updates-arrives-in-kolkata-heads-to-border"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "india-iip",
+    "headline": "India's factory output grows 2.8% in November, slowing from 13.2% in October",
+    "what_happened": "India's Index of Industrial Production, which measures how much its factories, mines and power plants produce, grew 2.8% in November 2026 compared with a year earlier, down from 13.2% in October. The government partly blamed the festival calendar, which cut working days.",
+    "why_it_matters": "It is one of the main ways India tracks whether its factories are busy, which affects jobs.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Index of Industrial Production grew 2.8% in November 2026 compared with November 2025.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "Growth in October 2026 was 13.2% (quick estimate), so growth slowed sharply.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "The Ministry of Statistics partly blamed a shift in the festive calendar, which reduced the number of working days in November.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "Electricity and gas supply grew 9.8%; manufacturing grew 2.8%; mining and quarrying shrank 4.7%.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "In manufacturing, motor vehicles grew 8.8% and electrical equipment 15.3%.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "Consumer durables, such as household goods that last, fell 0.9%.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "fact": "The figures are quick estimates and will be revised; the December figure comes on 28 January 2027.",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "November growth",
+      "value": 2.8,
+      "unit": "%",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "label": "October growth",
+      "value": 13.2,
+      "unit": "%",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "label": "electricity growth",
+      "value": 9.8,
+      "unit": "%",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     },
+     {
+      "label": "mining change",
+      "value": -4.7,
+      "unit": "%",
+      "source_url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+     }
+    ],
+    "geography": "India.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "India's index of industrial production grows 2.8% YoY in November 2026",
+      "url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "jk-snow",
+    "headline": "Snow and rain kill at least 11 in Jammu and Kashmir as roads stay shut",
+    "what_happened": "Snow and rain hit Jammu and Kashmir for a third straight day, killing at least 11 people with seven missing; the Jammu-Srinagar highway stayed shut.",
+    "why_it_matters": "Cut-off roads and cancelled flights leave Kashmir's families short of travel links in deep winter.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "At least 11 people were killed and seven are missing as snow and rain hit Jammu and Kashmir for a third straight day.",
+      "source_url": "https://www.business-standard.com/india-news/heavy-snow-rain-batter-north-india-11-killed-in-jammu-and-kashmir-126122800196_1.html"
+     },
+     {
+      "fact": "The Jammu-Srinagar highway and dozens of other roads were closed for a third day because of snow and landslides.",
+      "source_url": "https://www.business-standard.com/india-news/heavy-snow-rain-batter-north-india-11-killed-in-jammu-and-kashmir-126122800196_1.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people killed",
+      "value": 11,
+      "unit": "",
+      "source_url": "https://www.business-standard.com/india-news/heavy-snow-rain-batter-north-india-11-killed-in-jammu-and-kashmir-126122800196_1.html"
+     }
+    ],
+    "geography": "Jammu and Kashmir, northern India.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Business Standard",
+      "title": "Heavy snow, rain batter north India; 11 killed in Jammu and Kashmir",
+      "url": "https://www.business-standard.com/india-news/heavy-snow-rain-batter-north-india-11-killed-in-jammu-and-kashmir-126122800196_1.html",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}

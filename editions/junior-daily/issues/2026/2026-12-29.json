@@ -1,0 +1,218 @@
+{
+ "edition": "junior-daily",
+ "date": "2026-12-29",
+ "volume": 1,
+ "issue": 43,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "US Jets Hit a Shipyard in Havana, Cuba's Capital",
+   "deck": "Cuba says one person was hurt, and it has cut ties with the US.",
+   "body": [
+    "Havana is the capital of Cuba, an island country about 145 km south of the US state of Florida. Early on Monday, US fighter jets struck a military site and shipyard in the city's port. A shipyard is a place where boats are built and repaired.",
+    "US President Donald Trump said the site was being used to build attack drones, which are aircraft with no pilot on board. Cuba's president, Miguel Díaz-Canel, said Cuba has no weapons for attacking the US. He said one person was hurt.",
+    "After the strike, Cuba's foreign minister, Bruno Rodríguez, said Cuba was cutting its official ties with the US. That means the two countries stop talking through embassies, and US diplomats will be told to leave Havana.",
+    "Leaders far from Cuba spoke up too. António Guterres, who leads the United Nations, said the attack broke international law and asked both sides to talk. Two US officials said no more strikes were planned."
+   ],
+   "map": {
+    "title": "Havana and its neighbour",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Florida is about 145 km from Cuba.",
+    "caption": "Havana is on Cuba's north coast, facing the US state of Florida.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "When a country attacks its neighbour, leaders around the world worry that the fighting could grow.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Why the United States attacked Cuba after months of pressure",
+     "url": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "url": "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  SERBIA",
+   "headline": "Serbia's New President Wins, but Few Go to Vote",
+   "deck": "A chemistry professor won easily, but only one in three voters took part.",
+   "body": [
+    "Serbia is a country in south-east Europe. On Sunday its people chose a new president, and a 65-year-old chemistry professor named Radomir Saicic won easily, with 84.75% of the vote. He was backed by a movement led by students.",
+    "Fewer people voted this time, though. An election watchdog says turnout, the share of voters who took part, was 33.2%. In another election in October, nearly 70% voted."
+   ],
+   "chart": {
+    "title": "How many Serbians voted?",
+    "subtitle": "Share of voters who took part (%)",
+    "labels": [
+     "October",
+     "Sunday"
+    ],
+    "values": [
+     70,
+     33.2
+    ],
+    "max": 100,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "October's figure was nearly 70%; Sunday's was 33.2%, an estimate from an election watchdog."
+   },
+   "why": "Saicic said he will work for everyone, whether they voted for him or not.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Peru: The country declared a power emergency until May, as El Niño heat could strain its electricity.",
+    "United States: President Trump said he will not sign a new law limiting sales of computer chips to China, but he will let it pass."
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the UN holds an emergency meeting about Cuba.",
+    "How the US and Cuba talk now that ties are cut."
+   ]
+  }
+ },
+ "sources": [
+  "https://aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+  "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+  "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+  "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+  "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks",
+  "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+  "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "What is Havana?",
+    "options": [
+     "A river in Florida",
+     "The capital of Cuba",
+     "An island near Peru"
+    ],
+    "answer": 1,
+    "why": "Havana is the capital of Cuba.",
+    "story": "lead"
+   },
+   {
+    "q": "What is a shipyard?",
+    "options": [
+     "A place where boats are built and repaired",
+     "A beach for swimming",
+     "A kind of plane"
+    ],
+    "answer": 0,
+    "why": "The paper says a shipyard is where boats are built and repaired.",
+    "story": "lead"
+   },
+   {
+    "q": "What was Radomir Saicic's job before he won?",
+    "options": [
+     "Football coach",
+     "Doctor",
+     "Chemistry professor"
+    ],
+    "answer": 2,
+    "why": "He is a 65-year-old chemistry professor.",
+    "story": "world"
+   },
+   {
+    "q": "Who backed Saicic in Serbia's election?",
+    "options": [
+     "A movement led by students",
+     "A football club",
+     "A group of farmers"
+    ],
+    "answer": 0,
+    "why": "He was backed by a movement led by students.",
+    "story": "world"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "Cuba says one person was hurt in the strike.",
+    "true": true,
+    "why": "Cuba's president said one person was hurt.",
+    "story": "lead"
+   },
+   {
+    "claim": "Saicic won with about half of the vote.",
+    "true": false,
+    "why": "He won with 84.75% of the vote.",
+    "story": "world"
+   },
+   {
+    "claim": "Cuba has cut its official ties with the US.",
+    "true": true,
+    "why": "Cuba's foreign minister said Cuba was cutting its official ties.",
+    "story": "lead"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Havana",
+    "lat": 23.13,
+    "lon": -82.38,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Serbia",
+    "lat": 44.0,
+    "lon": 20.9,
+    "countries": [
+     "Serbia"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "About how far is Cuba from the US state of Florida?",
+    "answer": 145,
+    "prefix": "",
+    "unit": "km",
+    "min": 0,
+    "max": 600,
+    "why": "Cuba is about 145 km south of Florida."
+   },
+   {
+    "story": "world",
+    "q": "What share of the vote did Serbia's new president win?",
+    "answer": 84.75,
+    "prefix": "",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "why": "Saicic won with 84.75% of the vote."
+   }
+  ]
+ }
+}
