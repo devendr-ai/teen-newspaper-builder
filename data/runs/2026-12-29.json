@@ -1,0 +1,10 @@
+{"date": "2026-12-29", "by": "claude-code",
+ "enrichment": {"enabled": true, "selected": 3, "stories": [
+  {"headline": "US jets strike a military site in Havana; Cuba cuts diplomatic ties with the US", "status": "no_new_details", "source_urls": ["https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks", "https://www.cbsnews.com/news/cuba-us-military-strikes/"]},
+  {"headline": "Sheikh Hasina tries to return to Bangladesh from India but is stopped at the border", "status": "no_new_details", "source_urls": ["https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"]},
+  {"headline": "Trump lets a law limiting AI chip sales to China pass without his signature", "status": "no_new_details", "source_urls": ["https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china", "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"]}],
+  "note": "Primary pages were already read in full during desk research; their details are in key_facts."},
+ "editions": {
+  "breakfast-table": {"status": "passed", "reason": "", "poster": null},
+  "junior-daily": {"status": "passed", "reason": "", "poster": null},
+  "young-global-citizen": {"status": "passed", "reason": "", "poster": null}}}
