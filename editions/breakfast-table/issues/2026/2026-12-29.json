@@ -1,0 +1,456 @@
+{
+ "edition": "breakfast-table",
+ "date": "2026-12-29",
+ "volume": 1,
+ "issue": 39,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "After a Strike on Havana, Families Worry",
+   "deck": "Americans in Cuba were told to stay indoors, and world leaders asked for calm.",
+   "body": [
+    "Early on Monday, US fighter jets bombed a military site and shipyard in Havana, Cuba's capital. President Trump said Cuba was building attack drones there. Cuba's president said it has no weapons for attacking the US, and that one person was hurt.",
+    "The US Embassy told all Americans in Cuba to shelter in place, which means staying indoors until it is safe to move. It said things could change quickly.",
+    "Cuban families were already struggling: the UN says 76 per cent of important medicines are missing, and more than 2.3 million people have had water cuts lasting over two weeks.",
+    "Cuba then cut official ties with the US. Many leaders, from the UN chief to Canada's prime minister, asked both sides to calm down and talk. Some US lawmakers said Congress should have been asked first. Two US officials said no more strikes were planned."
+   ],
+   "map": {
+    "title": "Cuba and the United States",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Havana is about 145 km from Florida.",
+    "caption": "Cuba is an island just south of the US state of Florida.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "Fighting between close neighbours touches ordinary families first, which is why so many leaders want talks instead.",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "outlet": "UN News",
+     "title": "US military attack on Cuba violates international law says UN chief",
+     "url": "https://news.un.org/en/story/2026/12/1169081"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  SERBIA",
+   "headline": "A Professor Backed by Students Becomes Serbia's President",
+   "deck": "Radomir Saicic won easily, though only about a third of voters took part.",
+   "body": [
+    "Serbia, a country in south-east Europe, picked a new president on Sunday. The winner is Radomir Saicic, a 65-year-old chemistry professor and a newcomer to politics. He was the candidate of a movement led by students.",
+    "He won by a huge amount. Early results gave him 84.75% of the vote. Ivica Dacic, a government minister, got 8.5%, and businessman Bogoljub Karic got 4.19%. The party of the long-time leader, Aleksandar Vucic, did not put forward anyone.",
+    "Not many people voted, though. An election watchdog said turnout was 33.2%, far below the nearly 70% who voted in October. One expert said the holidays were part of the reason. After winning, Saicic said he would give the same care to everyone, whether they voted for him or not."
+   ],
+   "chart": {
+    "title": "Serbia's vote for president",
+    "subtitle": "Share of the vote, early results (%)",
+    "labels": [
+     "Saicic",
+     "Dacic",
+     "Karic"
+    ],
+    "values": [
+     84.75,
+     8.5,
+     4.19
+    ],
+    "max": 100,
+    "value_prefix": "",
+    "highlight_after": 0,
+    "caption": "Early official results, with 98.5% of polling stations counted."
+   },
+   "connect": "History: For 14 years, Vucic was the most powerful politician in Serbia. In October, the student movement's party beat him in an election for prime minister.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  TECHNOLOGY",
+   "headline": "A New Law Will Keep Closer Watch on Where Computer Chips Go",
+   "deck": "President Trump won't sign it, but he will let it become law.",
+   "body": [
+    "Computer chips are the tiny brains inside phones, laptops and AI programs. Congress has passed a law to make it harder to send the most advanced AI chips to China without permission.",
+    "Under the law, some chips must carry a security tool that helps the US government check whether they were sent somewhere they should not go. Fines for breaking export rules would rise from $300,000 to $1.2 million.",
+    "Every member of Congress who voted backed it. President Trump said he will not sign it, because it hurts America's friendship with China, but he will not block it either. If a president does neither for 10 days, not counting Sundays, a bill becomes law by itself. China said it would hit back."
+   ],
+   "why": "Chips are in many things families use, so rules about who can buy them matter to the whole world.",
+   "also": [
+    "Stock prices on Wall Street slipped and the dollar rose after the US strikes on Cuba.",
+    "President Trump called the Federal Reserve, America's central bank, the country's 'biggest' enemy as he asked it to cut interest rates."
+   ],
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Trump says he won't sign chip export control bill, but will allow it to move forward",
+     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Trump says he will let export control bill become law without his signature",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Wall Street slips and dollar rises after US strikes on Cuba",
+     "url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+     "url": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de"
+    }
+   ]
+  },
+  "india": {
+   "kicker": "INDIA  •  ECONOMY",
+   "headline": "India's Factories Grew More Slowly in November",
+   "deck": "The festival calendar meant fewer working days, the government said.",
+   "body": [
+    "Every month, India measures how much its factories, mines and power plants make. This number is called the Index of Industrial Production. In November 2026 it was 2.8% higher than a year before.",
+    "That is still growth, but much slower than in October, when it grew 13.2%. The government said part of the reason was the festival calendar, which meant fewer working days in November.",
+    "Some things grew fast. Factories made 8.8% more motor vehicles and 15.3% more electrical equipment, while electricity supply grew 9.8%. Mining shrank 4.7%, and household goods that last a long time fell slightly.",
+    "These are early figures, and the government will check and update them. The number for December comes out on 28 January."
+   ],
+   "why": "Busy factories usually mean more jobs, so this monthly number helps families see how India's economy is doing.",
+   "sources": [
+    {
+     "outlet": "The Tribune",
+     "title": "India's index of industrial production grows 2.8% YoY in November 2026",
+     "url": "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Peru: The country declared an electricity emergency from January to May, as El Niño heat could push up power use.",
+    "Bangladesh: Former leader Sheikh Hasina went to the border from India to go home, but could not enter and said she would try again."
+   ]
+  },
+  "discussion": {
+   "title": "TALK ABOUT IT",
+   "body": [
+    "Why do you think so many countries asked the US and Cuba to talk?",
+    "What makes a person want to vote, or stay home, on election day?",
+    "Which things in our home have computer chips inside?"
+   ],
+   "sources": []
+  },
+  "sports": {
+   "title": "DARTS",
+   "body": "<b>Beau Greaves makes history!</b> The 22-year-old from England beat Jack Drayton 4-2 to become the first woman to reach the fourth round of the World Darts Championship. She hit 10 maximum scores of 180 and next faces former world champion Rob Cross.",
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "title": "World Darts Championship: Beau Greaves continues 'mind-blowing' run",
+     "url": "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace"
+    }
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the United Nations meets to talk about the strike on Cuba.",
+    "When the new chip law takes effect in early January."
+   ]
+  },
+  "quote": {
+   "text": "Calm words can travel further than loud ones.",
+   "by": ""
+  }
+ },
+ "sources": [
+  "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+  "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+  "https://news.un.org/en/story/2026/12/1169081",
+  "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+  "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+  "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+  "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+  "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+  "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
+  "https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026",
+  "https://www.skysports.com/darts/news/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+  "https://www.euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-until-may-2027-over-el-nino-risks",
+  "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "Which city in Cuba did US jets strike?",
+    "options": [
+     "Havana",
+     "Miami",
+     "Belgrade"
+    ],
+    "answer": 0,
+    "why": "US jets bombed a military site and shipyard in Havana, Cuba's capital.",
+    "story": "lead"
+   },
+   {
+    "q": "What share of the vote did Radomir Saicic win in early results?",
+    "options": [
+     "8.5%",
+     "84.75%",
+     "33.2%"
+    ],
+    "answer": 1,
+    "why": "Early results gave him 84.75% of the vote.",
+    "story": "world"
+   },
+   {
+    "q": "How much will the biggest export fines rise to under the new chip law?",
+    "options": [
+     "$300,000",
+     "$12,000",
+     "$1.2 million"
+    ],
+    "answer": 2,
+    "why": "Fines would rise from $300,000 to $1.2 million.",
+    "story": "us"
+   },
+   {
+    "q": "How much did India's factory output grow in November?",
+    "options": [
+     "2.8%",
+     "13.2%",
+     "50%"
+    ],
+    "answer": 0,
+    "why": "It was 2.8% higher than a year before.",
+    "story": "india"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "The US Embassy told Americans in Cuba to stay indoors.",
+    "true": true,
+    "why": "It told them to shelter in place until it is safe to move.",
+    "story": "lead"
+   },
+   {
+    "claim": "Saicic was a football coach before he ran for president.",
+    "true": false,
+    "why": "He is a chemistry professor.",
+    "story": "world"
+   },
+   {
+    "claim": "India's factories made 8.8% more motor vehicles in November.",
+    "true": true,
+    "why": "The paper says motor vehicles grew 8.8%.",
+    "story": "india"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Havana",
+    "lat": 23.13,
+    "lon": -82.38,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Serbia",
+    "lat": 44.0,
+    "lon": 20.9,
+    "countries": [
+     "Serbia"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "How many people in Cuba have had water cuts lasting over two weeks?",
+    "answer": 2.3,
+    "prefix": "",
+    "unit": "million",
+    "min": 0,
+    "max": 10,
+    "why": "The UN says more than 2.3 million people have had long water cuts."
+   },
+   {
+    "story": "world",
+    "q": "What was turnout in Serbia's election, as a percentage?",
+    "answer": 33.2,
+    "prefix": "",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "why": "An election watchdog said turnout was 33.2%."
+   }
+  ],
+  "brief": {
+   "format": 2,
+   "lines": [
+    {
+     "who": "maya",
+     "text": "Good morning! This is The Breakfast Table for Tuesday, 29 December 2026. Today we look at Cuba after a US strike, a new president in Serbia, and a law about computer chips.",
+     "section": "welcome"
+    },
+    {
+     "who": "maya",
+     "text": "Let's start in Cuba, the island just south of Florida. Early on Monday, American fighter jets bombed a military site and shipyard in Havana, Cuba's capital.",
+     "section": "story",
+     "story": "lead",
+     "chapter": "Worry in Cuba"
+    },
+    {
+     "who": "sam",
+     "text": "Why did the US do that?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "President Trump said Cuba was building attack drones there. Cuba's president says his country has no weapons for attacking the US, and that one person was hurt.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "What does it mean for families?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "The US Embassy told all Americans in Cuba to shelter in place. That means staying indoors where they are until it is safe to move. And Cuban families were already struggling: the UN says 76 per cent of important medicines are missing, and more than 2.3 million people have had water cuts lasting over two weeks.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "So what happens now?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Cuba said it was cutting official ties with the US. Many leaders, from the UN chief to Canada's prime minister, asked both sides to calm down and talk. Two US officials said no more strikes were planned.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "Now to Europe. Serbia picked a new president on Sunday. Who won?",
+     "section": "story",
+     "story": "world",
+     "chapter": "Serbia's new leader"
+    },
+    {
+     "who": "maya",
+     "text": "Radomir Saicic, a 65-year-old chemistry professor and a newcomer to politics. He was the candidate of a movement led by students, and early results gave him 84.75% of the vote.",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "sam",
+     "text": "That's a lot of votes. Did most people vote?",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "maya",
+     "text": "No. An election watchdog said turnout, the share of voters who took part, was 33.2%. In October nearly 70% voted. One expert said the holidays were part of the reason. Saicic said he would give the same care to everyone, whether they voted for him or not.",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "sam",
+     "text": "Last story. What's this about computer chips?",
+     "section": "story",
+     "story": "us",
+     "chapter": "A law about chips"
+    },
+    {
+     "who": "maya",
+     "text": "Chips are the tiny brains inside phones, laptops and AI programs. Congress passed a law to make it harder to send the most advanced AI chips to China without permission.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "How would anyone know where a chip goes?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Some chips must carry a security tool that helps the US government check whether they were sent somewhere they should not go. Fines for breaking the rules would rise from $300,000 to $1.2 million.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "Did the president sign it?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "He said he will not sign it, because it hurts America's friendship with China, but he will not block it either. If a president does neither for 10 days, not counting Sundays, a bill becomes law by itself.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "Which city in Cuba did US jets strike?",
+     "section": "quiz_question",
+     "quiz": 0
+    },
+    {
+     "who": "maya",
+     "text": "Havana US jets bombed a military site and shipyard in Havana, Cuba's capital.",
+     "section": "quiz_answer",
+     "quiz": 0
+    },
+    {
+     "who": "sam",
+     "text": "How much will the biggest export fines rise to under the new chip law?",
+     "section": "quiz_question",
+     "quiz": 2
+    },
+    {
+     "who": "maya",
+     "text": "$1.2 million Fines would rise from $300,000 to $1.2 million.",
+     "section": "quiz_answer",
+     "quiz": 2
+    },
+    {
+     "who": "maya",
+     "text": "Why do you think so many countries asked the US and Cuba to talk?",
+     "section": "discussion"
+    },
+    {
+     "who": "sam",
+     "text": "That's all for today. Have a lovely breakfast, and see you tomorrow!",
+     "section": "close"
+    }
+   ]
+  }
+ }
+}
