@@ -1,0 +1,198 @@
+{
+ "edition": "junior-daily",
+ "date": "2026-12-30",
+ "volume": 1,
+ "issue": 44,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "At the UN, Countries Argue Over the US Strike on Cuba",
+   "deck": "The UN chief said the attack broke international law. The US said it was protecting its home.",
+   "body": [
+    "On Monday, US jets bombed a navy shipyard in Havana, the capital of Cuba, an island about 145 km south of Florida. President Trump said the site held drones meant for use against the US. One person was hurt.",
+    "On Tuesday, the fight moved to New York, where the UN Security Council meets. It is the part of the United Nations whose job is keeping the world safe. Cuba asked for the emergency meeting.",
+    "The UN chief, Antonio Guterres, said the attack broke international law, the rules countries agree to follow. The US ambassador, Mike Waltz, said Trump acted to stop a growing threat near Florida.",
+    "Cuba's ambassador, Ernesto Soberon Guzman, called the US claims false. He said Cuba has no weapons for attacking the US. China asked the US to stop at once."
+   ],
+   "map": {
+    "title": "Cuba and the United States",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Havana is about 145 km south of Florida.",
+    "caption": "The strike was in Havana. The UN talks were far north, in New York.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "When one country attacks another, the UN is where the world tries to talk it through instead of fighting more.",
+   "sources": [
+    {
+     "outlet": "France 24",
+     "title": "Live: Cuba's UN envoy says island has no offensive weapons to attack the US",
+     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+     "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  SPACE",
+   "headline": "Two Spacewalkers Fix the Space Station's Cooler",
+   "deck": "An American and a Canadian went outside three times.",
+   "body": [
+    "The International Space Station is a science lab that circles Earth, 370 to 460 km up. On 21 December, a pump broke in one of its two cooling systems, which keep the station at a safe temperature.",
+    "Anil Menon of NASA, the US space agency, and Joshua Kutryk of Canada went outside to fix it. A stuck clamp stopped their first try. On their third spacewalk, on Tuesday, Mission Control said the new pump was running."
+   ],
+   "chart": {
+    "title": "Who lives on the station",
+    "subtitle": "Astronauts on board, by country",
+    "labels": [
+     "US",
+     "Russia",
+     "Canada"
+    ],
+    "values": [
+     3,
+     3,
+     1
+    ],
+    "max": 4,
+    "value_prefix": "",
+    "highlight_after": 2,
+    "caption": "Seven astronauts are on the station: three Americans, three Russians and one Canadian."
+   },
+   "why": "People have lived on the station without a break since November 2000.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Two astronauts successfully replace International Space Station cooling pump",
+     "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Mongolia: An 11-year-old boy became the country's new Buddhist spiritual leader in Ulaanbaatar, the capital.",
+    "Greece: From 1 January, social media companies must close the accounts of children under 15 on apps such as Instagram and TikTok."
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether Russia and Ukraine keep their 48-hour New Year truce, which starts on Wednesday evening.",
+    "What changes when Democrats take control of the US Congress on 3 January."
+   ]
+  }
+ },
+ "sources": [],
+ "play": {
+  "quiz": [
+   {
+    "q": "Where does the UN Security Council meet?",
+    "options": [
+     "Havana",
+     "New York",
+     "Florida"
+    ],
+    "answer": 1,
+    "why": "The paper says the fight moved to New York, where the Security Council meets.",
+    "story": "lead"
+   },
+   {
+    "q": "Who called the US claims false at the meeting?",
+    "options": [
+     "China's ambassador",
+     "Cuba's ambassador",
+     "The UN chief"
+    ],
+    "answer": 1,
+    "why": "Cuba's ambassador, Ernesto Soberon Guzman, called the US claims false.",
+    "story": "lead"
+   },
+   {
+    "q": "What broke on the space station?",
+    "options": [
+     "A window",
+     "A solar panel",
+     "A pump in a cooling system"
+    ],
+    "answer": 2,
+    "why": "A pump stopped working on one of the station's two cooling systems.",
+    "story": "world"
+   },
+   {
+    "q": "How many spacewalks did it take to finish the repair?",
+    "options": [
+     "One",
+     "Two",
+     "Three"
+    ],
+    "answer": 2,
+    "why": "They finished the job on their third spacewalk, on Tuesday.",
+    "story": "world"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "Cuba is an island about 145 km south of Florida.",
+    "true": true,
+    "why": "The paper says Cuba is about 145 km south of Florida.",
+    "story": "lead"
+   },
+   {
+    "claim": "The spacewalkers fixed the pump on their first try.",
+    "true": false,
+    "why": "A stuck clamp stopped their first try; they finished on the third spacewalk.",
+    "story": "world"
+   },
+   {
+    "claim": "Cuba asked for the emergency UN meeting.",
+    "true": true,
+    "why": "The paper says Cuba asked for the emergency meeting.",
+    "story": "lead"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Havana",
+    "lat": 23.11,
+    "lon": -82.37,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "How far is Havana from Florida, in kilometres?",
+    "answer": 145,
+    "prefix": "",
+    "unit": "km",
+    "min": 20,
+    "max": 600,
+    "why": "Havana is about 145 km south of Florida."
+   },
+   {
+    "story": "world",
+    "q": "At its highest, how many kilometres above Earth does the space station fly?",
+    "answer": 460,
+    "prefix": "",
+    "unit": "km",
+    "min": 50,
+    "max": 1500,
+    "why": "The station circles Earth 370 to 460 km up."
+   }
+  ]
+ }
+}

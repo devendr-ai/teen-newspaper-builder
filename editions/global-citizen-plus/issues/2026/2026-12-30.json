@@ -1,0 +1,598 @@
+{
+ "edition": "global-citizen-plus",
+ "date": "2026-12-30",
+ "volume": 1,
+ "issue": 20,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "From the Bay of Pigs to the Security Council: The Fight Over Cuba",
+   "deck": "The first direct US attack on Cuba since 1961 has split the world's top peace body over what international law allows.",
+   "body": [
+    "On Monday, US jets struck a naval shipyard in Havana, about 145 km from Florida. Trump said 32 bombs hit a site that stored drones and torpedoes meant for use against the US; officials said one person was injured. Euronews called it the first direct military attack on Cuba since the failed, CIA-backed Bay of Pigs invasion of 1961. Cuba has since cut diplomatic ties with Washington.",
+    "On Tuesday the dispute reached the UN Security Council in New York, at a meeting Cuba requested with backing from Russia and China. Secretary-General Antonio Guterres called the strike a violation of international law.",
+    "US ambassador Mike Waltz replied that the US does not have to wait to be attacked: the case for striking first. Lawmakers briefed on the intelligence said they saw no sign of a planned attack, and Cuba denied having offensive weapons.",
+    "Russia's envoy reached back in history, attacking a revived Monroe Doctrine and saying Washington treats Latin America as its “own back yard.” Britain said it had seen no evidence that would justify the strike under international law. Trump called the operation a complete success and warned Cuba against hitting back."
+   ],
+   "map": {
+    "title": "NEIGHBOURS ACROSS THE STRAITS",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA: STRIKE ON HAVANA'S PORT",
+    "footnote": "Havana is about 145 km south of Florida.",
+    "caption": "Cuba lies just south of Florida. The strike hit a naval shipyard in Havana; the UN debate took place in New York.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "International law rests on settling disputes without force. When a powerful country strikes first, others must decide whether that rule still holds.",
+   "sources": [
+    {
+     "outlet": "France 24",
+     "title": "Live: Cuba's UN envoy says island has no offensive weapons to attack the US",
+     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+     "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  MONGOLIA",
+   "headline": "An 11-Year-Old Spiritual Leader, and an Old Quarrel With China",
+   "deck": "Mongolia enthroned a boy the Dalai Lama chose. Beijing says choosing such leaders is its business.",
+   "body": [
+    "In Ulaanbaatar, Mongolia's capital, an 11-year-old boy in golden and red robes was enthroned on Tuesday as the country's new Buddhist spiritual leader. Publicly named only as A. Altannar, he was recognised as the 10th reincarnation of the Jebtsundamba Khutuktu, known as the Bogd, who leads Tibetan Buddhism, Mongolia's main religion. The ceremony, at Gandantegchenling Monastery, was broadcast across the country. An 80-year-old woman told reporters she had travelled more than 400 km to watch.",
+    "The boy's background is unusual for a spiritual leader. He was born in the United States, has a twin brother, and his father teaches mathematics at the National University of Mongolia.",
+    "To see why one ceremony matters to a superpower, go back to 1951, when Communist forces occupied Tibet. After an uprising in 1959, the Dalai Lama fled to India, where Tibetans set up a government in exile.",
+    "That history explains today's rivalry. The Dalai Lama announced the 10th Bogd during a 2016 visit to Mongolia, and China objected and shut its border with Mongolia. He introduced the boy to the world in 2023 in Dharamsala, India.",
+    "China claims authority over Tibetan Buddhist affairs, including choosing leaders. In 1995 it picked its own Panchen Lama and rejected the Dalai Lama's choice. This week its foreign ministry urged Mongolians to “value China's position.” No Mongolian government official attended, likely to avoid angering Beijing."
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "HOW THE QUARREL GREW",
+    "caption": "Key moments behind Tuesday's ceremony, in the order the story gives them.",
+    "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+    "items": [
+     {
+      "label": "1951: Communist forces occupy Tibet",
+      "evidence": "go back to 1951, when Communist forces occupied Tibet"
+     },
+     {
+      "label": "1959: After an uprising, the Dalai Lama flees to India",
+      "evidence": "After an uprising in 1959, the Dalai Lama fled to India"
+     },
+     {
+      "label": "2016: The Dalai Lama names the 10th Bogd; China shuts its border",
+      "evidence": "The Dalai Lama announced the 10th Bogd during a 2016 visit to Mongolia, and China objected and shut its border with Mongolia."
+     },
+     {
+      "label": "2026: The boy is enthroned in Ulaanbaatar",
+      "evidence": "an 11-year-old boy in golden and red robes was enthroned on Tuesday"
+     }
+    ]
+   },
+   "connect": "Geography: Mongolia is landlocked between Russia and China, so keeping good relations with its giant southern neighbour shapes even a religious ceremony.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+     "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+    }
+   ]
+  },
+  "india": {
+   "kicker": "INDIA  •  BANGLADESH",
+   "headline": "A Failed Homecoming at the Border Tests India and Bangladesh",
+   "deck": "Sheikh Hasina tried to cross back from India. She was turned away within minutes, and Dhaka called in India's envoy.",
+   "body": [
+    "Sheikh Hasina ruled Bangladesh for 15 years until a student-led uprising toppled her in August 2024. She fled to India, and has lived there in exile ever since. Last year a Bangladeshi court sentenced her to death in absentia, meaning without her being present, for crimes against humanity over the killing of more than 1,400 people during the uprising, according to the UN.",
+    "On Monday the 79-year-old went to Petrapole, on the Indian side of the border, and tried to cross. Her attempt failed within minutes. Hours earlier, in Gopalganj district, about 90 km from the border, security forces opened fire on her supporters at a bridge over the Madhumati River, killing at least seven people. Nearly 30 people have died in violence since November in Bangladesh, a country of 170 million.",
+    "The episode puts India in an awkward spot. Bangladesh has repeatedly asked India to extradite Hasina, which means handing her over for trial under a treaty between the two countries, and India has not done so. India's foreign ministry said she wants to return of her own free will and that extradition involves careful legal processes. On Tuesday Dhaka summoned India's High Commissioner, its top diplomat there, to explain India's role.",
+    "Analysts disagree about what she wanted. One called the trip “a carefully orchestrated spectacle” to rally supporters; a former US diplomat said India “has taken a huge gamble” by letting her travel to the border. Hasina says no one can stop her returning and has pledged to try again next month, though her son told Reuters that is unlikely until Bangladesh's government changes. Local elections are due on 21 January."
+   ],
+   "illustration": {
+    "title": "PETRAPOLE CROSSING",
+    "subtitle": "28 December",
+    "motif": "border",
+    "caption": "Hasina reached Petrapole on the Indian side of the border, but her attempt to enter Bangladesh failed within minutes."
+   },
+   "why": "India and Bangladesh share a long border, trade and history. How India handles Hasina affects whether the two neighbours can trust each other.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "India says Bangladesh's ousted PM Hasina wants to return voluntarily",
+     "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  WEATHER",
+   "headline": "The Science of a Nor'easter, and the Damage It Left",
+   "deck": "A coastal storm strengthened fast, burying mountains in snow and cutting power to hundreds of thousands.",
+   "body": [
+    "A storm off the US East Coast grew rapidly stronger until, on Monday, it became a nor'easter, a coastal storm named for the north-east winds it drives onto land. It spread rain, snow and gusty winds from the mid-Atlantic states to New England.",
+    "What fell depended on where. Along the coast it was mostly rain: forecasters expected 2 to 4 inches from the mid-Atlantic to Maine, and more than 4 inches fell in parts of New Jersey. Inland, in the Appalachian mountains, it fell as wet, heavy snow. Parts of western Virginia and West Virginia got 18 to 20 inches, and drivers were stranded for hours on Interstates 81 and 77 near Roanoke.",
+    "The storm knocked down trees and power lines. At least three people died when trees fell, two of them in Rockbridge County, Virginia, as they tried to clear a road. On Monday night more than 240,000 customers in Virginia had no power, along with more than 150,000 in Massachusetts and about 84,000 in West Virginia.",
+    "New Jersey's governor declared an emergency in all 21 counties, warning that ground still soaked from a Christmas Eve storm made flooding the biggest danger. Virginia's governor declared an emergency too, and hundreds of flights in the region were cancelled on Sunday and Monday. The West Coast is wet as well: an atmospheric river, a long band of moist air, hit Northern California on Saturday, and CBS News says a strong El Nino favours an active Pacific storm track into the new year."
+   ],
+   "chart": {
+    "title": "HOMES AND BUSINESSES WITHOUT POWER",
+    "subtitle": "Customers without electricity, Monday night",
+    "labels": [
+     "Virginia",
+     "Mass.",
+     "W. Va."
+    ],
+    "values": [
+     240000,
+     150000,
+     84000
+    ],
+    "max": 260000,
+    "value_prefix": "",
+    "highlight_after": 0,
+    "caption": "Virginia and Massachusetts figures are 'more than' counts; West Virginia's is approximate (CBS News)."
+   },
+   "why": "Storms like this test how well power grids, roads and emergency services cope, which affects millions of families during the busiest travel week of the year.",
+   "analyst": "Why did the same storm bring rain to the coast but deep snow to the mountains? Why might wet, heavy snow cause more power cuts than light, dry snow? What would you need to know to compare this storm with last year's?",
+   "sources": [
+    {
+     "outlet": "NPR",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+    }
+   ]
+  },
+  "science_and_technology": {
+   "kicker": "SCIENCE & TECH  •  SPACE",
+   "headline": "Three Spacewalks to Fix the Space Station's Cooling",
+   "deck": "Two astronauts replaced a failed pump, restoring the backup that keeps the station safe.",
+   "body": [
+    "The International Space Station, which orbits 370 to 460 km above Earth, has two separate cooling systems that help keep temperatures on board under control. On 21 December, a pump on one of them shut down unexpectedly.",
+    "Engineers design spacecraft with redundancy, which means a spare system that can take over. Because the second cooling loop kept working, the station stayed stable. Ground teams switched off nonessential equipment to reduce the demand for cooling, keeping life support, key electrical systems and science freezers holding research samples running. NASA said the seven-person crew was safe.",
+    "Fixing the pump took NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk three trips outside. On Christmas Eve, after 6 hours 20 minutes, a stuck clamp on a cooling line stopped them. On 27 December, in a spacewalk of 6 hours 9 minutes, they removed the faulty pump and bolted on the replacement. It was Menon's 8th spacewalk and Kutryk's 5th.",
+    "On Tuesday, about three hours into the third spacewalk, Mission Control reported: “The pump is up and running.” NASA said restoring both loops gives the station “critical redundancy.” It was the 289th spacewalk to build, upgrade or repair the station, where people have lived without a break since November 2000.",
+    "The seven people now on board are three Americans, three Russians and one Canadian. The station will not last forever: it is scheduled to be pushed out of orbit and crash into an ocean around 2030."
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "HOW THE REPAIR UNFOLDED",
+    "caption": "From the pump failure to the restart, in the order NASA reported.",
+    "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+    "items": [
+     {
+      "label": "21 December: a pump on one of two cooling loops shuts down",
+      "evidence": "On 21 December, a pump on one of them shut down unexpectedly."
+     },
+     {
+      "label": "The second loop keeps working, so the station stays stable",
+      "evidence": "Because the second cooling loop kept working, the station stayed stable."
+     },
+     {
+      "label": "27 December: astronauts remove the faulty pump and fit a new one",
+      "evidence": "they removed the faulty pump and bolted on the replacement"
+     },
+     {
+      "label": "Third spacewalk: Mission Control says the pump is running",
+      "evidence": "The pump is up and running."
+     }
+    ]
+   },
+   "why": "The repair shows why engineers build backups into machines people depend on, from spacecraft to hospitals and power grids.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Two astronauts successfully replace International Space Station cooling pump",
+     "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+    }
+   ]
+  },
+  "economics": {
+   "kicker": "ECONOMY  •  INDIA",
+   "headline": "Fewer Bad Loans: Indian Banks Are at Their Healthiest in Decades",
+   "deck": "The share of loans that borrowers have stopped repaying has fallen to 1.5%, the RBI says.",
+   "body": [
+    "When a bank lends money, it expects to be paid back with interest. A loan on which the borrower has stopped making payments for a long time is called a non-performing asset, or NPA: in plain words, a bad loan. Too many bad loans can leave a bank short of money to lend.",
+    "A report by the Reserve Bank of India, the country's central bank, released on 28 December, says Indian banks are in strong shape. The share of their loans that had gone bad fell to 1.5% at the end of September 2026, a multi-decade low. It was 1.7% in March 2026 and 2.2% a year before that.",
+    "Another measure tells a similar story. The net NPA ratio, which counts bad loans after the money banks have already set aside to cover losses, slipped to 0.3% in September from 0.4% in March. The report said banks' profits and their capital, the cushion that absorbs losses, stayed healthy even though the gap between the interest they earn and pay had narrowed.",
+    "Banks also lent more. Loans and advances rose 15.4% in 2025-26. At the end of September, for every 100 rupees deposited, banks had lent out about 84, up from about 82 a year earlier. Banks' combined profit rose 7.8% to Rs 4.32 lakh crore, though that was slower growth than the 14.8% of the year before. State-owned banks earned more in total than private ones.",
+    "The RBI also flagged a pressure point: banks face competition from other places where people can put their savings, so attracting deposits remains a challenge."
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "SHARE OF BANK LOANS GONE BAD",
+    "caption": "Gross non-performing asset ratio of Indian banks, from the RBI's report (%).",
+    "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html",
+    "unit": "% of loans",
+    "items": [
+     {
+      "label": "March 2025",
+      "value": 2.2,
+      "evidence": "2.2% a year before that"
+     },
+     {
+      "label": "March 2026",
+      "value": 1.7,
+      "evidence": "It was 1.7% in March 2026"
+     },
+     {
+      "label": "September 2026",
+      "value": 1.5,
+      "evidence": "fell to 1.5% at the end of September 2026"
+     }
+    ]
+   },
+   "why": "Healthy banks can keep lending to families for homes, education and businesses, which helps the whole economy grow.",
+   "sources": [
+    {
+     "outlet": "ThePrint (PTI)",
+     "title": "Bank's gross NPAs declines to multi-decadal low of 1.5 pc at end-Sep 2026: RBI",
+     "url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "Banks' bad loan ratio hits multi-decadal low of 1.5% in September: RBI",
+     "url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+    },
+    {
+     "outlet": "The Tribune",
+     "title": "Banks' share of bad loans falls to 1.5% by September 2026: RBI",
+     "url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Greece: From 1 January, social media companies must find and switch off the accounts of children under 15 on Instagram, Facebook, TikTok, YouTube Shorts and Snapchat Spotlight, with age checked through a government app.",
+    "Ukraine: President Zelenskyy warned that Russia has prepared around 70 missiles for a strike before a US-brokered 48-hour New Year truce, the second of three holiday ceasefires.",
+    "Delhi: India's capital is on course for its cleanest December air in at least 11 years, with a monthly average AQI of 272 so far and no severe-air day this winter.",
+    "Paraguay: The Paraguay River rose to record levels, forcing evacuations, including the town of Alberdi, home to about 7,500 people, amid floods linked to El Nino."
+   ]
+  },
+  "vocab": {
+   "items": [
+    {
+     "word": "International law",
+     "def": "The rules countries agree to follow in dealing with each other, including limits on using force. Today: the UN chief said the US strike on Cuba violated international law."
+    },
+    {
+     "word": "Extradition",
+     "def": "Handing a person over to another country to face trial or punishment there. Today: Bangladesh wants India to extradite Sheikh Hasina."
+    },
+    {
+     "word": "Reincarnation",
+     "def": "The belief that a person's spirit is reborn in a new body. Today: Mongolia's new spiritual leader is seen as the 10th reincarnation of the Bogd."
+    },
+    {
+     "word": "Redundancy",
+     "def": "A backup system that can take over if the main one fails. Today: NASA said both cooling loops give the space station critical redundancy."
+    }
+   ]
+  },
+  "did_you_know": {
+   "text": "The Monroe Doctrine, which Russia's ambassador mentioned at the UN, dates from 1823, when US President James Monroe warned European powers not to set up new colonies in the Americas."
+  },
+  "explainer": {
+   "title": "What the Security Council can and can't do",
+   "body": [
+    "The UN Security Council is the part of the United Nations responsible for international peace and security. It has 15 members: five permanent ones (the United States, Russia, China, Britain and France) and ten elected for two-year terms. Its resolutions can be legally binding on every UN member.",
+    "To pass, a resolution needs at least nine votes in favour and no “no” vote from any of the five permanent members. That rule means the council rarely acts against one of its own permanent members: the US could block any resolution aimed at itself, just as Russia and China can.",
+    "The UN Charter bans countries from using force against each other, with two main exceptions: self-defence against an armed attack, and action the Security Council approves. The argument over Cuba is about whether striking a threat before it attacks counts as self-defence."
+   ],
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+    }
+   ]
+  },
+  "quiz": {
+   "title": "Five questions on this issue",
+   "body": [
+    "<b>1.</b> Which earlier event did reporters compare Monday's strike on Cuba to?",
+    "(a) The Bay of Pigs invasion  (b) The Moon landing  (c) The fall of the Berlin Wall",
+    "<b>2.</b> Where did Mongolia's new spiritual leader's enthronement take place?",
+    "(a) Dharamsala  (b) Ulaanbaatar  (c) Beijing",
+    "<b>3.</b> At which border crossing did Sheikh Hasina try to return to Bangladesh?",
+    "(a) Wagah  (b) Petrapole  (c) Benapole",
+    "<b>4.</b> How many spacewalks did it take to fix the space station's cooling pump?",
+    "(a) One  (b) Two  (c) Three",
+    "<b>5.</b> What share of Indian banks' loans had gone bad at the end of September 2026?",
+    "(a) 1.5%  (b) 2.2%  (c) 15.4%",
+    "<b>Answers:</b> 1-a: the failed CIA-backed invasion of 1961. 2-b: Gandantegchenling Monastery in Ulaanbaatar. 3-b: Petrapole, on the Indian side. 4-c: three, the last on Tuesday. 5-a: 1.5%, a multi-decade low."
+   ],
+   "sources": []
+  },
+  "discussion": {
+   "title": "DISCUSS",
+   "body": [
+    "The US says it does not have to wait to be attacked, while the UN chief says the strike on Cuba broke international law. When, if ever, should a country be allowed to strike first against a threat it believes is coming? Who should decide whether the evidence is good enough?",
+    "China says it has the right to choose Tibetan Buddhist leaders; the Dalai Lama chose Mongolia's new Bogd. Who should have the final say over a religion's leaders: its followers, its spiritual heads or a government?",
+    "The space station stayed safe because it had two cooling loops. What other systems in your home, school or city have a backup, and what happens in places that lack one?"
+   ],
+   "sources": []
+  },
+  "quote": {
+   "text": "The force of law must prevail over the law of force.",
+   "by": "Antonio Guterres, UN Secretary-General"
+  }
+ },
+ "sources": [],
+ "play": {
+  "analyst": {
+   "domino": {
+    "story": "science_and_technology",
+    "question": "How did the space station stay safe after one of its cooling pumps failed?",
+    "qualification": "This chain covers only the days before the repair, as NASA described them. It shows how the backup worked, not how long the station could have run on one loop.",
+    "steps": [
+     {
+      "text": "A pump on one of the two cooling loops shuts down",
+      "evidence": "On 21 December, a pump on one of them shut down unexpectedly."
+     },
+     {
+      "text": "The second loop keeps working, so the station stays stable",
+      "evidence": "Because the second cooling loop kept working, the station stayed stable."
+     },
+     {
+      "text": "Ground teams switch off nonessential equipment to cut cooling demand",
+      "evidence": "Ground teams switched off nonessential equipment to reduce the demand for cooling"
+     },
+     {
+      "text": "Life support and science freezers keep running; the crew is safe",
+      "evidence": "keeping life support, key electrical systems and science freezers holding research samples running. NASA said the seven-person crew was safe."
+     }
+    ],
+    "links": [
+     {
+      "why": "Having two separate loops meant losing one pump did not end cooling: the spare loop took over.",
+      "evidence": "Engineers design spacecraft with redundancy, which means a spare system that can take over."
+     },
+     {
+      "why": "With only one loop left, there was less cooling to share, so teams cut the demand for it.",
+      "evidence": "Ground teams switched off nonessential equipment to reduce the demand for cooling"
+     },
+     {
+      "why": "Cutting less important equipment left enough cooling for the systems that mattered most.",
+      "evidence": "keeping life support, key electrical systems and science freezers holding research samples running."
+     }
+    ]
+   },
+   "call": {
+    "story": "lead",
+    "question": "If you were a US ally, would you publicly oppose the strike on Cuba now, or wait to see the evidence?",
+    "premise": "Britain said it had seen no evidence that would justify the strike under international law, while the US says it acted against a growing threat.",
+    "evidence": "Britain said it had seen no evidence that would justify the strike under international law.",
+    "framing": "Hypothetical decision based on this story. Neither option is reported as an official proposal.",
+    "options": [
+     {
+      "label": "Speak out now",
+      "benefit": "It defends the rule that countries should not use force without a clear legal reason, and may discourage further strikes.",
+      "cost": "It could strain ties with a close ally, and the ally may have intelligence you have not seen."
+     },
+     {
+      "label": "Wait for the evidence",
+      "benefit": "It keeps the relationship steady and lets you judge the strike on facts rather than first reactions.",
+      "cost": "Staying quiet can look like approval, and events may move on before any evidence appears."
+     }
+    ],
+    "reflection": "What kind of evidence, and from whom, would make you change your choice?"
+   }
+  },
+  "quiz": [
+   {
+    "q": "Which earlier event did Euronews compare the strike on Cuba to?",
+    "options": [
+     "The Bay of Pigs invasion of 1961",
+     "The Moon landing",
+     "The end of World War II"
+    ],
+    "answer": 0,
+    "why": "Euronews called it the first direct military attack on Cuba since the Bay of Pigs invasion of 1961.",
+    "story": "lead"
+   },
+   {
+    "q": "In which city was Mongolia's new spiritual leader enthroned?",
+    "options": [
+     "Dharamsala",
+     "Ulaanbaatar",
+     "Beijing"
+    ],
+    "answer": 1,
+    "why": "The ceremony was held at Gandantegchenling Monastery in Ulaanbaatar, Mongolia's capital.",
+    "story": "world"
+   },
+   {
+    "q": "What does Bangladesh want India to do with Sheikh Hasina?",
+    "options": [
+     "Give her a new home",
+     "Send her to the UN",
+     "Extradite her"
+    ],
+    "answer": 2,
+    "why": "Bangladesh has repeatedly asked India to extradite Hasina.",
+    "story": "india"
+   },
+   {
+    "q": "Why did the space station stay stable after the pump failed?",
+    "options": [
+     "The second cooling loop kept working",
+     "The crew came home",
+     "The station was turned off"
+    ],
+    "answer": 0,
+    "why": "Because the second cooling loop kept working, the station stayed stable.",
+    "story": "science_and_technology"
+   },
+   {
+    "q": "What share of Indian banks' loans had gone bad by the end of September 2026?",
+    "options": [
+     "2.2%",
+     "1.5%",
+     "15.4%"
+    ],
+    "answer": 1,
+    "why": "The RBI says the share fell to 1.5%, a multi-decade low.",
+    "story": "economics"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "Cuba requested the emergency Security Council meeting.",
+    "true": true,
+    "why": "The meeting was one Cuba requested, with backing from Russia and China.",
+    "story": "lead"
+   },
+   {
+    "claim": "Mongolia's president attended the enthronement.",
+    "true": false,
+    "why": "No Mongolian government official attended.",
+    "story": "world"
+   },
+   {
+    "claim": "Parts of western Virginia and West Virginia got 18 to 20 inches of snow.",
+    "true": true,
+    "why": "The paper says parts of those states got 18 to 20 inches.",
+    "story": "us"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Havana",
+    "lat": 23.11,
+    "lon": -82.37,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Ulaanbaatar",
+    "lat": 47.89,
+    "lon": 106.91,
+    "countries": [
+     "Mongolia",
+     "China"
+    ]
+   },
+   {
+    "story": "india",
+    "place": "Petrapole",
+    "lat": 23.04,
+    "lon": 88.88,
+    "countries": [
+     "India",
+     "Bangladesh"
+    ]
+   },
+   {
+    "story": "us",
+    "place": "Virginia",
+    "lat": 37.43,
+    "lon": -78.66,
+    "countries": [
+     "United States"
+    ]
+   },
+   {
+    "story": "economics",
+    "place": "India",
+    "lat": 20.59,
+    "lon": 78.96,
+    "countries": [
+     "India"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "us",
+    "q": "How many customers in Virginia were without power on Monday night?",
+    "answer": 240000,
+    "prefix": "",
+    "unit": "",
+    "min": 10000,
+    "max": 1000000,
+    "why": "More than 240,000 Virginia customers lost electricity."
+   },
+   {
+    "story": "science_and_technology",
+    "q": "Which number spacewalk to build, upgrade or repair the station was Tuesday's?",
+    "answer": 289,
+    "prefix": "",
+    "unit": "",
+    "min": 50,
+    "max": 600,
+    "why": "It was the 289th spacewalk to build, upgrade or repair the station."
+   }
+  ],
+  "easy": {
+   "lead": {
+    "headline": "Countries Argue at the UN About Cuba",
+    "body": [
+     "Cuba is an island about 145 km south of Florida. On Monday, US jets bombed a navy shipyard in Havana, Cuba's capital. President Trump said 32 bombs were dropped. One person was hurt.",
+     "On Tuesday, countries met at the UN Security Council in New York. The UN's leader said the attack broke international law. That means the rules countries agree to follow.",
+     "The US said it does not have to wait to be attacked. Cuba said it has no weapons to attack the US. The last time the US attacked Cuba directly was in 1961."
+    ]
+   },
+   "world": {
+    "headline": "A Boy Becomes Mongolia's Spiritual Leader",
+    "body": [
+     "Mongolia is a country between Russia and China. On Tuesday, an 11-year-old boy became its new Buddhist spiritual leader. The big ceremony was in Ulaanbaatar, the capital.",
+     "The Dalai Lama, a famous Tibetan Buddhist leader, chose the boy. China says it should choose such leaders. It asked Mongolians to respect its view. No Mongolian government official went to the ceremony."
+    ]
+   },
+   "india": {
+    "headline": "Sheikh Hasina Is Stopped at the Border",
+    "body": [
+     "Sheikh Hasina once led Bangladesh for 15 years. She fled to India in August 2024 after a student-led uprising.",
+     "On Monday, she tried to cross back into Bangladesh from India. She was stopped within minutes. Earlier that day, at least seven of her supporters were killed.",
+     "Bangladesh wants India to hand her over for trial. India says she wants to go home by her own choice."
+    ]
+   },
+   "us": {
+    "headline": "A Big Storm Hits the East Coast",
+    "body": [
+     "A strong storm called a nor'easter hit the US East Coast on Monday. Near the sea it brought rain. In the mountains it brought deep snow, up to 20 inches.",
+     "Falling trees killed at least three people. More than 240,000 homes and businesses in Virginia lost power. Some drivers were stuck on snowy roads for hours.",
+     "In New Jersey, the governor worried most about floods, because the ground was still wet."
+    ]
+   },
+   "science_and_technology": {
+    "headline": "Astronauts Fix the Space Station's Cooler",
+    "body": [
+     "The space station has two cooling systems. On 21 December, a pump in one of them stopped. The other system kept working, so the seven people on board stayed safe.",
+     "Two astronauts went outside three times to fix it. On Tuesday, Mission Control said the new pump was running. Now the station has its backup again.",
+     "It took the astronauts three spacewalks in about one week to finish the job."
+    ]
+   },
+   "economics": {
+    "headline": "Fewer Bad Loans at Indian Banks",
+    "body": [
+     "When people borrow from a bank, they promise to pay the money back. A bad loan is one that is not being paid back.",
+     "India's central bank says only 1.5% of bank loans were bad at the end of September 2026. That is lower than it has been for decades. Banks are also lending more, which helps families and businesses."
+    ]
+   }
+  }
+ }
+}

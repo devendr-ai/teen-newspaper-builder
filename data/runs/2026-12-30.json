@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-30",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {"status": "passed", "reason": "", "poster": null},
+  "junior-daily": {"status": "passed", "reason": "", "poster": null},
+  "global-citizen-plus": {"status": "passed", "reason": "", "poster": null}
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {"headline": "UN Security Council meets on US strikes on Cuba; countries clash over international law", "status": "no_new_details", "source_urls": ["https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"]},
+   {"headline": "Sheikh Hasina's attempt to return to Bangladesh fails at the Indian border", "status": "no_new_details", "source_urls": ["https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"]},
+   {"headline": "Spacewalkers fix the space station's broken cooling pump", "status": "no_new_details", "source_urls": ["https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"]}
+  ],
+  "note": "The primary pages were read in full during research; their facts are already in the pool, so no extra details were added."
+ }
+}

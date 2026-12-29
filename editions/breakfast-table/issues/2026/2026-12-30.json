@@ -1,0 +1,463 @@
+{
+ "edition": "breakfast-table",
+ "date": "2026-12-30",
+ "volume": 1,
+ "issue": 40,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  CUBA",
+   "headline": "The World Talks It Over After the Havana Strike",
+   "deck": "Leaders disagreed at the United Nations, while people in Havana tried to stay calm.",
+   "body": [
+    "A day after US jets bombed a navy shipyard in Havana, Cuba's capital, countries met at the United Nations to talk about it. President Trump says the site stored drones and torpedoes meant for the US. Cuba says it has no weapons for attacking America.",
+    "The UN's leader, Antonio Guterres, said the strike broke international law, the shared rules that countries promise to follow. America's ambassador said the US does not have to wait to be attacked. Britain said it had not seen proof that the strike was allowed, and Brazil, Canada and Mexico asked the US not to strike again.",
+    "In Havana, many people gathered outside the US embassy. One man, 78, said he was not afraid, because what was going to happen had already happened.",
+    "Trump called the strike a complete success and warned Cuba not to hit back. In America, Democrats said Congress was not properly asked first. They take charge of the Senate on 3 January."
+   ],
+   "map": {
+    "title": "Cuba and the United States",
+    "label_top": "UNITED STATES",
+    "label_bottom": "CUBA",
+    "footnote": "Havana is about 145 km south of Florida.",
+    "caption": "Cuba sits just south of Florida, close enough that the strike worries families in both countries.",
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   "why": "When countries disagree, talking it over in the open is how the world tries to stop a fight from growing.",
+   "sources": [
+    {
+     "outlet": "France 24",
+     "title": "Live: Cuba's UN envoy says island has no offensive weapons to attack the US",
+     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+     "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+     "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  GREECE",
+   "headline": "Greece Says No Social Media Accounts Before 15",
+   "deck": "From 1 January, the apps themselves must switch off children's accounts.",
+   "body": [
+    "Many families argue about phones at the dinner table. In Greece, a country in southern Europe, the government has made a rule: children under 15 should not have social media accounts.",
+    "From 1 January, apps must find and switch off accounts that belong to under-15s. The rule covers Instagram, Facebook, TikTok, YouTube Shorts and Snapchat Spotlight. It puts the job on the apps, not on parents. A government app called Kids Wallet checks a person's age with a QR code, without sharing private details. Parents can also report an underage account on a government website. X and ordinary video watching are not covered.",
+    "Every two weeks, officials will check how many accounts were switched off. Greece's prime minister said more than 80 per cent of people back the ban. France and Denmark are talking about doing something similar."
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "How Greece's new rule will work",
+    "caption": "The apps must close under-15 accounts, and the government checks their progress.",
+    "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
+    "items": [
+     {
+      "label": "From 1 January, apps find and switch off under-15 accounts",
+      "evidence": "From 1 January, apps must find and switch off accounts that belong to under-15s."
+     },
+     {
+      "label": "Every two weeks, officials count the accounts switched off",
+      "evidence": "Every two weeks, officials will check how many accounts were switched off."
+     }
+    ]
+   },
+   "connect": "Technology: Greece's leader also said children's use of AI tools could be the next thing governments make rules about.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Greece to enforce social media ban for under-15s from January 2027",
+     "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  WEATHER",
+   "headline": "A Wild Storm Knocks Out Power Along the East Coast",
+   "deck": "Falling trees, deep snow and heavy rain made holiday trips hard.",
+   "body": [
+    "A storm called a nor'easter swept up America's East Coast on Monday, bringing rain to cities and snow to the mountains.",
+    "Strong winds brought down trees and power lines. At least three people died when trees fell, two of them in Virginia while clearing a road. On Monday night, more than 240,000 homes and businesses in Virginia had no electricity.",
+    "Parts of Virginia and West Virginia got 18 to 20 inches of snow, and drivers were stuck for hours on highways. Hundreds of flights were cancelled. New Jersey's governor said flooding was the biggest worry, as the ground was still soaked from a Christmas Eve storm."
+   ],
+   "why": "Storms in holiday week can strand families far from home, so warnings and emergency plans really matter.",
+   "also": [
+    "Two astronauts fixed a broken cooling pump on the International Space Station after three spacewalks.",
+    "Secretary of State Marco Rubio agreed to answer senators' questions about the Cuba strike in January."
+   ],
+   "sources": [
+    {
+     "outlet": "NPR",
+     "title": "Several dead as powerful storm hits East Coast with rain and snow",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Mongolia: An 11-year-old boy was crowned as the country's new Buddhist spiritual leader in a ceremony shown across the country.",
+    "Ukraine: President Zelenskyy warned that Russia may launch a big missile attack before a 48-hour New Year truce begins on Wednesday."
+   ]
+  },
+  "discussion": {
+   "title": "TALK ABOUT IT",
+   "body": [
+    "Why might countries disagree about whether a strike was allowed?",
+    "Should apps or parents decide when a child can join social media?",
+    "What can families do to stay safe when a big storm is coming?"
+   ],
+   "sources": []
+  },
+  "india": {
+   "kicker": "INDIA  •  DELHI",
+   "headline": "Delhi Breathes Easier This December",
+   "deck": "The capital is on course for its cleanest December air in at least 11 years.",
+   "body": [
+    "Every December from 2016 to 2025 brought at least one day of severe, very dirty air to Delhi, India's capital. This December has been different.",
+    "Air quality is measured with a number called the AQI: the higher it is, the dirtier the air. On Tuesday morning Delhi's AQI was 169, which counts as moderate. A day earlier it was 333. Transport is the biggest source of Delhi's polluting emissions, Business Standard reported.",
+    "So far this month, the average AQI is 272. That is the lowest for any December in at least 11 years; last December it was 351. Delhi has not had a single severe air day this winter.",
+    "Officials linked the cleaner air to cloud seeding, which tries to make clouds drop rain. But a report said nobody could tell how much of the rain or cleaner air came from it, as stronger winds came too."
+   ],
+   "why": "Cleaner air means children in Delhi can play outside more, which is why families watch the AQI every day.",
+   "sources": [
+    {
+     "outlet": "ThePrint (PTI)",
+     "title": "Delhi on course to record lowest average December AQI in 11 years, no severe air days so far",
+     "url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions",
+     "url": "https://www.business-standard.com/india-news/delhi-pollution-takes-breather-aqi-drops-to-169-transport-leads-emissions-126122900059_1.html"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "Cloud-seeding led to Delhi rain, AQI fell after exercise, say officials",
+     "url": "https://www.business-standard.com/india-news/cloud-seeding-led-to-delhi-rain-aqi-fell-after-exercise-say-officials-126122900106_1.html"
+    }
+   ]
+  },
+  "sports": {
+   "title": "CRICKET",
+   "body": "<b>South Africa fight back!</b> South Africa beat England by 191 runs in the second Test at Centurion. Chasing 409, England were bowled out for 217 as Kagiso Rabada ripped through their top batters. The series is level at 1-1, with the final Test in Cape Town from 3 January.",
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "title": "England's batters crumble to second-Test defeat against South Africa as Kagiso Rabada rips through tourists' top order",
+     "url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+    },
+    {
+     "outlet": "Sky Sports",
+     "title": "South Africa vs England - Scorecard",
+     "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54"
+    }
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the 48-hour New Year truce between Russia and Ukraine holds from Wednesday evening.",
+    "How Greece's apps start closing children's accounts on 1 January."
+   ]
+  },
+  "quote": {
+   "text": "Hard questions are easier when we ask them together.",
+   "by": ""
+  }
+ },
+ "sources": [],
+ "play": {
+  "quiz": [
+   {
+    "q": "Which city in Cuba did US jets bomb?",
+    "options": [
+     "Havana",
+     "Miami",
+     "New York"
+    ],
+    "answer": 0,
+    "why": "US jets bombed a navy shipyard in Havana, Cuba's capital.",
+    "story": "lead"
+   },
+   {
+    "q": "Under Greece's new rule, who must switch off the accounts of under-15s?",
+    "options": [
+     "Parents",
+     "Schools",
+     "The apps"
+    ],
+    "answer": 2,
+    "why": "It puts the job on the apps, not on parents.",
+    "story": "world"
+   },
+   {
+    "q": "How many homes and businesses in Virginia had no power on Monday night?",
+    "options": [
+     "More than 2,400",
+     "More than 24,000",
+     "More than 240,000"
+    ],
+    "answer": 2,
+    "why": "More than 240,000 homes and businesses in Virginia had no electricity.",
+    "story": "us"
+   },
+   {
+    "q": "What was Delhi's AQI on Tuesday morning?",
+    "options": [
+     "169",
+     "333",
+     "500"
+    ],
+    "answer": 0,
+    "why": "On Tuesday morning Delhi's AQI was 169, which counts as moderate.",
+    "story": "india"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "The UN's leader said the strike on Havana broke international law.",
+    "true": true,
+    "why": "Antonio Guterres said the strike broke international law.",
+    "story": "lead"
+   },
+   {
+    "claim": "Greece's new rule starts on 1 March.",
+    "true": false,
+    "why": "The rule starts on 1 January.",
+    "story": "world"
+   },
+   {
+    "claim": "Delhi has not had a single severe air day this winter.",
+    "true": true,
+    "why": "The paper says Delhi has not had a single severe air day this winter.",
+    "story": "india"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Havana",
+    "lat": 23.11,
+    "lon": -82.37,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Athens",
+    "lat": 37.98,
+    "lon": 23.73,
+    "countries": [
+     "Greece"
+    ]
+   },
+   {
+    "story": "us",
+    "place": "Virginia",
+    "lat": 37.43,
+    "lon": -78.66,
+    "countries": [
+     "United States"
+    ]
+   },
+   {
+    "story": "india",
+    "place": "Delhi",
+    "lat": 28.61,
+    "lon": 77.21,
+    "countries": [
+     "India"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "india",
+    "q": "What has Delhi's average AQI been so far this December?",
+    "answer": 272,
+    "prefix": "",
+    "unit": "",
+    "min": 50,
+    "max": 500,
+    "why": "It is the lowest for any December in at least 11 years."
+   },
+   {
+    "story": "us",
+    "q": "At most, how many inches of snow fell in parts of Virginia and West Virginia?",
+    "answer": 20,
+    "prefix": "",
+    "unit": "inches",
+    "min": 1,
+    "max": 60,
+    "why": "Some parts got 18 to 20 inches of snow."
+   }
+  ],
+  "brief": {
+   "format": 2,
+   "lines": [
+    {
+     "who": "maya",
+     "text": "Good morning! This is The Breakfast Table for Wednesday, 30 December 2026. Today: the world talks about Cuba, Greece makes a new rule about social media, and Delhi gets some cleaner air.",
+     "section": "welcome"
+    },
+    {
+     "who": "maya",
+     "text": "Let's start with Cuba, the island just south of Florida. On Monday, US jets bombed a navy shipyard in Havana, Cuba's capital. President Trump says it stored drones and torpedoes meant for the US.",
+     "section": "story",
+     "story": "lead",
+     "chapter": "Talking about Cuba"
+    },
+    {
+     "who": "sam",
+     "text": "And what does Cuba say?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Cuba says it has no weapons for attacking America. On Tuesday, countries met at the United Nations to talk it over. The UN's leader, Antonio Guterres, said the strike broke international law. That means the shared rules countries promise to follow.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "Did everyone agree with him?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "No. America's ambassador said the US does not have to wait to be attacked. Britain said it had not seen proof the strike was allowed. And Brazil, Canada and Mexico asked the US not to strike again.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "How are people in Havana feeling?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Many gathered outside the US embassy. One man, 78, said he was not afraid, because what was going to happen had already happened.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Now to Greece, a country in southern Europe. It has a new rule: children under 15 should not have social media accounts.",
+     "section": "story",
+     "story": "world",
+     "chapter": "A rule for apps"
+    },
+    {
+     "who": "sam",
+     "text": "So do parents have to check?",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "maya",
+     "text": "Not mainly. From 1 January, the apps themselves must find and switch off accounts that belong to under-15s. That covers Instagram, Facebook, TikTok, YouTube Shorts and Snapchat Spotlight. A government app called Kids Wallet checks a person's age with a QR code, without sharing private details.",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "sam",
+     "text": "How will they know it's working?",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "maya",
+     "text": "Every two weeks, officials will check how many accounts were switched off. Greece's prime minister said more than 80 per cent of people back the ban.",
+     "section": "story",
+     "story": "world"
+    },
+    {
+     "who": "maya",
+     "text": "Last, to Delhi, India's capital. Every December from 2016 to 2025 brought at least one day of severe, very dirty air. But this December has been different.",
+     "section": "story",
+     "story": "india",
+     "chapter": "Cleaner Delhi air"
+    },
+    {
+     "who": "sam",
+     "text": "How do they measure that?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "With a number called the AQI. The higher it is, the dirtier the air. On Tuesday morning it was 169, which counts as moderate. A day earlier it was 333.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Is that just one good day?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "No. So far this month, the average AQI is 272. That is the lowest for any December in at least 11 years. Last December it was 351. And Delhi has not had a single severe air day this winter.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Under Greece's new rule, who must switch off the accounts of under-15s?",
+     "section": "quiz_question",
+     "quiz": 1
+    },
+    {
+     "who": "maya",
+     "text": "The apps It puts the job on the apps, not on parents.",
+     "section": "quiz_answer",
+     "quiz": 1
+    },
+    {
+     "who": "sam",
+     "text": "What was Delhi's AQI on Tuesday morning?",
+     "section": "quiz_question",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "169 On Tuesday morning Delhi's AQI was 169, which counts as moderate.",
+     "section": "quiz_answer",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "Should apps or parents decide when a child can join social media?",
+     "section": "discussion"
+    },
+    {
+     "who": "sam",
+     "text": "That's all for today. Enjoy your breakfast, and see you tomorrow!",
+     "section": "close"
+    }
+   ]
+  }
+ }
+}

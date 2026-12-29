@@ -1,0 +1,1254 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "cuba-un-meeting",
+    "headline": "UN Security Council meets on US strikes on Cuba; countries clash over international law",
+    "what_happened": "On Tuesday 29 December the UN Security Council held an emergency meeting about Monday's US air strike on a naval shipyard in Havana. UN chief Antonio Guterres called it a violation of international law; the US ambassador defended it and Trump warned Cuba against hitting back.",
+    "why_it_matters": "It is the first direct US military attack on Cuba since 1961, and the world's main body for peace and security is divided over it.",
+    "importance": 10,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Monday 28 December US jets struck a military facility and naval shipyard in the Port of Havana; Trump said 32 bombs were dropped and that the site stored drones and torpedoes meant for use against the US. One person was injured, according to officials.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "It was the first direct military attack on Cuba since the failed CIA-backed Bay of Pigs invasion in 1961.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Havana is about 145 km south of Florida.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Cuba severed diplomatic ties with Washington. President Miguel Diaz-Canel joined a demonstration outside the US embassy in Havana and told the crowd nobody there surrenders.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Francisco Cruz, 78, told AFP: 'I'm not afraid, what was going to happen has already happened.'",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Cuba requested Tuesday's emergency UN Security Council meeting, and Russia and China supported the request.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "UN Secretary-General Antonio Guterres opened the meeting by calling the attack a 'violation of international law'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Guterres urged all sides to 'step back from further military action' and said 'the force of law must prevail over the law of force.'",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "US Ambassador Mike Waltz defended the strike, saying Trump acted to stop a growing military threat about 90 miles off Florida, and that Trump would not let Cuba become 'the Houthis of the Caribbean'. He argued the US does not have to wait to be attacked.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Al Jazeera reported the administration has provided no evidence for its claims, and US lawmakers briefed on intelligence said there was no sign of a planned attack.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Cuba's UN ambassador Ernesto Soberon Guzman called the US charges 'utterly slanderous and false' and said Cuba has no offensive weapons for attacking US territory and will not acquire any.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "China's ambassador Fu Cong urged the US to 'immediately cease its military operations against Cuba'.",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Russia's ambassador Vassily Nebenzia criticised the revived Monroe Doctrine, which the administration calls the 'Donroe Doctrine', and said Washington treats Latin America as its 'own back yard'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Colombia's ambassador defended the strike, citing accusations of human rights abuses by Cuba's leadership. Panama warned escalation could hurt trade, energy markets and supply chains and urged dialogue.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "The UK said it had not seen evidence that would justify the action under international law, so it cannot support it. France said it deplored the US military action.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Trump called the strikes 'a complete success' and warned that any Cuban retaliation would be 'met with a force they've never seen.'",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Trump said 'We may go all the way,' and that the goal is to make Cuban officials 'do as we say.' Cuban Foreign Minister Bruno Rodriguez 'categorically' denied any talks with the US.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Brazil, Canada and Mexico urged the US to refrain from 'further military action.'",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "France 24 reported no Security Council vote or outcome from the meeting.",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Incoming Senate Majority Leader Chuck Schumer said that starting January 3 the Senate will be 'a very different' body; Democrats said Congress wasn't properly consulted. Secretary of State Marco Rubio agreed to testify in January before the Senate Foreign Relations Committee.",
+      "source_url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+     },
+     {
+      "fact": "Sen. Tim Kaine said the new Democratic majority will 'move swiftly' to pass War Powers resolutions.",
+      "source_url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+     },
+     {
+      "fact": "The US Embassy in Havana told all American citizens in Cuba to shelter in place.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "bombs dropped, according to Trump",
+      "value": 32,
+      "unit": "bombs",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "label": "distance Havana to Florida",
+      "value": 145,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     }
+    ],
+    "geography": "Havana, Cuba's capital, on the island of Cuba about 145 km south of Florida; the UN Security Council meets at UN headquarters in New York",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "France 24",
+      "title": "Live: Cuba's UN envoy says island has no offensive weapons to attack the US",
+      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+      "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+      "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "U.S. military launches strikes against Cuba",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "UN Security Council meets on US strikes on Cuba; countries clash over international law",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "ukraine-new-year-truce",
+    "headline": "Zelenskyy warns of a big Russian attack before the New Year truce",
+    "what_happened": "The US brokered three 48-hour ceasefires between Russia and Ukraine. The New Year truce runs from Wednesday evening to Friday evening. Zelenskyy warned Russia had prepared around 70 missiles for a strike before it.",
+    "why_it_matters": "Short truces have paused the biggest attacks but not the war.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The US brokered three 48-hour ceasefires between Russia and Ukraine, covering Christmas, New Year and Orthodox Christmas in early January.",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+     },
+     {
+      "fact": "The New Year truce starts at 10:01 pm CET on Wednesday and ends at the same time on Friday; it is the second of the three.",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+     },
+     {
+      "fact": "On Tuesday Zelenskyy said Russia 'is preparing another massive strike' against Ukrainian cities and had 'prepared around 70 missiles', based on intelligence.",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+     },
+     {
+      "fact": "The Christmas truce saw no major attacks, but both sides were accused of hundreds of violations along the front line.",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "missiles Zelenskyy says Russia prepared",
+      "value": 70,
+      "unit": "missiles",
+      "source_url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+     }
+    ],
+    "geography": "Ukraine and Russia",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+      "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "mongolia-bogd",
+    "headline": "An 11-year-old boy is enthroned as Mongolia's Buddhist spiritual leader",
+    "what_happened": "On 29 December an 11-year-old boy, identified as A. Altannar, was enthroned in Ulaanbaatar as the 10th Jebtsundamba Khutuktu, or Bogd, leader of Mongolia's Tibetan Buddhists. The Dalai Lama backed the choice; China, which claims the right to pick Tibetan Buddhist leaders, urged Mongolians to value its position.",
+    "why_it_matters": "It shows how religion, history and China's power over Tibet affect a small neighbour.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "An 11-year-old boy, publicly identified only as A. Altannar, was enthroned on Tuesday as Mongolia's new spiritual leader at Gandantegchenling Monastery in Ulaanbaatar, in a ceremony broadcast across the country.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "He was recognised as the 10th reincarnation of the Jebtsundamba Khutuktu, also called the Bogd Gegeen. The Bogd is Mongolia's leader of Tibetan Buddhism, the country's main religion.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "He wore golden and red robes and was surrounded by senior monks. He was born in the US, has a twin brother; his father is a maths professor at the National University of Mongolia.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "The Dalai Lama introduced him to the world in March 2023 in Dharamsala, India, and had announced the 10th Bogd during a 2016 visit to Mongolia. China objected to that 2016 visit and shut its border with Mongolia.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "China claims authority over Tibetan Buddhist spiritual affairs, including selecting its leaders. Foreign ministry spokesperson Mao Ning urged Mongolians to 'value China's position on this.'",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "No Mongolian government official attended, likely to avoid angering Beijing.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "In 1995 Beijing chose its own Panchen Lama and rejected the Dalai Lama's choice.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "Tensions date to 1951, when Communist forces occupied Tibet. A 1959 uprising led the Dalai Lama and other Tibetans to flee to India, where they set up a government in exile.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     },
+     {
+      "fact": "An 80-year-old woman named Doljin said she travelled over 400 km to see the enthronement.",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "age of the new Bogd",
+      "value": 11,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+     }
+    ],
+    "geography": "Ulaanbaatar, capital of Mongolia, which lies between Russia and China; Tibet; Dharamsala in India",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "An 11-year-old boy is Mongolia's new spiritual leader",
+      "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "greece-social-media-ban",
+    "headline": "Greece bans social media accounts for under-15s from 1 January",
+    "what_happened": "From 1 January 2027 social media companies in Greece must find and switch off accounts belonging to children under 15. The ban covers Instagram, Facebook, TikTok, YouTube Shorts and Snapchat Spotlight.",
+    "why_it_matters": "It puts the job on the platforms, not parents, and other European countries are watching.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Greece's ban for children under 15 takes effect on 1 January 2027, under an initiative called GEN FREE.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "From 1 January, social media companies must identify and deactivate accounts belonging to under-15s; platforms, not parents, carry this responsibility.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "The ban covers Instagram, Facebook, TikTok, YouTube Shorts and Snapchat Spotlight. X and ordinary video viewing are exempt.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "The government's Kids Wallet app confirms age with a QR code without exposing personal data, automatically blocking under-15s.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "Parents can report active underage accounts through genfree.gov.gr, unless they created the accounts themselves with their own details.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "Authorities will monitor the number of deactivated accounts every fortnight.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "Greece is described as the first European country to receive European approval for such a ban. France and Denmark are discussing similar measures.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "Prime Minister Kyriakos Mitsotakis said over 80 per cent of the public supports the ban, and said: 'These platforms make money out of our attention'.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     },
+     {
+      "fact": "Mitsotakis said children's use of AI tools could be the next major area for regulation.",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "public support",
+      "value": 80,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+     }
+    ],
+    "geography": "Greece, in southern Europe",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Greece to enforce social media ban for under-15s from January 2027",
+      "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "iss-cooling-pump",
+    "headline": "Spacewalkers fix the space station's broken cooling pump",
+    "what_happened": "On 29 December NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk finished installing a new cooling pump on the International Space Station, on their third spacewalk in a week. A pump on one of the station's two cooling systems had shut down on 21 December.",
+    "why_it_matters": "The station's two cooling loops back each other up; with both working again the crew has a safety margin.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "NASA said on Tuesday 29 December that two astronauts had installed a new cooling pump on the ISS: NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "About three hours into the third spacewalk, Mission Control said all work on the replacement pump module was complete and said: 'The pump is up and running.'",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "A pump on one of the station's two cooling systems shut down unexpectedly on 21 December. The cooling systems help regulate temperatures on board.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The second cooling loop kept working, so the station stayed stable and operational. Ground teams shut down nonessential equipment to reduce cooling demand, prioritising life support, critical electrical systems and science hardware, including freezers preserving research samples.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "NASA said the seven-person crew was safe and that restoring both loops 'will provide critical redundancy for safe operations.'",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The Christmas Eve spacewalk lasted 6 hours 20 minutes and was not finished because a clamp was stuck on a cooling line connector.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "On 27 December, in a 6 hour 9 minute spacewalk, the pair disconnected and removed the faulty pump and bolted on the replacement.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "Before restarting the pump, the 'ammonia tank assembly' had to be reintegrated into the system. On the third spacewalk the astronauts were to store the failed pump module and finish cleanup.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "It was Menon's 8th spacewalk and Kutryk's 5th, and the 289th spacewalk to build, upgrade or repair the ISS.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The ISS orbits 370 to 460 km above Earth. Seven astronauts are aboard: three Americans, three Russians and one Canadian.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "Humans have lived continuously on the ISS since November 2000. The station is scheduled to be pushed out of orbit and crash into an ocean around 2030.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Americans aboard",
+      "value": 3,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Russians aboard",
+      "value": 3,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Canadians aboard",
+      "value": 1,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Christmas Eve spacewalk",
+      "value": 380,
+      "unit": "minutes",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "27 December spacewalk",
+      "value": 369,
+      "unit": "minutes",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     }
+    ],
+    "geography": "International Space Station, orbiting 370 to 460 km above Earth",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Two astronauts successfully replace International Space Station cooling pump",
+      "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "paraguay-river-record",
+    "headline": "Paraguay River rises to a record level, forcing evacuations",
+    "what_happened": "The Paraguay River has hit record levels, forcing evacuations. Paraguay ordered the evacuation of Alberdi, a town of about 7,500, amid floods linked to El Nino.",
+    "why_it_matters": "Floods linked to El Nino are hitting several South American countries.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The Paraguay River hit record levels, forcing evacuations.",
+      "source_url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations"
+     },
+     {
+      "fact": "Paraguay ordered a precautionary evacuation of Alberdi, a town of about 7,500 people, amid floods linked to El Nino.",
+      "source_url": "https://www.france24.com/en/live-news/20261226-paraguay-evacuates-town-of-7-500-amid-floods-linked-to-el-nino"
+     }
+    ],
+    "numbers": [],
+    "geography": "Paraguay River, Paraguay",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Paraguay River hits record levels, forcing evacuations",
+      "url": "https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "France 24",
+      "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+      "url": "https://www.france24.com/en/live-news/20261226-paraguay-evacuates-town-of-7-500-amid-floods-linked-to-el-nino",
+      "published": "2026-12-26",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "sa-england-test",
+    "headline": "South Africa beat England by 191 runs to level the Test series",
+    "what_happened": "South Africa beat England by 191 runs in the second Test at Centurion, levelling the three-match series at 1-1. England, chasing 409, were bowled out for 217.",
+    "why_it_matters": "The series will be decided in Cape Town.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "South Africa won the second Test at Centurion by 191 runs: South Africa 247 and 428, England 267 and 217.",
+      "source_url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54"
+     },
+     {
+      "fact": "England were chasing 409 on the final day and were bowled out for 217 in 38.2 overs, as Kagiso Rabada ripped through England's top order.",
+      "source_url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+     },
+     {
+      "fact": "David Bedingham's second-innings 182 was the turning point.",
+      "source_url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+     },
+     {
+      "fact": "England had won the first Test by 218 runs in Johannesburg; the result levels the three-match series 1-1, and the third Test starts in Cape Town on January 3.",
+      "source_url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "winning margin",
+      "value": 191,
+      "unit": "runs",
+      "source_url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54"
+     }
+    ],
+    "geography": "Centurion, South Africa",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Sky Sports",
+      "title": "England's batters crumble to second-Test defeat against South Africa as Kagiso Rabada rips through tourists' top order",
+      "url": "https://www.skysports.com/cricket/news/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Sky Sports",
+      "title": "South Africa vs England - Scorecard",
+      "url": "https://www.skysports.com/cricket/south-africa-v-england/scorecard/c5870f6d-0468-5b42-8745-591a863c4a54",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "east-coast-storm",
+    "headline": "Powerful nor'easter kills three and cuts power to hundreds of thousands on the US East Coast",
+    "what_happened": "A rapidly strengthening coastal storm became a nor'easter on Monday 28 December, bringing rain, snow and strong winds from Virginia to New England. At least three people died when trees fell, and hundreds of thousands of homes lost power.",
+    "why_it_matters": "It hit during holiday travel, on ground already soaked by a Christmas Eve storm.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A rapidly intensifying coastal storm became a nor'easter on Monday, December 28, bringing rain, snow and gusty winds across the mid-Atlantic and Northeast through Tuesday.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "At least three people were killed Monday. In Rockbridge County, Virginia, Richard Schwenk, 68, and Susan Schwenk, 73, were killed by a falling tree while trying to clear fallen trees from the road; a third person died in a New York City suburb when a tree fell on his car.",
+      "source_url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+     },
+     {
+      "fact": "Some areas of western Virginia and West Virginia received 18 to 20 inches (46 to 51 centimetres) of snow, and drivers were stranded on interstates 81 and 77 near Roanoke.",
+      "source_url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+     },
+     {
+      "fact": "More than 20 inches of snow fell in parts of Appalachia on Monday, and western Virginia drivers were stranded for hours in miles-long traffic jams.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "On Monday night more than 240,000 customers were without power in Virginia, about 84,000 in West Virginia and more than 150,000 in Massachusetts.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "Forecasters predicted 2 to 4 inches of rain from the mid-Atlantic to Maine; more than 4 inches fell in parts of New Jersey on Monday.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "Hundreds of flights into and out of the mid-Atlantic and Northeast were cancelled on Sunday and Monday.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "New Jersey Gov. Mikie Sherrill declared a state of emergency for all 21 counties and wrote: 'With the ground still saturated from the Christmas Eve storm, flooding is our biggest concern.' Virginia Gov. Abigail Spanberger also declared a state of emergency.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "On the West Coast, an atmospheric river hit Northern California and the Bay Area on Saturday, and another potent Pacific storm approached on Monday; CBS said a strong El Nino favours an active storm track into the new year.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "fact": "Wet mountain snow was possible in the central Appalachians, and the Catskills and Adirondacks could get well over a foot; snow may fall at more than 1 inch per hour.",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Virginia customers without power",
+      "value": 240000,
+      "unit": "customers",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "label": "Massachusetts customers without power",
+      "value": 150000,
+      "unit": "customers",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     },
+     {
+      "label": "West Virginia customers without power",
+      "value": 84000,
+      "unit": "customers",
+      "source_url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+     }
+    ],
+    "geography": "US East Coast: Virginia, West Virginia, New Jersey, New York, Massachusetts; the Appalachian mountains",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "NPR",
+      "title": "Several dead as powerful storm hits East Coast with rain and snow",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache",
+      "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "cuba-un-meeting",
+    "headline": "UN Security Council meets on US strikes on Cuba; countries clash over international law",
+    "what_happened": "On Tuesday 29 December the UN Security Council held an emergency meeting about Monday's US air strike on a naval shipyard in Havana. UN chief Antonio Guterres called it a violation of international law; the US ambassador defended it and Trump warned Cuba against hitting back.",
+    "why_it_matters": "It is the first direct US military attack on Cuba since 1961, and the world's main body for peace and security is divided over it.",
+    "importance": 10,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On Monday 28 December US jets struck a military facility and naval shipyard in the Port of Havana; Trump said 32 bombs were dropped and that the site stored drones and torpedoes meant for use against the US. One person was injured, according to officials.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "It was the first direct military attack on Cuba since the failed CIA-backed Bay of Pigs invasion in 1961.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Havana is about 145 km south of Florida.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Cuba severed diplomatic ties with Washington. President Miguel Diaz-Canel joined a demonstration outside the US embassy in Havana and told the crowd nobody there surrenders.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Francisco Cruz, 78, told AFP: 'I'm not afraid, what was going to happen has already happened.'",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Cuba requested Tuesday's emergency UN Security Council meeting, and Russia and China supported the request.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "UN Secretary-General Antonio Guterres opened the meeting by calling the attack a 'violation of international law'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Guterres urged all sides to 'step back from further military action' and said 'the force of law must prevail over the law of force.'",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "US Ambassador Mike Waltz defended the strike, saying Trump acted to stop a growing military threat about 90 miles off Florida, and that Trump would not let Cuba become 'the Houthis of the Caribbean'. He argued the US does not have to wait to be attacked.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Al Jazeera reported the administration has provided no evidence for its claims, and US lawmakers briefed on intelligence said there was no sign of a planned attack.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Cuba's UN ambassador Ernesto Soberon Guzman called the US charges 'utterly slanderous and false' and said Cuba has no offensive weapons for attacking US territory and will not acquire any.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "China's ambassador Fu Cong urged the US to 'immediately cease its military operations against Cuba'.",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Russia's ambassador Vassily Nebenzia criticised the revived Monroe Doctrine, which the administration calls the 'Donroe Doctrine', and said Washington treats Latin America as its 'own back yard'.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Colombia's ambassador defended the strike, citing accusations of human rights abuses by Cuba's leadership. Panama warned escalation could hurt trade, energy markets and supply chains and urged dialogue.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "The UK said it had not seen evidence that would justify the action under international law, so it cannot support it. France said it deplored the US military action.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+     },
+     {
+      "fact": "Trump called the strikes 'a complete success' and warned that any Cuban retaliation would be 'met with a force they've never seen.'",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Trump said 'We may go all the way,' and that the goal is to make Cuban officials 'do as we say.' Cuban Foreign Minister Bruno Rodriguez 'categorically' denied any talks with the US.",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "Brazil, Canada and Mexico urged the US to refrain from 'further military action.'",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "fact": "France 24 reported no Security Council vote or outcome from the meeting.",
+      "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     },
+     {
+      "fact": "Incoming Senate Majority Leader Chuck Schumer said that starting January 3 the Senate will be 'a very different' body; Democrats said Congress wasn't properly consulted. Secretary of State Marco Rubio agreed to testify in January before the Senate Foreign Relations Committee.",
+      "source_url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+     },
+     {
+      "fact": "Sen. Tim Kaine said the new Democratic majority will 'move swiftly' to pass War Powers resolutions.",
+      "source_url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+     },
+     {
+      "fact": "The US Embassy in Havana told all American citizens in Cuba to shelter in place.",
+      "source_url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "bombs dropped, according to Trump",
+      "value": 32,
+      "unit": "bombs",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     },
+     {
+      "label": "distance Havana to Florida",
+      "value": 145,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+     }
+    ],
+    "geography": "Havana, Cuba's capital, on the island of Cuba about 145 km south of Florida; the UN Security Council meets at UN headquarters in New York",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "France 24",
+      "title": "Live: Cuba's UN envoy says island has no offensive weapons to attack the US",
+      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
+      "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+      "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "CBS News",
+      "title": "U.S. military launches strikes against Cuba",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "UN Security Council meets on US strikes on Cuba; countries clash over international law",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     ],
+     "details": []
+    }
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "hasina-border",
+    "headline": "Sheikh Hasina's attempt to return to Bangladesh fails at the Indian border",
+    "what_happened": "On 28 December Bangladesh's ousted former prime minister Sheikh Hasina, in exile in India since August 2024, reached Petrapole on the Indian side of the border, but her attempt to enter Bangladesh failed within minutes. Hours earlier at least seven of her supporters were killed when security forces opened fire in Gopalganj.",
+    "why_it_matters": "It strains ties between India and Bangladesh, which wants her extradited to face a death sentence.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Sheikh Hasina, 79, is Bangladesh's ousted former prime minister and leads the Awami League, which is now banned. She ruled for 15 years before a student-led uprising toppled her, and she went into exile in India in August 2024.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Last year she was sentenced to death in absentia for crimes against humanity over the killing of more than 1,400 people in the 2024 uprising, according to the UN. Bangladesh has said she would be arrested immediately if she returned.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "On 28 December she reached Petrapole on the Indian side of the border, and her attempt to enter Bangladesh failed within minutes. She said: 'No one can stop me from returning to my motherland.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Hours earlier, in Gopalganj, a district about 90 km from the border, security forces intercepted Awami League supporters at a bridge over the Madhumati River; at least seven people were killed after security forces opened fire.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Since November nearly 30 people have been killed in violence and shutdowns across Bangladesh, a country of 170 million people.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Bangladesh has repeatedly asked India to extradite Hasina and India has ignored those requests; Dhaka insists on extradition under the two countries' treaty and refuses her voluntary return.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "India's foreign ministry said Hasina wants to return to her country of her own free will, and that extradition requires careful processing at multiple levels, including judicial processes.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+     },
+     {
+      "fact": "On Tuesday Dhaka summoned India's High Commissioner, Dinesh Trivedi, after opposition parties demanded an explanation of India's role in her journey.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Analyst Mubashar Hasan called the event 'a carefully orchestrated spectacle'; former US diplomat Jon Danilowicz said India 'has taken a huge gamble.'",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     },
+     {
+      "fact": "Hasina has pledged another attempt next month; her son Sajeeb Wazed told Reuters another attempt is unlikely until the government changes. Local elections are due on 21 January.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "people killed in Gopalganj",
+      "value": 7,
+      "unit": "people",
+      "source_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     }
+    ],
+    "geography": "Petrapole on the Indian side of the India-Bangladesh border, West Bengal; Gopalganj district, Bangladesh, about 90 km from the border",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "India says Bangladesh's ousted PM Hasina wants to return voluntarily",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Sheikh Hasina's attempt to return to Bangladesh fails at the Indian border",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "delhi-clean-december",
+    "headline": "Delhi heads for its cleanest December air in at least 11 years",
+    "what_happened": "Delhi's air improved to 'moderate' on 29 December, with the AQI at 169 at 7 am after 333 a day earlier. Its December average so far, 272, is the lowest for December in at least 11 years, and there has been no 'severe' air day this winter.",
+    "why_it_matters": "Cleaner air in winter is rare for India's capital, where smog usually makes families stay indoors.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The CPCB recorded Delhi's AQI at 169 at 7 am on 29 December, down from 333 at the same time the previous day, placing the city in the moderate category.",
+      "source_url": "https://www.business-standard.com/india-news/delhi-pollution-takes-breather-aqi-drops-to-169-transport-leads-emissions-126122900059_1.html"
+     },
+     {
+      "fact": "The 24-hour average AQI stood at 172 at 4 pm on Tuesday 29 December, in the moderate category.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "Delhi's monthly average AQI for December 2026 is 272 so far, the lowest for December in at least 11 years.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "December averages in earlier years: 351 in 2025, 294 in 2024, 348 in 2023 and 365 in 2016.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "Delhi has had 10 poor-air days so far this month and no severe-air days this December or this winter; every December from 2016 to 2025 had at least one severe-air day.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "The PM2.5 average till 28 December was 143 micrograms per cubic metre, the lowest December average in the 11-year data, compared with 213 in 2025.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "The 2026 figure covers only the days to 28 December, while earlier years' figures cover all 31 days.",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "fact": "Officials linked the drop to a cloud-seeding exercise, but a document concluded that the available observations could not establish how much of the rainfall or the fall in pollution was due to cloud seeding; rainfall and stronger winds came with the improvement.",
+      "source_url": "https://www.business-standard.com/india-news/cloud-seeding-led-to-delhi-rain-aqi-fell-after-exercise-say-officials-126122900106_1.html"
+     },
+     {
+      "fact": "Business Standard reported that transport leads Delhi's emissions.",
+      "source_url": "https://www.business-standard.com/india-news/delhi-pollution-takes-breather-aqi-drops-to-169-transport-leads-emissions-126122900059_1.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Dec 2026 average AQI so far",
+      "value": 272,
+      "unit": "AQI",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "label": "Dec 2025 average AQI",
+      "value": 351,
+      "unit": "AQI",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     },
+     {
+      "label": "Dec 2024 average AQI",
+      "value": 294,
+      "unit": "AQI",
+      "source_url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/"
+     }
+    ],
+    "geography": "Delhi, India's capital",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "ThePrint (PTI)",
+      "title": "Delhi on course to record lowest average December AQI in 11 years, no severe air days so far",
+      "url": "https://theprint.in/india/delhi-on-course-to-record-lowest-average-december-aqi-in-11-years-no-severe-air-days-so-far/3139453/",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Delhi pollution takes breather: AQI drops to 169, transport leads emissions",
+      "url": "https://www.business-standard.com/india-news/delhi-pollution-takes-breather-aqi-drops-to-169-transport-leads-emissions-126122900059_1.html",
+      "published": "2026-12-29",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Cloud-seeding led to Delhi rain, AQI fell after exercise, say officials",
+      "url": "https://www.business-standard.com/india-news/cloud-seeding-led-to-delhi-rain-aqi-fell-after-exercise-say-officials-126122900106_1.html",
+      "published": "2026-12-29",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "rbi-bad-loans",
+    "headline": "Indian banks' bad loans fall to a multi-decade low of 1.5%",
+    "what_happened": "An RBI report released on 28 December said the share of Indian banks' loans that have gone bad fell to 1.5% at the end of September 2026, a multi-decadal low, from 1.7% in March and 2.2% a year before that. Bank lending grew faster than deposits.",
+    "why_it_matters": "Healthier banks can keep lending to families and businesses for homes, cars and new firms.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The gross NPA (bad loan) ratio of commercial banks fell to a multi-decadal low of 1.5% at end-September 2026, according to the RBI's Report on Trend and Progress of Banking in India 2025-26.",
+      "source_url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+     },
+     {
+      "fact": "The ratio was 1.7% at end-March 2026, down from 2.2% a year earlier. The net NPA ratio slipped to 0.3% in September from 0.4% in March.",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "fact": "The report said profitability and capital buffers stayed healthy despite narrower interest margins.",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "fact": "The RBI said bank balance sheets expanded healthily in 2025-26, with deposit growth picking up and broad-based acceleration in credit growth; loans and advances rose 15.4 per cent in FY26.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "The credit-deposit ratio rose to 84.1 per cent at the end of September 2026 from 81.7 per cent a year earlier.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "Net profit of scheduled commercial banks grew 7.8 per cent to Rs 4.32 lakh crore in FY26, slowing from 14.8 per cent the year before; state-owned banks beat private banks in total net profit.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "The RBI expects banks to keep facing competition from non-bank sources, so gathering deposits remains a pressure point.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "bad loan ratio Sept 2026",
+      "value": 1.5,
+      "unit": "%",
+      "source_url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+     },
+     {
+      "label": "bad loan ratio March 2026",
+      "value": 1.7,
+      "unit": "%",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "label": "bad loan ratio March 2025",
+      "value": 2.2,
+      "unit": "%",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     }
+    ],
+    "geography": "India",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "ThePrint (PTI)",
+      "title": "Bank's gross NPAs declines to multi-decadal low of 1.5 pc at end-Sep 2026: RBI",
+      "url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Banks' bad loan ratio hits multi-decadal low of 1.5% in September: RBI",
+      "url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "Banks' share of bad loans falls to 1.5% by September 2026: RBI",
+      "url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "science & tech": {
+  "label": "SCIENCE & TECH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "iss-cooling-pump",
+    "headline": "Spacewalkers fix the space station's broken cooling pump",
+    "what_happened": "On 29 December NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk finished installing a new cooling pump on the International Space Station, on their third spacewalk in a week. A pump on one of the station's two cooling systems had shut down on 21 December.",
+    "why_it_matters": "The station's two cooling loops back each other up; with both working again the crew has a safety margin.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "NASA said on Tuesday 29 December that two astronauts had installed a new cooling pump on the ISS: NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "About three hours into the third spacewalk, Mission Control said all work on the replacement pump module was complete and said: 'The pump is up and running.'",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "A pump on one of the station's two cooling systems shut down unexpectedly on 21 December. The cooling systems help regulate temperatures on board.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The second cooling loop kept working, so the station stayed stable and operational. Ground teams shut down nonessential equipment to reduce cooling demand, prioritising life support, critical electrical systems and science hardware, including freezers preserving research samples.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "NASA said the seven-person crew was safe and that restoring both loops 'will provide critical redundancy for safe operations.'",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The Christmas Eve spacewalk lasted 6 hours 20 minutes and was not finished because a clamp was stuck on a cooling line connector.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "On 27 December, in a 6 hour 9 minute spacewalk, the pair disconnected and removed the faulty pump and bolted on the replacement.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "Before restarting the pump, the 'ammonia tank assembly' had to be reintegrated into the system. On the third spacewalk the astronauts were to store the failed pump module and finish cleanup.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "It was Menon's 8th spacewalk and Kutryk's 5th, and the 289th spacewalk to build, upgrade or repair the ISS.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "The ISS orbits 370 to 460 km above Earth. Seven astronauts are aboard: three Americans, three Russians and one Canadian.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "fact": "Humans have lived continuously on the ISS since November 2000. The station is scheduled to be pushed out of orbit and crash into an ocean around 2030.",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Americans aboard",
+      "value": 3,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Russians aboard",
+      "value": 3,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Canadians aboard",
+      "value": 1,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "Christmas Eve spacewalk",
+      "value": 380,
+      "unit": "minutes",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     },
+     {
+      "label": "27 December spacewalk",
+      "value": 369,
+      "unit": "minutes",
+      "source_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     }
+    ],
+    "geography": "International Space Station, orbiting 370 to 460 km above Earth",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Two astronauts successfully replace International Space Station cooling pump",
+      "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+      "published": "2026-12-29",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Spacewalkers fix the space station's broken cooling pump",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+     ],
+     "details": []
+    }
+   }
+  ]
+ },
+ "economy": {
+  "label": "ECONOMY",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "rbi-bad-loans",
+    "headline": "Indian banks' bad loans fall to a multi-decade low of 1.5%",
+    "what_happened": "An RBI report released on 28 December said the share of Indian banks' loans that have gone bad fell to 1.5% at the end of September 2026, a multi-decadal low, from 1.7% in March and 2.2% a year before that. Bank lending grew faster than deposits.",
+    "why_it_matters": "Healthier banks can keep lending to families and businesses for homes, cars and new firms.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The gross NPA (bad loan) ratio of commercial banks fell to a multi-decadal low of 1.5% at end-September 2026, according to the RBI's Report on Trend and Progress of Banking in India 2025-26.",
+      "source_url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+     },
+     {
+      "fact": "The ratio was 1.7% at end-March 2026, down from 2.2% a year earlier. The net NPA ratio slipped to 0.3% in September from 0.4% in March.",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "fact": "The report said profitability and capital buffers stayed healthy despite narrower interest margins.",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "fact": "The RBI said bank balance sheets expanded healthily in 2025-26, with deposit growth picking up and broad-based acceleration in credit growth; loans and advances rose 15.4 per cent in FY26.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "The credit-deposit ratio rose to 84.1 per cent at the end of September 2026 from 81.7 per cent a year earlier.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "Net profit of scheduled commercial banks grew 7.8 per cent to Rs 4.32 lakh crore in FY26, slowing from 14.8 per cent the year before; state-owned banks beat private banks in total net profit.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     },
+     {
+      "fact": "The RBI expects banks to keep facing competition from non-bank sources, so gathering deposits remains a pressure point.",
+      "source_url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "bad loan ratio Sept 2026",
+      "value": 1.5,
+      "unit": "%",
+      "source_url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/"
+     },
+     {
+      "label": "bad loan ratio March 2026",
+      "value": 1.7,
+      "unit": "%",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     },
+     {
+      "label": "bad loan ratio March 2025",
+      "value": 2.2,
+      "unit": "%",
+      "source_url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html"
+     }
+    ],
+    "geography": "India",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "ThePrint (PTI)",
+      "title": "Bank's gross NPAs declines to multi-decadal low of 1.5 pc at end-Sep 2026: RBI",
+      "url": "https://theprint.in/economy/banks-gross-npas-declines-to-multi-decadal-low-of-1-5-pc-at-end-sep-2026-rbi/3138401/",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "Business Standard",
+      "title": "Banks' bad loan ratio hits multi-decadal low of 1.5% in September: RBI",
+      "url": "https://www.business-standard.com/finance/news/banks-bad-loan-ratio-hits-multi-decadal-low-of-1-5-in-september-rbi-126122801095_1.html",
+      "published": "2026-12-28",
+      "primary": true
+     },
+     {
+      "outlet": "The Tribune",
+      "title": "Banks' share of bad loans falls to 1.5% by September 2026: RBI",
+      "url": "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi",
+      "published": "2026-12-28",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
