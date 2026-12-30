@@ -1,0 +1,210 @@
+{
+ "edition": "junior-daily",
+ "date": "2026-12-31",
+ "volume": 1,
+ "issue": 45,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  RUSSIA AND UKRAINE",
+   "headline": "Russia and Ukraine Send 700 Soldiers Home Before a New Year Pause",
+   "deck": "Each side handed back 350 prisoners of war, and more swaps are planned for January.",
+   "body": [
+    "Russia and Ukraine have been at war since Russia invaded in February 2022. Soldiers caught by the other side are called prisoners of war. On Wednesday, each country sent 350 of them home, so 700 people went back to their families.",
+    "That swap was one part of a much bigger deal. It was agreed in November at talks in Abu Dhabi, a city in the United Arab Emirates, with help from the United States.",
+    "More swaps are coming. Ukraine's negotiator, David Arakhamia, said each side will free another 500 people. The last swap is expected around 7 January, and by then each side will have sent home 2,200 people.",
+    "The swap came just before a 48-hour pause in the fighting for the New Year. President Trump said he felt Russia's President Putin would like to end the war."
+   ],
+   "map": {
+    "title": "Russia and Ukraine",
+    "label_top": "RUSSIA",
+    "label_bottom": "UKRAINE",
+    "footnote": "The deal was agreed far to the south, in Abu Dhabi.",
+    "caption": "Ukraine borders Russia. The prisoners crossed between the two countries.",
+    "countries": [
+     "Russia",
+     "Ukraine"
+    ]
+   },
+   "why": "Swaps are one of the few things both sides still agree on, and each one brings soldiers home.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+     "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  UZBEKISTAN",
+   "headline": "Flamingos Rest on Desert Lakes in Uzbekistan",
+   "deck": "More than 120 of the pink birds were counted in one district.",
+   "body": [
+    "Uzbekistan is a country in Central Asia, far from any ocean. In the Khiva district, in the west, a researcher named Zakir Rajabov counted more than 120 flamingos on the lakes. About 15 years ago, he saw only one flamingo in the whole region.",
+    "Rajabov said this shows the region is creating the right conditions for the birds. Park inspectors watched over the flock so it could rest in peace.",
+    "Another researcher, To'ra Kholiqov, said migrating birds arrive tired, then rest and feed before flying on south."
+   ],
+   "chart": {
+    "title": "Flamingos in the region",
+    "subtitle": "What one researcher saw",
+    "labels": [
+     "15 years ago",
+     "Now"
+    ],
+    "values": [
+     1,
+     120
+    ],
+    "max": 140,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "About 15 years ago the researcher saw one flamingo. Now more than 120 have been counted in Khiva district."
+   },
+   "why": "Birds that fly thousands of kilometres need safe lakes to rest on along the way.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Unusually large flock of flamingos spotted on lakes in western Uzbekistan",
+     "url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "United States: Snapchat agreed to add daily time limits and fewer school-time alerts for teens.",
+    "Cuba: Pope Leo XIV asked the US and Cuba to keep talking after the US strikes on Havana."
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the 48-hour New Year pause in fighting between Russia and Ukraine holds.",
+    "The last big prisoner swap, expected around 7 January."
+   ]
+  }
+ },
+ "sources": [
+  {
+   "outlet": "CBS News",
+   "title": "Snap to pay up to $500 million and revamp Snapchat for teens in social media settlement",
+   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+   "url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+  }
+ ],
+ "threads": {
+  "lead": "russia-ukraine"
+ },
+ "play": {
+  "quiz": [
+   {
+    "q": "How many prisoners of war did each side send home on Wednesday?",
+    "options": [
+     "35",
+     "350",
+     "3,500"
+    ],
+    "answer": 1,
+    "why": "Each country sent 350 prisoners home, 700 in all.",
+    "story": "lead"
+   },
+   {
+    "q": "In which city was the prisoner deal agreed?",
+    "options": [
+     "Abu Dhabi",
+     "Kyiv",
+     "Khiva"
+    ],
+    "answer": 0,
+    "why": "The deal was agreed at talks in Abu Dhabi in November.",
+    "story": "lead"
+   },
+   {
+    "q": "In which country were the flamingos counted?",
+    "options": [
+     "Ukraine",
+     "Brazil",
+     "Uzbekistan"
+    ],
+    "answer": 2,
+    "why": "They were counted on lakes in the Khiva district of Uzbekistan.",
+    "story": "world"
+   },
+   {
+    "q": "Why do migrating birds stop on the lakes?",
+    "options": [
+     "To rest and feed",
+     "To build nests for winter",
+     "To escape the snow"
+    ],
+    "answer": 0,
+    "why": "A researcher said they arrive tired and stop to rest and feed.",
+    "story": "world"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "The New Year pause in fighting lasts 48 hours.",
+    "true": true,
+    "why": "The paper says it is a 48-hour pause.",
+    "story": "lead"
+   },
+   {
+    "claim": "About 15 years ago, the researcher saw 50 flamingos in the region.",
+    "true": false,
+    "why": "He saw only one flamingo back then.",
+    "story": "world"
+   },
+   {
+    "claim": "The United States helped arrange the prisoner deal.",
+    "true": true,
+    "why": "The deal was agreed with help from the United States.",
+    "story": "lead"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "countries": [
+     "Russia",
+     "Ukraine"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Khiva",
+    "lat": 41.38,
+    "lon": 60.36,
+    "countries": [
+     "Uzbekistan"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "world",
+    "q": "How many flamingos were counted in Khiva district?",
+    "answer": 120,
+    "prefix": "",
+    "unit": "flamingos",
+    "min": 10,
+    "max": 500,
+    "why": "More than 120 flamingos were counted on the lakes."
+   },
+   {
+    "story": "lead",
+    "q": "By the last swap, how many people will each side have sent home?",
+    "answer": 2200,
+    "prefix": "",
+    "unit": "people",
+    "min": 200,
+    "max": 6000,
+    "why": "By around 7 January each side will have sent home 2,200 people."
+   }
+  ]
+ }
+}
