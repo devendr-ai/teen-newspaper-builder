@@ -1,0 +1,820 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "ukraine-pow-swap",
+    "headline": "Russia and Ukraine swap 700 prisoners of war as a New Year truce begins",
+    "what_happened": "Russia and Ukraine each handed back 350 prisoners of war on 30 December, 700 people in all, according to Russia's defence ministry. It was the latest stage of a large exchange the United States helped arrange at talks in Abu Dhabi in November. A 48-hour pause in fighting for the New Year was due to start that evening.",
+    "why_it_matters": "Prisoner swaps are one of the few things the two sides still agree on, and they bring soldiers home to their families. More exchanges are planned in January.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Russia and Ukraine each returned 350 prisoners of war on Wednesday 30 December, 700 people in total, Russia's defence ministry said.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "The ministry said: \"Three hundred and fifty Russian service members have been returned\" and \"350 Ukrainian Armed Forces prisoners of war were handed over\" in exchange.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "It is the latest stage of a large-scale exchange; about 2,004 prisoners were exchanged in mid-December.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "The United States helped broker the exchange at talks in Abu Dhabi in November and calls it the largest of its kind.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "Trump said earlier in the week that the two-day swap would total 1,400 prisoners of war, continuing on Thursday 31 December.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "Ukrainian negotiator David Arakhamia said on Telegram that a final agreement was reached on a third phase, with an additional 500 people from each side.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "The final exchange is expected around 7 January, bringing the total to 2,200 people from each side.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "A 48-hour pause in fighting for the New Year was due to start at 2101 GMT on Wednesday 30 December, the second of three Christmas and New Year ceasefires brokered by the United States.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "Trump wrote on Truth Social: \"I get the strong feeling that President Putin would like to end the War, and see PEACE!\" after saying he had spoken to Putin.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "fact": "Ukraine and Russia have exchanged thousands of prisoners of war and fallen fighters since Russia's full invasion in February 2022.",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Prisoners returned by each side on 30 December",
+      "value": 350,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "label": "Prisoners swapped on 30 December",
+      "value": 700,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "label": "Length of the New Year pause in fighting",
+      "value": 48,
+      "unit": "hours",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     },
+     {
+      "label": "Expected total returned by each side after January",
+      "value": 2200,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     }
+    ],
+    "geography": "Russia and Ukraine; the deal was arranged at talks in Abu Dhabi, United Arab Emirates.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+      "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Russia and Ukraine swap 700 prisoners of war as a New Year truce begins",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "cuba-talks",
+    "headline": "After the Havana strikes, Trump praises talks with Cuba and the Pope calls for dialogue",
+    "what_happened": "A day after US airstrikes hit naval facilities and a shipyard in Havana, President Trump said Secretary of State Marco Rubio had held \"extremely good talks\" with figures in Havana and was speaking to them daily. On 30 December Pope Leo XIV called for a sincere and constructive dialogue between the two countries.",
+    "why_it_matters": "Talking is the main way out of a crisis like this. Leaders from the UN chief to the Pope are urging both sides to step back from more military action.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "US airstrikes hit naval facilities and a shipyard in Havana on Monday, the first direct US military attack on Cuba since the 1961 Bay of Pigs invasion.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Washington said Cuba posed a military threat; Havana rejected that claim and analysts questioned it. Cuban officials said one person was injured.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Speaking at Mar-a-Lago to Latin American leaders on Tuesday, Trump said Secretary of State Marco Rubio, a Cuban-American, had held \"extremely good talks\" with unnamed figures in Havana.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Trump said: \"Secretary Rubio has been dispatched to deliver our terms and he's been speaking to them on a daily basis, an hourly basis.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Rubio said: \"We don't want dominion. We don't want domination,\" and argued the Cuban people deserve the ability to determine who leads them.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Cuban President Miguel Diaz-Canel said he spoke by phone with Mexico's Claudia Sheinbaum and Brazil's Luiz Inacio Lula da Silva, thanking them for condemning the strikes.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "UN chief Antonio Guterres said: \"The force of law must prevail over the law of force,\" and urged all sides to step back from further military action.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "The US Federal Aviation Administration reopened most Cuban airspace, including Havana, to American airlines on Tuesday.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "At the end of his weekly general audience in the Paul VI Hall at the Vatican on 30 December, Pope Leo XIV said he was following events in Cuba with \"deep concern\".",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Pope called for \"a sincere and constructive dialogue to avert any action that could further worsen the difficult conditions\".",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Pope said: \"The welfare of the Cuban people must be at the centre of all considerations and must guide every decision.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Holy See has a long record of helping US-Cuba relations: Pope Francis was guarantor of 18 months of secret talks that led to the 2014 rapprochement.",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Year of the last direct US military attack on Cuba (Bay of Pigs)",
+      "value": 1961,
+      "unit": "",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "label": "People injured, according to Cuban officials",
+      "value": 1,
+      "unit": "person",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     }
+    ],
+    "geography": "Havana, Cuba's capital; Mar-a-Lago in Florida, United States; the Vatican in Rome.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+      "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "published": "2026-12-30",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+      "url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "After the Havana strikes, Trump praises talks with Cuba and the Pope calls for dialogue",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "oxford-heart-ai",
+    "headline": "Oxford-led team builds an AI tool that spots hidden heart risk on routine scans",
+    "what_happened": "An international team led by Oxford researchers built an AI tool that looks at ordinary CT scans of the chest and finds signs of inflammation around the heart's arteries that are invisible to the human eye. The study, in JAMA Cardiology, used scans from 19,110 patients.",
+    "why_it_matters": "It could help doctors spot people at risk of heart attacks years earlier, using scans patients already have, without extra radiation.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "An international team led by Oxford researchers developed an AI tool that could help doctors spot heart and blood vessel risks years before serious problems occur.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "It analyses routine non-contrast CT scans, the kind already used to measure calcium in the coronary arteries.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "It detects subtle changes in the fatty tissue around the arteries that supply the heart, which show inflammation and are invisible to the human eye.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "No dye injection, extra imaging or additional radiation is needed.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "The study, published in November 2026 in JAMA Cardiology, involved 27 institutions in the UK, continental Europe, the US and Australia.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "It used scans from 19,110 patients taken between 2010 and 2021, followed for a median of 6.7 years.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "More than half of the heart attacks and other major heart events happened in patients with little or no calcium build-up in their arteries.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "Co-lead author Dr Kenneth Chan said: \"A calcium score of zero is reassuring, but it does not mean that someone has no risk of a future heart attack.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "fact": "More research is needed to find out whether it could be used to screen people without symptoms.",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Patients whose scans were used",
+      "value": 19110,
+      "unit": "patients",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     },
+     {
+      "label": "Institutions involved",
+      "value": 27,
+      "unit": "institutions",
+      "source_url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+     }
+    ],
+    "geography": "University of Oxford, England, with institutions in Europe, the US and Australia.",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
+      "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "uzbek-flamingos",
+    "headline": "An unusually large flock of flamingos rests on lakes in western Uzbekistan",
+    "what_happened": "More than 120 flamingos were counted on lakes in the Khiva district of western Uzbekistan, a researcher at Khorezm National Nature Park said. About 15 years ago he saw only one flamingo in the region.",
+    "why_it_matters": "Migrating birds need wetlands to rest and feed on long journeys south, and the sighting suggests the region's lakes are now giving them what they need.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Zakir Rajabov, a researcher at Khorezm National Nature Park, said more than 120 flamingos were counted on lakes in the Khiva district.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Rajabov said that about 15 years earlier he had seen only one flamingo in the region.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Rajabov said: \"What does that tell us? That we're creating the right conditions for these birds here in our region.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Park inspectors watched over the flock so the birds could rest undisturbed.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Researcher To'ra Kholiqov said migrating birds arrive exhausted and stop to rest and feed before continuing south; flocks return north in spring.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Some wetlands in the region are fed by water draining from farm fields; the irrigation that helped shrink the Aral Sea has also kept other lakes going.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Lake Dengizkul in the Kyzylkum Desert dried up completely by the mid-1950s, began refilling in 1966, and in 2001 became Uzbekistan's first internationally recognised (Ramsar) wetland.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "fact": "Environmental specialist Khalilulla Sherimbetov said the weather decides whether birds keep flying south or stay for the winter.",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Flamingos counted in Khiva district",
+      "value": 120,
+      "unit": "birds",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     },
+     {
+      "label": "Flamingos the researcher saw about 15 years earlier",
+      "value": 1,
+      "unit": "bird",
+      "source_url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan"
+     }
+    ],
+    "geography": "Khiva district, Khorezm region, western Uzbekistan, Central Asia, near the Aral Sea region and Kyzylkum Desert.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Unusually large flock of flamingos spotted on lakes in western Uzbekistan",
+      "url": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "rio-heatwave",
+    "headline": "Rio de Janeiro faces power cuts in a heatwave before New Year",
+    "what_happened": "Temperatures around 40 degrees Celsius left districts of Rio de Janeiro, including Copacabana and Leme, with power cuts lasting hours, some for more than 48 hours. The power company blamed an overloaded grid.",
+    "why_it_matters": "Heat drives everyone to switch on fans and air conditioners at once, which can overload a city's power network.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Temperatures in Rio de Janeiro reached around 40 degrees Celsius.",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     },
+     {
+      "fact": "Districts including Leme and Copacabana faced power cuts lasting hours, in some cases more than 48 hours as of Tuesday.",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     },
+     {
+      "fact": "The electricity company Light said the cuts were caused by an overload on the power grid.",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     },
+     {
+      "fact": "Rio returned to heat level 4 after almost six days on its maximum alert level.",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     },
+     {
+      "fact": "Shop owners reported heavy losses in the busy days before New Year; one supermarket ran a cash register from a car's power.",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Temperature",
+      "value": 40,
+      "unit": "degrees Celsius",
+      "source_url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     }
+    ],
+    "geography": "Rio de Janeiro, Brazil; Copacabana and Leme districts by the Atlantic Ocean.",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
+      "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "leeds-hull",
+    "headline": "Leeds thrash Hull City 5-0 to move fourth in the Premier League",
+    "what_happened": "Leeds United won 5-0 at Hull City's MKM Stadium, with Anton Stach scoring twice, to move up to fourth in the Premier League.",
+    "why_it_matters": "A big away win in a local derby.",
+    "importance": 4,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Leeds United beat Hull City 5-0 at the MKM Stadium in Hull.",
+      "source_url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+     },
+     {
+      "fact": "Scorers: Dominic Calvert-Lewin (penalty, 5 minutes), James Justin (37), Nico Elvedi (40) and Anton Stach (80 and 87).",
+      "source_url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+     },
+     {
+      "fact": "The win moved Leeds up to fourth in the Premier League.",
+      "source_url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+     },
+     {
+      "fact": "Leeds manager Daniel Farke called it \"a top performance, a clean sheet and a proper scoreline.\"",
+      "source_url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+     }
+    ],
+    "numbers": [],
+    "geography": "Hull, England",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Sky Sports",
+      "title": "Hull City 0-5 Leeds: Daniel Farke's side score five in dominant derby display to move fourth in Premier League",
+      "url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "snap-settlement",
+    "headline": "Snapchat agrees to limits for teen users and to pay up to $500 million to US states",
+    "what_happened": "Snap, the company behind Snapchat, agreed to settle claims by dozens of US states that it designed the app to addict young users. It will pay $350 million, rising to as much as $500 million if more states join, and add default daily time limits, fewer school-hour notifications and nighttime limits for users aged 13 to 17. The deal needs court approval.",
+    "why_it_matters": "It changes how a popular app works for millions of teenagers and gives parents more control, following a similar settlement by Meta in August.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Snap will pay $350 million to participating states, which could rise to as much as $500 million if other jurisdictions join.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "The settlement is with attorneys general in 38 states and Washington, D.C., takes effect on February 1, 2027, and is subject to court approval.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Dozens of states alleged that Snap designed Snapchat to addict young users.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "For users aged 13 to 17, Snapchat must add age verification, stronger teen-account protections and stronger parental controls, including over content recommendations.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Snapchat must add default daily time limits, reduced notifications during school hours and nighttime access limits for teen users.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Children and parents will be able to control or turn off features that cause \"addictive and compulsive use,\" such as Snapstreaks.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "States may use the money for youth mental health services, digital wellness and other purposes.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Snap general counsel Zachary Briers said: \"Today's agreement introduces stronger protections for teens and more control for parents.\"",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "New Hampshire Governor Kelly Ayotte said: \"Snapchat targeted our kids while lying to the public about the inherent dangers of its platform.\"",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Meta agreed in August to pay more than $17 billion to 47 states over claims it used its platforms to ensnare young users.",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "fact": "Snapchat will cap total use for users under 18 at 90 minutes per day, AFP reported.",
+      "source_url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+     },
+     {
+      "fact": "If TikTok and YouTube accept comparable terms, the time limit would drop to one hour per day on Snapchat, Instagram and Facebook, AFP reported.",
+      "source_url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+     },
+     {
+      "fact": "Texas, Florida and New Mexico are among the states that have not signed, AFP reported.",
+      "source_url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+     },
+     {
+      "fact": "Snap is due in court on February 3 in Oakland, alongside Meta, TikTok and YouTube, in a lawsuit brought by two school districts.",
+      "source_url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+     },
+     {
+      "fact": "The company did not admit to any wrongdoing as part of the settlement.",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Snap's payment to participating states",
+      "value": 350,
+      "unit": "million dollars",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "label": "Most Snap could pay if more states join",
+      "value": 500,
+      "unit": "million dollars",
+      "source_url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+     },
+     {
+      "label": "Daily use cap for under-18s, per AFP",
+      "value": 90,
+      "unit": "minutes",
+      "source_url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+     }
+    ],
+    "geography": "United States; the school-district case is in Oakland, California.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "Snap to pay up to $500 million and revamp Snapchat for teens in social media settlement",
+      "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+      "published": "2026-12-30",
+      "primary": true
+     },
+     {
+      "outlet": "France 24 (AFP)",
+      "title": "Snapchat unveils settlement with US states in youth addiction suit",
+      "url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit",
+      "published": "2026-12-30",
+      "primary": true
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits",
+      "published": "2026-12-30",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "cuba-talks",
+    "headline": "After the Havana strikes, Trump praises talks with Cuba and the Pope calls for dialogue",
+    "what_happened": "A day after US airstrikes hit naval facilities and a shipyard in Havana, President Trump said Secretary of State Marco Rubio had held \"extremely good talks\" with figures in Havana and was speaking to them daily. On 30 December Pope Leo XIV called for a sincere and constructive dialogue between the two countries.",
+    "why_it_matters": "Talking is the main way out of a crisis like this. Leaders from the UN chief to the Pope are urging both sides to step back from more military action.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "US airstrikes hit naval facilities and a shipyard in Havana on Monday, the first direct US military attack on Cuba since the 1961 Bay of Pigs invasion.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Washington said Cuba posed a military threat; Havana rejected that claim and analysts questioned it. Cuban officials said one person was injured.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Speaking at Mar-a-Lago to Latin American leaders on Tuesday, Trump said Secretary of State Marco Rubio, a Cuban-American, had held \"extremely good talks\" with unnamed figures in Havana.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Trump said: \"Secretary Rubio has been dispatched to deliver our terms and he's been speaking to them on a daily basis, an hourly basis.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Rubio said: \"We don't want dominion. We don't want domination,\" and argued the Cuban people deserve the ability to determine who leads them.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "Cuban President Miguel Diaz-Canel said he spoke by phone with Mexico's Claudia Sheinbaum and Brazil's Luiz Inacio Lula da Silva, thanking them for condemning the strikes.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "UN chief Antonio Guterres said: \"The force of law must prevail over the law of force,\" and urged all sides to step back from further military action.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "The US Federal Aviation Administration reopened most Cuban airspace, including Havana, to American airlines on Tuesday.",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "fact": "At the end of his weekly general audience in the Paul VI Hall at the Vatican on 30 December, Pope Leo XIV said he was following events in Cuba with \"deep concern\".",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Pope called for \"a sincere and constructive dialogue to avert any action that could further worsen the difficult conditions\".",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Pope said: \"The welfare of the Cuban people must be at the centre of all considerations and must guide every decision.\"",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     },
+     {
+      "fact": "The Holy See has a long record of helping US-Cuba relations: Pope Francis was guarantor of 18 months of secret talks that led to the 2014 rapprochement.",
+      "source_url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Year of the last direct US military attack on Cuba (Bay of Pigs)",
+      "value": 1961,
+      "unit": "",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     },
+     {
+      "label": "People injured, according to Cuban officials",
+      "value": 1,
+      "unit": "person",
+      "source_url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+     }
+    ],
+    "geography": "Havana, Cuba's capital; Mar-a-Lago in Florida, United States; the Vatican in Rome.",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+      "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "published": "2026-12-30",
+      "primary": true
+     },
+     {
+      "outlet": "Euronews",
+      "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+      "url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "After the Havana strikes, Trump praises talks with Cuba and the Pope calls for dialogue",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+      "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+     ],
+     "details": []
+    }
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "delimitation-commission",
+    "headline": "India sets up a commission to redraw election maps and add Lok Sabha seats",
+    "what_happened": "On 30 December the government set up the Delimitation Commission, headed by retired Supreme Court judge Satish Chandra Sharma, for a two-year term. It will fix the number of seats and redraw constituency boundaries under new laws that let the Lok Sabha grow from 543 seats to as many as 850, with one-third reserved for women.",
+    "why_it_matters": "How seats are shared decides how much say each part of India has in Parliament, and the new maps are meant to be ready ahead of the 2029 general election.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Delimitation means redrawing electoral boundaries and readjusting the number of seats so that each vote carries broadly equal weight, wherever a citizen lives.",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     },
+     {
+      "fact": "The government set up the Delimitation Commission, headed by retired Supreme Court judge Justice Satish Chandra Sharma.",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     },
+     {
+      "fact": "Its members include Chief Election Commissioner Gyanesh Kumar and the state election commissioners of the states concerned.",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     },
+     {
+      "fact": "The commission has a two-year term and will fix the number of seats and redraw constituency boundaries.",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     },
+     {
+      "fact": "The government aims for one-third reservation for women by the 2029 election cycle.",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     },
+     {
+      "fact": "The Lok Sabha currently has 543 seats; under the new laws its maximum strength rises to 850 members.",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "fact": "Examples of the new seat numbers: Maharashtra from 48 to 72, Bihar from 40 to 60, Tamil Nadu from 39 to 59 and Karnataka from 28 to 42.",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "fact": "One-third of the seats in the Lok Sabha and State Assemblies will be reserved for women.",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "fact": "The share of Lok Sabha seats among states stays linked to the 1971 Census; boundaries will use the latest published Census, currently 2011.",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "fact": "The bills passed the Lok Sabha on 1 December and the Rajya Sabha on 3 December, and received the President's assent on 12 December 2026.",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Lok Sabha seats now",
+      "value": 543,
+      "unit": "seats",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "label": "Most Lok Sabha seats under new law",
+      "value": 850,
+      "unit": "seats",
+      "source_url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     },
+     {
+      "label": "Commission term",
+      "value": 2,
+      "unit": "years",
+      "source_url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+     }
+    ],
+    "geography": "India; New Delhi (Parliament).",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "Govt set up Delimitation Commission, names former SC judge as chief",
+      "url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief",
+      "published": "2026-12-30",
+      "primary": true
+     },
+     {
+      "outlet": "DD News",
+      "title": "Delimitation and Women's Reservation: What the New Laws Mean for India's Electoral System",
+      "url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/",
+      "published": "2026-12-16",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "India sets up a commission to redraw election maps and add Lok Sabha seats",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief",
+      "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "india-ipo-record",
+    "headline": "Companies raise a record Rs 1.97 lakh crore on India's share market in 2026",
+    "what_happened": "Companies listing on India's stock exchanges for the first time raised a record Rs 1.97 lakh crore in 2026, the third year in a row of record fundraising.",
+    "why_it_matters": "An IPO is when a company first sells shares to the public; more people are now taking part.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India's IPO market raised a record Rs 1.97 lakh crore in 2026 as investor participation broadened.",
+      "source_url": "https://tribuneindia.com/news/business/indias-ipo-market-raises-record-rs-1-97-lakh-crore-in-2026-as-investor-participation-broadens"
+     },
+     {
+      "fact": "It was the third consecutive year of record IPO fundraising.",
+      "source_url": "https://tribuneindia.com/news/business/indias-ipo-market-raises-record-rs-1-97-lakh-crore-in-2026-as-investor-participation-broadens"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Raised in IPOs in 2026",
+      "value": 1.97,
+      "unit": "lakh crore rupees",
+      "source_url": "https://tribuneindia.com/news/business/indias-ipo-market-raises-record-rs-1-97-lakh-crore-in-2026-as-investor-participation-broadens"
+     }
+    ],
+    "geography": "India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "The Tribune",
+      "title": "India's IPO market raises record Rs 1.97 lakh crore in 2026 as investor participation broadens",
+      "url": "https://tribuneindia.com/news/business/indias-ipo-market-raises-record-rs-1-97-lakh-crore-in-2026-as-investor-participation-broadens",
+      "published": "2026-12-30",
+      "primary": false
+     }
+    ]
+   },
+   {
+    "id": "spicejet-suspension",
+    "headline": "SpiceJet extends its flight suspension as money troubles deepen",
+    "what_happened": "Indian airline SpiceJet extended the temporary suspension of its scheduled flights until 21 January 2027.",
+    "why_it_matters": "Travellers who booked with the airline face disruption.",
+    "importance": 5,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "SpiceJet extended the temporary suspension of its scheduled flight operations until January 21, 2027, as its financial woes deepened.",
+      "source_url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen"
+     }
+    ],
+    "numbers": [],
+    "geography": "India",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen",
+      "published": "2026-12-30",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}
