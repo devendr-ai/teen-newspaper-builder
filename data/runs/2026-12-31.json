@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-31",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {"status": "passed", "reason": "", "poster": null},
+  "junior-daily": {"status": "passed", "reason": "", "poster": null},
+  "young-global-citizen": {"status": "passed", "reason": "", "poster": null}
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {"headline": "After the Havana strikes, Trump praises talks with Cuba and the Pope calls for dialogue", "status": "no_new_details", "source_urls": ["https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry", "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"]},
+   {"headline": "India sets up a commission to redraw election maps and add Lok Sabha seats", "status": "no_new_details", "source_urls": ["https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"]},
+   {"headline": "Russia and Ukraine swap 700 prisoners of war as a New Year truce begins", "status": "no_new_details", "source_urls": ["https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"]}
+  ],
+  "note": "Primary pages were read in full during research; their details are already in key_facts."
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "edition": "breakfast-table",
+ "date": "2026-12-31",
+ "volume": 1,
+ "issue": 41,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  UNITED STATES",
+   "headline": "Snapchat Will Set Daily Time Limits for Teens",
+   "deck": "A deal with US states also means quieter phones in class and at night.",
+   "body": [
+    "Snapchat is an app many teenagers use to chat and share photos. Dozens of US states said its makers designed it to keep young people hooked. On Wednesday, Snap, the company behind it, agreed to a settlement: it will change the app and pay money instead of going to trial.",
+    "For users aged 13 to 17, the app will have daily time limits switched on from the start, fewer alerts during school hours and limits at night. Parents get more control, and families can turn off features such as Snapstreaks.",
+    "Snap will pay $350 million, or up to $500 million if more states join. A court must still approve the deal, which starts on 1 February 2027. States can spend the money on mental health help for young people.",
+    "Snap did not admit doing anything wrong. Its lawyer said the deal gives teens stronger protections and parents more control. New Hampshire's governor said Snapchat had targeted children while hiding the app's dangers."
+   ],
+   "map": {
+    "title": "Where the deal applies",
+    "label_top": "UNITED STATES",
+    "label_bottom": "WASHINGTON, D.C.",
+    "footnote": "Texas, Florida and New Mexico have not signed.",
+    "caption": "The settlement is with 38 states and Washington, D.C.",
+    "countries": [
+     "United States"
+    ]
+   },
+   "why": "Screen time is a daily question in many homes, and this changes the rules the app itself must follow.",
+   "sources": [
+    {
+     "outlet": "CBS News",
+     "title": "Snap to pay up to $500 million and revamp Snapchat for teens in social media settlement",
+     "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+    },
+    {
+     "outlet": "France 24 (AFP)",
+     "title": "Snapchat unveils settlement with US states in youth addiction suit",
+     "url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  UKRAINE",
+   "headline": "Families Welcome Soldiers Home in a Prisoner Swap",
+   "deck": "Russia and Ukraine each freed 350 captured soldiers on Wednesday.",
+   "body": [
+    "When soldiers are captured in a war, they become prisoners of war. On Wednesday, Russia and Ukraine each handed back 350 of them, so 700 people in total could go home.",
+    "The swap is one step in a much bigger plan, agreed in November at talks in Abu Dhabi with help from the United States. About 2,004 prisoners were already exchanged in mid-December. Ukraine's negotiator said each side will free 500 more, with a final swap expected around 7 January. By then, each side will have sent home 2,200 people.",
+    "The swap came just before a 48-hour pause in the fighting for the New Year, the second of three holiday pauses the US helped arrange."
+   ],
+   "chart": {
+    "title": "Two big prisoner swaps",
+    "subtitle": "Prisoners exchanged in total",
+    "labels": [
+     "Mid-December",
+     "30 December"
+    ],
+    "values": [
+     2004,
+     700
+    ],
+    "max": 2400,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "About 2,004 prisoners were exchanged in mid-December, and 700 on 30 December."
+   },
+   "connect": "Russia invaded Ukraine in February 2022. Since then, the two countries have swapped thousands of prisoners, one of the few things they still agree to do.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+     "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  CUBA",
+   "headline": "After the Havana Strikes, the Talking Begins",
+   "deck": "Trump says talks with Cuba are going well, and the Pope asks both sides to keep at it.",
+   "body": [
+    "On Monday, US jets struck a navy shipyard in Havana, Cuba's capital. The US said Cuba was a military threat; Cuba rejected that, and Cuban officials said one person was hurt.",
+    "On Tuesday, President Trump said Secretary of State Marco Rubio had held very good talks with people in Havana. Rubio is Cuban-American, and Trump said he was delivering America's terms and talking to them every day. Rubio said the US does not want to rule Cuba, but wants Cubans to choose their own leaders.",
+    "On Wednesday, Pope Leo XIV said he was watching with deep concern. He asked for honest talks and said the welfare of Cuba's people must come first."
+   ],
+   "why": "When a crisis starts, talking is how families on both sides get back to calm days.",
+   "also": [
+    "Most of Cuba's airspace reopened to American airlines on Tuesday.",
+    "Snap and other app makers are due in court in Oakland, California, on 3 February, in a case brought by two school districts."
+   ],
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+     "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+     "url": "https://www.euronews.com/2026/12/30/pope-leo-xiv-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty"
+    },
+    {
+     "outlet": "France 24 (AFP)",
+     "title": "Snapchat unveils settlement with US states in youth addiction suit",
+     "url": "https://www.france24.com/en/live-news/20261230-snapchat-unveils-settlement-with-us-states-in-youth-addiction-suit"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Science: An Oxford-led team built an AI tool that finds hidden signs of heart trouble on ordinary chest scans, studied in 19,110 patients.",
+    "Brazil: A heatwave of around 40 degrees Celsius overloaded Rio de Janeiro's power grid, leaving some homes without electricity for more than 48 hours."
+   ]
+  },
+  "discussion": {
+   "title": "TALK ABOUT IT",
+   "body": [
+    "Should an app decide how long you can use it each day?",
+    "Why do you think the deal sends fewer alerts during school hours?",
+    "Why might it matter that every vote counts about the same?"
+   ],
+   "sources": []
+  },
+  "india": {
+   "kicker": "INDIA  •  PARLIAMENT",
+   "headline": "India Starts Redrawing Its Election Map",
+   "deck": "A new commission will decide how many MPs each area gets.",
+   "body": [
+    "India's people choose MPs for the Lok Sabha, the main house of Parliament, and each MP stands for one area, called a constituency. Redrawing those areas and their numbers is called delimitation. The idea is that each vote carries about the same weight, wherever a person lives.",
+    "On Wednesday the government set up a Delimitation Commission to do that job. It is led by a retired Supreme Court judge, Satish Chandra Sharma, and includes India's chief election commissioner, Gyanesh Kumar. It has two years.",
+    "New laws passed this month let the Lok Sabha grow from 543 seats to as many as 850. Bihar, for example, goes from 40 seats to 60. One-third of seats will be kept for women. The President signed the laws on 12 December, after both houses of Parliament passed them."
+   ],
+   "why": "The number of seats an area gets decides how loudly its families are heard in Parliament.",
+   "sources": [
+    {
+     "outlet": "The Tribune",
+     "title": "Govt set up Delimitation Commission, names former SC judge as chief",
+     "url": "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief"
+    },
+    {
+     "outlet": "DD News",
+     "title": "Delimitation and Women's Reservation: What the New Laws Mean for India's Electoral System",
+     "url": "https://ddnews.gov.in/en/delimitation-and-womens-reservation-what-the-new-laws-mean-for-indias-electoral-system/"
+    }
+   ]
+  },
+  "sports": {
+   "title": "FOOTBALL",
+   "body": "<b>Leeds hit five!</b> Leeds United beat Hull City 5-0 at Hull's MKM Stadium, with Anton Stach scoring twice near the end. The win lifted Leeds to fourth in the Premier League. Manager Daniel Farke called it \"a top performance.\"",
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "title": "Hull City 0-5 Leeds: Daniel Farke's side score five in dominant derby display to move fourth in Premier League",
+     "url": "https://www.skysports.com/football/news/13626737/hull-city-0-5-leeds-daniel-farkes-side-score-five-in-dominant-derby-display-to-move-fourth-in-premier-league"
+    }
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "Whether the 48-hour New Year pause in fighting between Russia and Ukraine holds.",
+    "Whether more US states, such as Texas or Florida, join the Snapchat deal."
+   ]
+  },
+  "quote": {
+   "text": "A new year is a good time to talk about the rules we live by.",
+   "by": ""
+  }
+ },
+ "sources": [
+  {
+   "outlet": "Euronews",
+   "title": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
+   "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
+   "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+  }
+ ],
+ "threads": {
+  "world": "russia-ukraine"
+ },
+ "play": {
+  "quiz": [
+   {
+    "q": "Which teen users get the new Snapchat limits?",
+    "options": [
+     "Ages 6 to 9",
+     "Ages 13 to 17",
+     "Ages 18 to 25"
+    ],
+    "answer": 1,
+    "why": "The changes are for users aged 13 to 17.",
+    "story": "lead"
+   },
+   {
+    "q": "What will Snapchat send fewer of during school hours?",
+    "options": [
+     "Notifications",
+     "Photos",
+     "Emails"
+    ],
+    "answer": 0,
+    "why": "The deal means fewer alerts during school hours.",
+    "story": "lead"
+   },
+   {
+    "q": "Who did President Trump say is carrying US terms to Havana?",
+    "options": [
+     "Pope Leo XIV",
+     "Antonio Guterres",
+     "Marco Rubio"
+    ],
+    "answer": 2,
+    "why": "Trump said Secretary of State Marco Rubio is delivering the terms and talking to Havana every day.",
+    "story": "us"
+   },
+   {
+    "q": "How many seats does the Lok Sabha have now?",
+    "options": [
+     "543",
+     "850",
+     "1,971"
+    ],
+    "answer": 0,
+    "why": "The Lok Sabha has 543 seats now, and the new laws let it grow to as many as 850.",
+    "story": "india"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "Snap will pay at least $350 million under the deal.",
+    "true": true,
+    "why": "Snap will pay $350 million, or up to $500 million if more states join.",
+    "story": "lead"
+   },
+   {
+    "claim": "Russia and Ukraine each freed 3,500 soldiers on Wednesday.",
+    "true": false,
+    "why": "Each side freed 350 soldiers on Wednesday.",
+    "story": "world"
+   },
+   {
+    "claim": "India's new Delimitation Commission has two years to do its work.",
+    "true": true,
+    "why": "The paper says the commission has two years.",
+    "story": "india"
+   }
+  ],
+  "where": [
+   {
+    "story": "world",
+    "place": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "countries": [
+     "Russia",
+     "Ukraine"
+    ]
+   },
+   {
+    "story": "us",
+    "place": "Havana",
+    "lat": 23.11,
+    "lon": -82.37,
+    "countries": [
+     "Cuba",
+     "United States"
+    ]
+   },
+   {
+    "story": "india",
+    "place": "New Delhi",
+    "lat": 28.61,
+    "lon": 77.21,
+    "countries": [
+     "India"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "At most, how many millions of dollars could Snap pay US states?",
+    "answer": 500,
+    "prefix": "$",
+    "unit": "million",
+    "min": 50,
+    "max": 2000,
+    "why": "Snap will pay $350 million, rising to up to $500 million if more states join."
+   },
+   {
+    "story": "india",
+    "q": "Under the new laws, up to how many seats can the Lok Sabha have?",
+    "answer": 850,
+    "prefix": "",
+    "unit": "seats",
+    "min": 300,
+    "max": 1500,
+    "why": "The Lok Sabha can grow from 543 seats to as many as 850."
+   }
+  ],
+  "brief": {
+   "format": 2,
+   "lines": [
+    {
+     "who": "maya",
+     "text": "Good morning! This is The Breakfast Table for Thursday, 31 December 2026, the last day of the year. Today: new screen rules for Snapchat, talks after the Havana strikes, and India's election map.",
+     "section": "welcome"
+    },
+    {
+     "who": "maya",
+     "text": "Let's start with an app lots of teenagers use. Snapchat is for chatting and sharing photos. Dozens of US states said its makers designed it to keep young people hooked.",
+     "section": "story",
+     "story": "lead",
+     "chapter": "Snapchat's new limits"
+    },
+    {
+     "who": "sam",
+     "text": "So what did the company do?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "On Wednesday, Snap, the company behind it, agreed to a settlement. That means it will change the app and pay money instead of going to trial. It will pay 350 million dollars, or up to 500 million if more states join.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "What actually changes for teens?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "For users aged 13 to 17, daily time limits will be switched on from the start. There will be fewer alerts during school hours, and limits at night. Parents get more control, and families can turn off features such as Snapstreaks.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "When does it start?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "A court must still approve the deal. If it does, it starts on 1 February 2027.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Now to Cuba. On Monday, US jets struck a navy shipyard in Havana, Cuba's capital. The US said Cuba was a military threat. Cuba rejected that, and Cuban officials said one person was hurt.",
+     "section": "story",
+     "story": "us",
+     "chapter": "Talks after Havana"
+    },
+    {
+     "who": "sam",
+     "text": "Is anyone talking to each other now?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Yes. President Trump said Secretary of State Marco Rubio, who is Cuban-American, had held very good talks with people in Havana. Trump said Rubio was delivering America's terms and talking to them every day.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "What does Rubio want?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Rubio said the US does not want to rule Cuba, but wants Cubans to choose their own leaders. And on Wednesday, Pope Leo XIV said he was watching with deep concern. He asked for honest talks and said the welfare of Cuba's people must come first.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Finally, India. People choose MPs for the Lok Sabha, the main house of Parliament. Each MP stands for one area, called a constituency.",
+     "section": "story",
+     "story": "india",
+     "chapter": "India's new map"
+    },
+    {
+     "who": "sam",
+     "text": "And something is changing about those areas?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "Yes. Redrawing them is called delimitation. The idea is that each vote carries about the same weight, wherever a person lives. On Wednesday the government set up a commission to do it, led by a retired Supreme Court judge, Satish Chandra Sharma. It has two years.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Will there be more MPs?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "New laws let the Lok Sabha grow from 543 seats to as many as 850. Bihar, for example, goes from 40 seats to 60. And one-third of seats will be kept for women.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Which teen users get the new Snapchat limits?",
+     "section": "quiz_question",
+     "quiz": 0
+    },
+    {
+     "who": "maya",
+     "text": "Ages 13 to 17 The changes are for users aged 13 to 17.",
+     "section": "quiz_answer",
+     "quiz": 0
+    },
+    {
+     "who": "sam",
+     "text": "How many seats does the Lok Sabha have now?",
+     "section": "quiz_question",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "543 The Lok Sabha has 543 seats now, and the new laws let it grow to as many as 850.",
+     "section": "quiz_answer",
+     "quiz": 3
+    },
+    {
+     "who": "maya",
+     "text": "Should an app decide how long you can use it each day?",
+     "section": "discussion"
+    },
+    {
+     "who": "sam",
+     "text": "That's all for today, and for this year. Happy New Year, and see you tomorrow!",
+     "section": "close"
+    }
+   ]
+  }
+ }
+}
