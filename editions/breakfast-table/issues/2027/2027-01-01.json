@@ -1,0 +1,449 @@
+{
+ "edition": "breakfast-table",
+ "date": "2027-01-01",
+ "volume": 1,
+ "issue": 42,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  INDIA",
+   "headline": "Snow Slide Buries a Kashmir Village in a Fierce Winter Storm",
+   "deck": "At least 65 people died in the Gurez valley, and rescue teams are on their way.",
+   "body": [
+    "An avalanche is a huge slide of snow down a mountain. Late on Sunday, one buried a village in the Gurez valley, in Indian-administered Kashmir, near the border with Pakistan. Officials said on Thursday that at least 65 people died and dozens are missing.",
+    "Phone lines were down, so news took days to arrive. Chief Minister Omar Abdullah said rescue teams were rushed there. In Srinagar, people protested what they called a slow response.",
+    "This is the region's worst winter storm in more than half a century, with heavy snow and rain since Friday. The weather office linked it to a weather system called a western disturbance, which pulls warm, wet air from the Arabian Sea. The storm has cut power, blocked big roads and left tens of thousands of tourists and residents stuck."
+   ],
+   "map": {
+    "title": "Where the snow fell",
+    "label_top": "PAKISTAN",
+    "label_bottom": "INDIA",
+    "footnote": "Protests about the slow response took place in Srinagar.",
+    "caption": "Gurez is in Kashmir, close to the border with Pakistan.",
+    "countries": [
+     "India",
+     "Pakistan"
+    ],
+    "place": "Srinagar"
+   },
+   "why": "When roads, power and phones are cut, families can be stuck for days and help is slow to arrive.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  IRAN",
+   "headline": "Oil Prices Jump After Talk of New Attacks on Iran",
+   "deck": "A barrel of Brent oil rose to $88.83 on the last day of the year.",
+   "body": [
+    "Oil is bought and sold around the world every day. On Thursday its price jumped more than 5% after The New York Times reported that President Trump was weighing new attacks on Iran. The report said he had not made a final decision.",
+    "Iran matters for oil because of the Strait of Hormuz, a narrow sea passage. About a fifth of the world's oil normally sails through it, but Iran has limited ships there during a war that began on 28 February.",
+    "Prices swing quickly. On Wednesday oil had fallen about 3%, after US oil stocks unexpectedly rose. Even so, Brent oil has risen about 46% this year, and energy costs from the Iran war are one reason prices in shops have been rising."
+   ],
+   "chart": {
+    "title": "Oil prices on Thursday",
+    "subtitle": "Dollars for one barrel",
+    "labels": [
+     "Brent oil",
+     "US oil (WTI)"
+    ],
+    "values": [
+     88.83,
+     80.58
+    ],
+    "max": 100,
+    "value_prefix": "$",
+    "highlight_after": 0,
+    "caption": "Brent rose to $88.83 a barrel and US WTI oil to $80.58 on Thursday morning."
+   },
+   "connect": "The Strait of Hormuz lies between Iran and the Arabian Peninsula. Ships carrying oil from the Gulf must pass through it to reach the open sea.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Oil prices jump more than 5% as crude heads for biggest annual gain in five years",
+     "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+    }
+   ]
+  },
+  "us": {
+   "kicker": "UNITED STATES  •  CALIFORNIA",
+   "headline": "A Giant Storm Soaks California and the Rose Parade Waits",
+   "deck": "Floods, mudslide warnings and blizzards changed New Year plans.",
+   "body": [
+    "Every New Year's Day, Pasadena, California, holds the Rose Parade. This year officials postponed the 138th parade, because the forecast was wet and windy.",
+    "The storm was already huge. San Francisco's airport had its wettest hour ever, about 1.5 inches of rain. Some Marin County streets were under 3 feet of water, and parts of Los Angeles County could get more than a foot of rain by Saturday.",
+    "In the Sierra Nevada mountains, up to 3 inches of snow could fall an hour. People living on Los Angeles hillsides burned by past wildfires were warned that they might have to leave, because wet, bare ground can slide."
+   ],
+   "why": "Storms like this change family plans, close roads and ask people to be ready to leave home quickly.",
+   "also": [
+    "President Trump signed a law banning cars linked to China from the US for at least 15 years.",
+    "The Rose Bowl game between Texas and Wake Forest was still set for Friday at 5 p.m."
+   ],
+   "sources": [
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+     "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+    },
+    {
+     "outlet": "NPR",
+     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+    },
+    {
+     "outlet": "PBS NewsHour",
+     "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "Hong Kong: The city welcomed 2027 with 50,000 fireworks fired from 23 boats, the largest show in its history.",
+    "Portugal: A 10-cent refund for every returned bottle helped people recycle about 40,000 tonnes of bottles in 2026."
+   ]
+  },
+  "discussion": {
+   "title": "TALK ABOUT IT",
+   "body": [
+    "What would your family pack if a big storm cut your road for days?",
+    "Is it a good idea for banks to stop text alerts for small payments?",
+    "How could a price change far away reach your kitchen table?"
+   ],
+   "sources": []
+  },
+  "india": {
+   "kicker": "INDIA  •  NEW RULES",
+   "headline": "New Year, New Rules for Bank Texts and Travel Bags",
+   "deck": "Small changes from 1 January reach phones, bank accounts and suitcases.",
+   "body": [
+    "When someone pays by card or phone, their bank often sends a text message, called an SMS alert. From January 2027, big banks such as SBI, HDFC and ICICI will stop SMS alerts for payments of Rs 500 or less. Free email alerts will continue for every payment.",
+    "Other bank rules change too. Bank staff and recovery agents, who chase people for unpaid loans, may now call only between 8 am and 7 pm. Messaging apps such as WhatsApp must check that the phone's registered SIM card is inside before opening a new account.",
+    "Fliers face a new rule as well. From 1 January, passengers may carry no more than two power banks, under rules from the International Air Transport Association. Power-bank batteries store a lot of energy in a small space and can catch fire if they overheat."
+   ],
+   "why": "Rules like these decide which messages land on a parent's phone and what goes into a family's travel bag.",
+   "sources": [
+    {
+     "outlet": "Business Standard",
+     "title": "January 1, 2027 rule changes: Banking, travel, Aadhaar and online shopping",
+     "url": "https://www.business-standard.com/industry/news/january-1-2027-rule-changes-banking-travel-aadhaar-and-online-shopping-126123100530_1.html"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "Banks to stop SMS alerts for transactions of Rs 500 or less from January 2027",
+     "url": "https://www.business-standard.com/finance/news/banks-stop-sms-alerts-transactions-500-or-less-january-2027-rbi-notice-126120900222_1.html"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "New power bank rules for flights in 2027: What travellers need to know",
+     "url": "https://www.euronews.com/2026/12/30/new-power-bank-rules-for-flights-in-2027-what-travellers-need-to-know"
+    }
+   ]
+  },
+  "sports": {
+   "title": "FOOTBALL",
+   "body": "<b>Liverpool fight back!</b> Aston Villa led Liverpool 2-0 at Villa Park, but Villa's Tyrone Mings was sent off and Liverpool scored five to win 5-2. The result ended Villa's 13-game unbeaten run.",
+   "sources": [
+    {
+     "outlet": "Sky Sports",
+     "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+     "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win"
+    }
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "News from rescue teams in Kashmir's Gurez valley.",
+    "A new date for Pasadena's Rose Parade."
+   ]
+  },
+  "quote": {
+   "text": "A new year starts best when we look out for each other.",
+   "by": ""
+  }
+ },
+ "sources": [
+  {
+   "outlet": "Euronews",
+   "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
+   "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "Portugal's bottle return scheme has boosted recycling by 56% and saved the country EUR14m",
+   "url": "https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m"
+  }
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "Why are Kashmir's roads and power lines cut?",
+    "options": [
+     "A heatwave",
+     "The worst winter storm in decades",
+     "A flood from the sea"
+    ],
+    "answer": 1,
+    "why": "The region is having its worst winter storm in more than half a century.",
+    "story": "lead"
+   },
+   {
+    "q": "Which big New Year event in Pasadena was postponed?",
+    "options": [
+     "The Rose Parade",
+     "A fireworks show",
+     "A football final"
+    ],
+    "answer": 0,
+    "why": "Officials postponed the 138th Rose Parade because of the wet, windy forecast.",
+    "story": "us"
+   },
+   {
+    "q": "From 1 January, how many power banks may a flier carry?",
+    "options": [
+     "Five",
+     "One",
+     "Two"
+    ],
+    "answer": 2,
+    "why": "Passengers may carry no more than two power banks.",
+    "story": "india"
+   },
+   {
+    "q": "About how much of the world's oil normally passes through the Strait of Hormuz?",
+    "options": [
+     "A fifth",
+     "Half",
+     "Almost none"
+    ],
+    "answer": 0,
+    "why": "About a fifth of the world's oil normally passes through the strait.",
+    "story": "world"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "San Francisco's airport had its wettest hour ever.",
+    "true": true,
+    "why": "It recorded about 1.5 inches of rain in one hour.",
+    "story": "us"
+   },
+   {
+    "claim": "Banks will stop all email alerts for small payments.",
+    "true": false,
+    "why": "SMS alerts stop for Rs 500 or less, but free email alerts continue.",
+    "story": "india"
+   },
+   {
+    "claim": "Brent oil has risen about 46% this year.",
+    "true": true,
+    "why": "The paper says Brent is up about 46% this year.",
+    "story": "world"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Gurez valley",
+    "lat": 34.63,
+    "lon": 74.84,
+    "countries": [
+     "India",
+     "Pakistan"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Strait of Hormuz",
+    "lat": 26.57,
+    "lon": 56.25,
+    "countries": [
+     "Iran"
+    ]
+   },
+   {
+    "story": "us",
+    "place": "Pasadena",
+    "lat": 34.15,
+    "lon": -118.14,
+    "countries": [
+     "United States"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "world",
+    "q": "What did a barrel of Brent oil cost on Thursday?",
+    "answer": 88.83,
+    "prefix": "$",
+    "unit": "",
+    "min": 20,
+    "max": 200,
+    "why": "Brent rose to $88.83 a barrel."
+   },
+   {
+    "story": "india",
+    "q": "Below what amount will big banks stop SMS alerts?",
+    "answer": 500,
+    "prefix": "Rs ",
+    "unit": "",
+    "min": 100,
+    "max": 1000,
+    "why": "SMS alerts stop for payments of Rs 500 or less."
+   }
+  ],
+  "brief": {
+   "format": 2,
+   "lines": [
+    {
+     "who": "maya",
+     "text": "Good morning, and happy new year! This is The Breakfast Table for Friday, 1 January 2027. Today: a winter storm in Kashmir, a soggy start to the year in California, and new rules for bank texts.",
+     "section": "welcome"
+    },
+    {
+     "who": "maya",
+     "text": "We start in India, with some sad news told gently. An avalanche is a huge slide of snow down a mountain. Late on Sunday, one buried a village in the Gurez valley, in Kashmir, near the border with Pakistan.",
+     "section": "story",
+     "story": "lead",
+     "chapter": "Snow in Kashmir"
+    },
+    {
+     "who": "sam",
+     "text": "Why did it take so long for people to hear about it?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Phone lines were down, so news took days to arrive. On Thursday, officials said at least 65 people had died and dozens were missing. Chief Minister Omar Abdullah said rescue teams were rushed there.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "sam",
+     "text": "Is the weather still bad?",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "This is the region's worst winter storm in more than half a century. It has cut power and blocked big roads. In Srinagar, some people protested what they called a slow response.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "The weather office linked the storm to a weather system that pulls warm, wet air from the Arabian Sea. It has left tens of thousands of tourists and residents stuck.",
+     "section": "story",
+     "story": "lead"
+    },
+    {
+     "who": "maya",
+     "text": "Now to the United States. Every New Year's Day, Pasadena, in California, holds the Rose Parade. This year, officials postponed the 138th parade, because the forecast was wet and windy.",
+     "section": "story",
+     "story": "us",
+     "chapter": "California storm"
+    },
+    {
+     "who": "sam",
+     "text": "How big is this storm?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Very big. San Francisco's airport had its wettest hour ever, about 1.5 inches of rain. Some Marin County streets were under 3 feet of water.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "sam",
+     "text": "Why were people on some hillsides told to be ready to leave?",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Some Los Angeles hillsides were burned by past wildfires. Wet, bare ground can slide, so people living there were warned they might have to leave.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "High in the Sierra Nevada mountains, it is snow instead of rain, with up to 3 inches falling in an hour.",
+     "section": "story",
+     "story": "us"
+    },
+    {
+     "who": "maya",
+     "text": "Last, some new rules in India. When someone pays by card or phone, their bank often sends a text, called an SMS alert. From January, big banks such as SBI, HDFC and ICICI will stop SMS alerts for payments of 500 rupees or less.",
+     "section": "story",
+     "story": "india",
+     "chapter": "New rules for 2027"
+    },
+    {
+     "who": "sam",
+     "text": "So will people still know when they pay?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "Yes. Free email alerts will continue for every payment. And for travellers, there is a new rule too: from 1 January, fliers may carry no more than two power banks.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Why limit power banks?",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "maya",
+     "text": "Their batteries store a lot of energy in a small space, and they can catch fire if they overheat.",
+     "section": "story",
+     "story": "india"
+    },
+    {
+     "who": "sam",
+     "text": "Which big New Year event in Pasadena was postponed?",
+     "section": "quiz_question",
+     "quiz": 1
+    },
+    {
+     "who": "maya",
+     "text": "The Rose Parade Officials postponed the 138th Rose Parade because of the wet, windy forecast.",
+     "section": "quiz_answer",
+     "quiz": 1
+    },
+    {
+     "who": "sam",
+     "text": "From 1 January, how many power banks may a flier carry?",
+     "section": "quiz_question",
+     "quiz": 2
+    },
+    {
+     "who": "maya",
+     "text": "Two Passengers may carry no more than two power banks.",
+     "section": "quiz_answer",
+     "quiz": 2
+    },
+    {
+     "who": "maya",
+     "text": "What would your family pack if a big storm cut your road for days?",
+     "section": "discussion"
+    },
+    {
+     "who": "sam",
+     "text": "That's all for today. Happy new year, and see you tomorrow!",
+     "section": "close"
+    }
+   ]
+  }
+ }
+}
