@@ -1,0 +1,219 @@
+{
+ "edition": "junior-daily",
+ "date": "2027-01-01",
+ "volume": 1,
+ "issue": 46,
+ "blocks": {
+  "lead": {
+   "kicker": "TOP STORY  •  AROUND THE WORLD",
+   "headline": "2027 Travels Around the World, One Time Zone at a Time",
+   "deck": "The new year began in the Pacific Ocean, then moved west across the world.",
+   "body": [
+    "The Earth is split into time zones, so midnight does not come everywhere at once. That is why the new year began first in Kiribati, a country of islands in the Pacific Ocean.",
+    "Next, midnight reached New Zealand, where crowds in Auckland watched fireworks burst from the Sky Tower. Then came Australia. Sydney's show was its biggest yet, with more than 9 tonnes of fireworks.",
+    "After that, the new year moved on to Asia. Hong Kong held the largest fireworks display in its history, watched by more than 400,000 people. In Japan, Buddhist temples rang their bells 108 times.",
+    "Hours later, it was the turn of Europe and the Americas, ending with a glowing ball lowered in New York's Times Square."
+   ],
+   "map": {
+    "title": "Where 2027 arrived early",
+    "label_top": "HONG KONG",
+    "label_bottom": "SYDNEY",
+    "footnote": "Kiribati, in the Pacific, was the first country to reach 2027.",
+    "caption": "Sydney, in Australia, saw 2027 hours before Europe did.",
+    "countries": [
+     "Australia",
+     "New Zealand"
+    ],
+    "place": "Sydney"
+   },
+   "why": "Time zones mean people around the world welcome the same new year many hours apart.",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
+     "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Sydney rings in 2027 with record-breaking Harbour Bridge fireworks show",
+     "url": "https://www.euronews.com/2026/12/31/sydney-rings-in-2027-with-record-breaking-harbour-bridge-fireworks-show"
+    }
+   ]
+  },
+  "world": {
+   "kicker": "WORLD  •  PORTUGAL",
+   "headline": "Ten Cents Back for Every Bottle Helps Portugal Recycle More",
+   "deck": "People in Portugal returned so many bottles that 40,000 tonnes were recycled in 2026.",
+   "body": [
+    "Portugal is a country in the south-west of Europe. Since April, shoppers there pay an extra 10 cents for every drink bottle or can. When they bring the empty one back, they get the 10 cents back.",
+    "The plan seems to be working. An environmental group called Zero says about 40,000 tonnes of bottles were recycled in 2026, compared with 26,000 tonnes in 2025.",
+    "Recycling also saved money. The European Union charges countries for plastic that is not recycled, so Portugal paid less. Zero says the country and its towns saved around 14 million euros."
+   ],
+   "chart": {
+    "title": "Bottles recycled in Portugal",
+    "subtitle": "In tonnes",
+    "labels": [
+     "2025",
+     "2026"
+    ],
+    "values": [
+     26000,
+     40000
+    ],
+    "max": 45000,
+    "value_prefix": "",
+    "highlight_after": 1,
+    "caption": "About 26,000 tonnes of bottles were recycled in 2025, and about 40,000 tonnes in 2026."
+   },
+   "why": "A small refund can change what people do with their rubbish.",
+   "sources": [
+    {
+     "outlet": "Euronews",
+     "title": "Portugal's bottle return scheme has boosted recycling by 56% and saved the country EUR14m",
+     "url": "https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m"
+    }
+   ]
+  },
+  "briefs": {
+   "items": [
+    "United States: A big storm soaked California, and officials postponed the Rose Parade in Pasadena.",
+    "United States: President Trump signed a law that bans cars linked to China from the US for at least 15 years."
+   ]
+  },
+  "watchlist": {
+   "items": [
+    "When the Rose Parade in Pasadena will now take place.",
+    "Whether Portugal saves even more in 2027, as Zero predicts."
+   ]
+  }
+ },
+ "sources": [
+  {
+   "outlet": "PBS NewsHour",
+   "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+   "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains"
+  },
+  {
+   "outlet": "PBS NewsHour",
+   "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+  }
+ ],
+ "play": {
+  "quiz": [
+   {
+    "q": "Which country was first to reach 2027?",
+    "options": [
+     "Japan",
+     "Kiribati",
+     "France"
+    ],
+    "answer": 1,
+    "why": "Kiribati, in the Pacific Ocean, was the first country to reach 2027.",
+    "story": "lead"
+   },
+   {
+    "q": "How many times did temples in Japan ring their bells?",
+    "options": [
+     "12",
+     "50",
+     "108"
+    ],
+    "answer": 2,
+    "why": "Buddhist temples in Japan rang their bells 108 times.",
+    "story": "lead"
+   },
+   {
+    "q": "How much do people in Portugal get back for each bottle?",
+    "options": [
+     "10 cents",
+     "1 euro",
+     "50 cents"
+    ],
+    "answer": 0,
+    "why": "Shoppers pay 10 cents extra and get it back when they return the bottle.",
+    "story": "world"
+   },
+   {
+    "q": "How many people watched Hong Kong's fireworks?",
+    "options": [
+     "About 4,000",
+     "More than 400,000",
+     "About 40"
+    ],
+    "answer": 1,
+    "why": "More than 400,000 people watched Hong Kong's show.",
+    "story": "lead"
+   }
+  ],
+  "fact_or_fiction": [
+   {
+    "claim": "In Auckland, fireworks burst from the Sky Tower.",
+    "true": true,
+    "why": "Crowds in Auckland watched fireworks from the Sky Tower.",
+    "story": "lead"
+   },
+   {
+    "claim": "In Japan, temples rang their bells 12 times.",
+    "true": false,
+    "why": "They rang their bells 108 times.",
+    "story": "lead"
+   },
+   {
+    "claim": "Portugal's deposit scheme started in April.",
+    "true": true,
+    "why": "Shoppers have paid the 10-cent deposit since April.",
+    "story": "world"
+   }
+  ],
+  "where": [
+   {
+    "story": "lead",
+    "place": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21,
+    "countries": [
+     "Australia",
+     "New Zealand",
+     "Kiribati"
+    ]
+   },
+   {
+    "story": "world",
+    "place": "Lisbon",
+    "lat": 38.72,
+    "lon": -9.14,
+    "countries": [
+     "Portugal"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "story": "lead",
+    "q": "How many tonnes of fireworks did Sydney fire?",
+    "answer": 9,
+    "prefix": "",
+    "unit": "tonnes",
+    "min": 1,
+    "max": 30,
+    "why": "Sydney's show used more than 9 tonnes of fireworks."
+   },
+   {
+    "story": "world",
+    "q": "How many tonnes of bottles did Portugal recycle in 2026?",
+    "answer": 40000,
+    "prefix": "",
+    "unit": "tonnes",
+    "min": 5000,
+    "max": 90000,
+    "why": "About 40,000 tonnes of bottles were recycled in 2026."
+   }
+  ]
+ }
+}
