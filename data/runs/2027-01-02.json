@@ -1,0 +1,64 @@
+{
+ "date": "2027-01-02",
+ "by": "claude-code",
+ "editions": {
+  "breakfast-table": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "junior-daily": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "junior-explorer": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "lab-notebook": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  },
+  "little-explorers": {
+   "status": "passed",
+   "reason": "",
+   "poster": "passed"
+  },
+  "young-global-citizen": {
+   "status": "passed",
+   "reason": "",
+   "poster": null
+  }
+ },
+ "enrichment": {
+  "enabled": true,
+  "selected": 3,
+  "stories": [
+   {
+    "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    ]
+   },
+   {
+    "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    ]
+   },
+   {
+    "headline": "One strange flash deep underground hints at a possible fifth force",
+    "status": "no_new_details",
+    "source_urls": [
+     "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+    ]
+   }
+  ],
+  "note": "Primary pages were already read in full during research; their details are in the pool's key_facts."
+ }
+}

@@ -1,0 +1,273 @@
+{
+  "edition": "little-explorers",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 8,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  ANIMALS",
+      "headline": "Trees by the River Help Deer Come Back",
+      "deck": "There are many more Bukhara deer now than there were in 2002.",
+      "body": [
+        "Far away, in a country called Uzbekistan, there is a lot of dry desert. But next to its rivers grow thick woods called tugai.",
+        "Tugai woods are a home for the Bukhara deer. The trees give the deer food. They give the deer a place to hide and rest, too.",
+        "Not long ago, these deer were in trouble. In 2002, there were only about 350 to 450 left in the wild.",
+        "Then four countries made a promise to keep the deer safe. Helpers raised young deer and let them go free. Now there may be 4,320 to 4,600 deer!",
+        "The deer are busy at night. Cameras in the woods take their pictures without scaring them."
+      ],
+      "map": {
+        "title": "Where the deer live",
+        "label_top": "KAZAKHSTAN",
+        "label_bottom": "UZBEKISTAN",
+        "footnote": "The Amu Darya river runs through the desert here.",
+        "caption": "Uzbekistan is in Central Asia.",
+        "countries": [
+          "Uzbekistan"
+        ]
+      },
+      "why": "Keeping trees and rivers safe helps wild animals have a home.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+          "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  UNITED KINGDOM",
+      "headline": "A New Rule to Keep Kids From Smoking",
+      "deck": "In the UK, shops can never sell cigarettes to people born from 2009.",
+      "body": [
+        "Smoking cigarettes is very bad for your body. In the UK, a country in Europe, a new rule started on 1 January.",
+        "Shops can never sell cigarettes to anyone born on or after 1 January 2009. Those people are teenagers now. They will not be able to buy cigarettes, even when they grow up.",
+        "Most people who smoke started when they were teenagers. So the rule starts with young people. Shops that break the rule must pay money as a fine.",
+        "The UK is the first country in Europe with a rule like this. A country called the Maldives made one first."
+      ],
+      "illustration": {
+        "title": "A RULE FOR HEALTH",
+        "subtitle": "United Kingdom",
+        "motif": "hospital",
+        "caption": "An illustration. The new rule is meant to help young people grow up without smoking."
+      },
+      "why": "The rule is meant to help a whole group of children grow up without smoking.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+          "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  STORIES",
+      "headline": "Old Stories Are Now Free for Everyone",
+      "deck": "Babar the elephant and Pluto the dog's first name are free to share.",
+      "body": [
+        "When someone makes a book, a song or a cartoon, a rule called copyright says it is theirs for a long time. When that time ends, the work belongs to everyone.",
+        "On 1 January 2027, lots of old works from 1931 became free in the United States. One is the first book about Babar, an elephant.",
+        "Another is a Mickey Mouse cartoon called The Moose Hunt. In it, Pluto the dog is named for the first time!",
+        "Long ago, in 1790, the first copyright rule in the United States lasted 14 years. Now some works are kept safe for 95 years."
+      ],
+      "chart": {
+        "title": "HOW LONG COPYRIGHT CAN LAST",
+        "subtitle": "In years",
+        "labels": [
+          "1790 rule",
+          "Today (some)"
+        ],
+        "values": [
+          14,
+          95
+        ],
+        "max": 100,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "The first rule gave 14 years. Some works today get 95 years."
+      },
+      "why": "Now anyone can share these old stories and make new ones from them.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "These notable works officially enter the public domain in 2027",
+          "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "California: A big rainstorm flooded roads, so the Rose Parade moved to Saturday.",
+        "India: A robot called Vyommitra is set to ride in India's new spacecraft on a test flight in March."
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  YOUR BODY",
+      "headline": "Tiny Germs Can Change a Cell's Clock",
+      "deck": "Scientists found a surprise inside mouse cells.",
+      "body": [
+        "Your body has a clock inside it. It is not a clock on the wall. It helps tell you when to sleep and when to wake up.",
+        "The clock goes around about once a day, every 24 hours. It ticks in almost every tiny part of your body, called cells.",
+        "Scientists in California put mouse cells next to tiny germs that were not alive. They thought nothing would happen. But the cells' clocks moved by hours!",
+        "The scientists only used mouse cells. They still need to learn if this happens in people."
+      ],
+      "why": "Learning what changes body clocks may help people sleep and stay well one day.",
+      "sources": [
+        {
+          "outlet": "Phys.org",
+          "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+          "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Desert",
+          "def": "A very dry place with little rain. Today: Tugai woods grow by rivers in the desert."
+        },
+        {
+          "word": "Copyright",
+          "def": "A rule that says who owns a book, song or film. Today: Copyright ended for works from 1931."
+        },
+        {
+          "word": "Cell",
+          "def": "One of the tiny parts that make up every living thing. Today: Cells have clocks inside them."
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+    },
+    {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    }
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "What are the woods by the rivers in Uzbekistan called?",
+        "options": [
+          "Tugai",
+          "Jungle",
+          "Reef"
+        ],
+        "answer": 0,
+        "why": "The thick woods next to the rivers are called tugai.",
+        "story": "lead"
+      },
+      {
+        "q": "Which dog is named for the first time in The Moose Hunt?",
+        "options": [
+          "Snoopy",
+          "Pluto",
+          "Lassie"
+        ],
+        "answer": 1,
+        "why": "In The Moose Hunt, Pluto the dog is named for the first time.",
+        "story": "us"
+      },
+      {
+        "q": "About how often does your body clock go around?",
+        "options": [
+          "Once a year",
+          "Once an hour",
+          "Once a day"
+        ],
+        "answer": 2,
+        "why": "The clock goes around about once a day, every 24 hours.",
+        "story": "science_and_technology"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Bukhara deer are busy at night.",
+        "true": true,
+        "why": "The paper says the deer are busy at night.",
+        "story": "lead"
+      },
+      {
+        "claim": "Babar is a book about a lion.",
+        "true": false,
+        "why": "Babar is an elephant.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Uzbekistan",
+        "lat": 42.0,
+        "lon": 60.0,
+        "countries": [
+          "Uzbekistan"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "London",
+        "lat": 51.51,
+        "lon": -0.13,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "story": "science_and_technology",
+        "place": "California",
+        "lat": 36.97,
+        "lon": -122.03,
+        "countries": [
+          "United States"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many Bukhara deer may there be now, at most?",
+        "answer": 4600,
+        "prefix": "",
+        "unit": "deer",
+        "min": 500,
+        "max": 10000,
+        "why": "Now there may be 4,320 to 4,600 deer."
+      },
+      {
+        "story": "us",
+        "q": "How many years did the first US copyright rule last?",
+        "answer": 14,
+        "prefix": "",
+        "unit": "years",
+        "min": 1,
+        "max": 60,
+        "why": "In 1790, the first copyright rule lasted 14 years."
+      }
+    ]
+  }
+}

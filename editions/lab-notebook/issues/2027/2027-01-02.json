@@ -1,0 +1,580 @@
+{
+  "edition": "lab-notebook",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 8,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  BIOLOGY",
+      "headline": "A Control That Wasn't: Bits of Bacteria Reset Cells' Clocks",
+      "deck": "Dead bacteria shifted the 24-hour rhythms of mouse cells by hours. The result is striking, but so far it comes only from cells and tissues.",
+      "body": [
+        "Almost every cell in your body keeps time. Circadian clocks are internal timekeepers that run on a cycle of about 24 hours. In mammals, a master clock in the brain signals the rest of the body, and together they help control sleepiness, energy, metabolism, body temperature and immune responses.",
+        "A team at the University of California, Santa Cruz, led by microbiologist Jacqueline Kimmey with chemist Carrie Partch, was studying how mouse lung cells and organ tissues respond to bacteria such as Streptococcus pneumoniae and E. coli. One set of cells was exposed to dead bacteria. It was meant to be a negative control, a comparison where nothing should happen.",
+        "Instead, the control changed the result. Soluble components of the bacteria, with no live microbes present, quickly raised levels of a clock protein called PER2 and shifted the cells' timing by hours. Every bacterial species the team tested did it. Mathematical modelling and further cell experiments suggested that regular, daily exposure to bacterial signals helped cells keep strong rhythms.",
+        "The authors, publishing in Science Advances on 1 January, suggest that microbe signals may be an ancient clock-setter alongside light and temperature. That is a hypothesis, not a finding. The evidence comes from mouse cells, tissues and cultures, and no human data were reported.",
+        "It still matters, because body clocks that fall out of step are linked to heart disease, metabolic disorders and cancer. Understanding what resets them could one day help with circadian disruption and infections."
+      ],
+      "map": {
+        "title": "Where the study was done",
+        "label_top": "PACIFIC OCEAN",
+        "label_bottom": "UNITED STATES",
+        "footnote": "The team works at the University of California, Santa Cruz.",
+        "caption": "The study came from a lab in California, on the US west coast.",
+        "countries": [
+          "United States"
+        ],
+        "place": "San Francisco"
+      },
+      "why": "A surprise from a control experiment shows why scientists run them, and why one lab's cell result is a start, not the end.",
+      "sources": [
+        {
+          "outlet": "Phys.org",
+          "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+          "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  KASHMIR",
+      "headline": "Why a Week of Snow Made Kashmir's Avalanches So Deadly",
+      "deck": "A storm pulling warm moisture from the Arabian Sea dumped heavy snow. Rescuers searched the Gurez valley as more snow was forecast.",
+      "body": [
+        "Avalanches are a risk wherever deep snow builds up on steep slopes, and a week of storms has made Kashmir's mountain valleys dangerous. On Thursday morning, an avalanche buried houses in the village of GD Sheikh, in the Gurez valley of Indian-administered Kashmir. It was the worst avalanche of the season.",
+        "Government authorities said at least 72 people had died by Friday, and a second avalanche in the region on Friday killed 13 more. As of 10 a.m. on Friday, the Indian Army said 26 people were still missing.",
+        "The weather explains why. The local meteorological office blamed a storm drawing warm moisture from the Arabian Sea. Winter storms have hit the region for about a week, and heavy snowfall has caused several avalanches and landslides. The storms have also cut electricity, blocked major highways and stranded thousands of people.",
+        "Rescue is slow in such terrain. The army, the National Disaster Response Force and the Air Force flew in avalanche rescue and medical teams by helicopter, and the Air Force carried at least 36 people out before bad weather halted flights. The India Meteorological Department warned of more snow between 2 and 4 January.",
+        "Prime Minister Narendra Modi said he was \"deeply pained by the loss of lives\" and announced 200,000 rupees for each bereaved family and 50,000 rupees for each injured person."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "FROM SEA AIR TO AVALANCHE",
+        "caption": "The weather office linked the storm to moisture from the Arabian Sea.",
+        "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+        "items": [
+          {
+            "label": "A storm draws warm moisture from the Arabian Sea",
+            "evidence": "a storm drawing warm moisture from the Arabian Sea"
+          },
+          {
+            "label": "Winter storms hit the region for about a week",
+            "evidence": "Winter storms have hit the region for about a week"
+          },
+          {
+            "label": "Heavy snow triggers avalanches and landslides",
+            "evidence": "heavy snowfall has caused several avalanches and landslides"
+          }
+        ]
+      },
+      "connect": "Geography: the same storms reached north Kashmir and neighbouring Ladakh, where at least 21 people died over the past week, according to Reuters.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+        }
+      ]
+    },
+    "science_and_technology": {
+      "kicker": "SCIENCE & TECH  •  PHYSICS",
+      "headline": "One Energetic Event, One Bold Idea: A Fifth Force",
+      "deck": "An Italian physicist says a single flash in a dark matter detector could fit a new force. One event cannot prove it.",
+      "body": [
+        "Physics describes four fundamental forces: gravity, electromagnetism, the strong nuclear force and the weak nuclear force. A new paper asks whether a fifth could link ordinary matter to dark matter, the unseen material that physicists think exists but have never detected directly.",
+        "The evidence is thin by design. The LUX-ZEPLIN (LZ) detector sits about 1.5 km underground at the Sanford Underground Research Facility in South Dakota. It holds 10 tonnes of ultra-pure liquid xenon. If a dark matter particle struck a xenon nucleus, it could produce tiny flashes of light and electrical signals. In September 2026, the LZ team reported a single, unusually energetic event.",
+        "Mattia Di Mauro of Italy's National Institute for Nuclear Physics in Turin proposed an explanation in Physical Review D on 14 December. If dark matter can exist in two states, one slightly heavier, fast particles could switch to the heavier state on impact, a process carried by a fifth force. That could explain one high-energy event without the many low-energy hits other theories predict.",
+        "The caution is just as important. One event could be a rare background interaction or a statistical fluctuation. \"With only one event, we don't want to get ahead of ourselves,\" said Rick Gaitskell of Brown University, who works on LZ. More LZ data, the XENONnT experiment at Gran Sasso in Italy, and searches at CERN will test the idea."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "FROM FLASH TO HYPOTHESIS",
+        "caption": "A single event is not enough to establish dark matter particles or a new force.",
+        "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+        "items": [
+          {
+            "label": "LZ waits with 10 tonnes of liquid xenon underground",
+            "evidence": "It holds 10 tonnes of ultra-pure liquid xenon"
+          },
+          {
+            "label": "September 2026: one unusually energetic event",
+            "evidence": "the LZ team reported a single, unusually energetic event"
+          },
+          {
+            "label": "A paper proposes a fifth force could explain it",
+            "evidence": "a process carried by a fifth force"
+          }
+        ]
+      },
+      "why": "Testing bold ideas against more data is how physics separates a discovery from a fluke.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Could there be a fifth force of nature? New research offers a clue",
+          "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+        }
+      ]
+    },
+    "climate_and_environment": {
+      "kicker": "CLIMATE & ENVIRONMENT  •  CALIFORNIA",
+      "headline": "An Atmospheric River's Finale Brings LA a Rare Tornado Watch",
+      "deck": "Rain of about an inch an hour flooded freeways, a short tornado hit Oxnard, and the Rose Parade moved for the first time in 138 years.",
+      "body": [
+        "An atmospheric river is a long, narrow band of moisture in the sky that can drop heavy rain when it reaches land. The National Weather Service called Friday, 1 January, the \"grand finale\" of a long-lasting one over Southern California.",
+        "Rain of about 1 inch an hour was expected to be common. Flooding closed part of the 5 Freeway near East Los Angeles and State Route 110 in South Pasadena, and officials urged people to stay off roads.",
+        "Thunderstorms within the storm added another hazard. Los Angeles, Santa Barbara and Ventura counties were placed under a tornado watch, the first for Los Angeles County since 2006. At 6:18 a.m., a tornado touched down in Oxnard, with winds of about 70 mph. It lasted about a minute and travelled about half a mile, damaging homes at a mobile home park; no injuries were reported.",
+        "The Rose Parade in Pasadena was postponed to Saturday, the first weather-related schedule change in its 138-year history, and the Rose Bowl game between Wake Forest and Texas moved to Saturday afternoon.",
+        "Wind was the other concern. Forecasters expected gusts of more than 60 mph in the mountains and 35 to 45 mph in the valleys, strong enough to bring down branches and power lines."
+      ],
+      "illustration": {
+        "title": "A FLOODED START TO 2027",
+        "subtitle": "Southern California",
+        "motif": "flood",
+        "caption": "Flooding closed stretches of two Los Angeles-area roads on New Year's Day."
+      },
+      "why": "Knowing how atmospheric rivers work helps explain why one storm can bring floods, mountain winds and tornadoes in a single day.",
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        }
+      ]
+    },
+    "health": {
+      "kicker": "HEALTH  •  UNITED KINGDOM",
+      "headline": "The UK's Smoke-Free Generation Law Begins",
+      "deck": "Nobody born on or after 1 January 2009 can ever legally buy tobacco in the UK. The evidence behind it starts with when smokers begin.",
+      "body": [
+        "Most smokers start in their teens, and that fact drives a new UK law that began on 1 January. It makes it illegal for shops to sell cigarettes, tobacco, rolling papers and herbal smoking products to anyone born on or after 1 January 2009. Because the cut-off is a birth date, not an age, it rises by a year every year.",
+        "Smoking itself is not penalised. Shops that break the law face an on-the-spot fine of £200 or prosecution, and adults who buy cigarettes for someone covered by the law can be fined too.",
+        "The health burden is large. Smoking-related illness kills about 75,000 people a year in the UK, and in 2025 there were about 4.9 million adult smokers, nearly 10% of the population. A 2026 survey by the charity ASH found that 18% of 11- to 17-year-olds had tried smoking and 19% had vaped. England's chief medical officer, Chris Whitty, called smoking the greatest preventable health disaster short of war in 150 years.",
+        "The UK is the second country to pass such a law, after the Maldives in 2025. Cancer Research UK says it will prevent thousands of future cancers.",
+        "The law is the latest of several steps. The UK raised the age to buy cigarettes from 16 to 18 in 2007, the same year it banned smoking in indoor public places. It banned disposable vapes in 2025 and vape sales to under-18s in October 2026, and a ban on tobacco and vaping advertising and sponsorship is planned for June."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "11- TO 17-YEAR-OLDS IN THE UK, 2026",
+        "unit": "% who had tried it",
+        "caption": "From a 2026 survey by the charity ASH.",
+        "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+        "items": [
+          {
+            "label": "Tried smoking",
+            "value": 18,
+            "evidence": "18% of 11- to 17-year-olds had tried smoking"
+          },
+          {
+            "label": "Tried vaping",
+            "value": 19,
+            "evidence": "19% had vaped"
+          }
+        ]
+      },
+      "why": "A law that targets when people start smoking tests whether prevention works better than persuading adults to quit.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+          "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+        }
+      ]
+    },
+    "history_and_geography": {
+      "kicker": "HISTORY & GEOGRAPHY  •  COPYRIGHT",
+      "headline": "From 14 Years to 95: Why 1931's Films Are Now Free to Use",
+      "deck": "Dracula, Frankenstein, City Lights and the first Babar book entered the US public domain on 1 January.",
+      "body": [
+        "Copyright gives creators control over their work, but only for a limited time. When it ends, the work enters the public domain, and anyone can use, share or build on it, even for profit, without permission. \"Copyright terms expire, and that's by design,\" said Jennifer Jenkins of Duke University's Center for the Study of the Public Domain.",
+        "The length of protection has grown. The first US copyright law, in 1790, gave 14 years, with 14 more if the author was still alive. Today most works are protected for the author's life plus 70 years, and some for 95 years after publication.",
+        "That is why works from 1931 became free on 1 January 2027, along with sound recordings from 1926. They include the films City Lights, Dracula and Frankenstein, Salvador Dali's painting The Persistence of Memory, the first Babar book and twelve Mickey Mouse cartoons, among them the one where Pluto is first named.",
+        "The list also includes songs such as As Time Goes By and Mood Indigo, Frida Kahlo's painting Frieda and Diego Rivera, and the cookbook The Joy of Cooking.",
+        "Geography matters too: rules differ by country, so a work can be free in one country and protected in another. Next year, works from 1932 follow, including the first Little House book by Laura Ingalls Wilder."
+      ],
+      "chart": {
+        "title": "How long US copyright can last",
+        "subtitle": "Years of protection",
+        "labels": [
+          "1790 law",
+          "Today (some)"
+        ],
+        "values": [
+          14,
+          95
+        ],
+        "max": 100,
+        "value_prefix": "",
+        "highlight_after": 1,
+        "caption": "The 1790 law gave 14 years (plus a possible 14 more); some works today get 95 years after publication."
+      },
+      "why": "The public domain lets new artists and students build on old stories, songs and films freely.",
+      "analyst": "Who gains and who loses when copyright lasts longer? Why might countries set different rules? What new work could someone make from a 1931 film?",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "These notable works officially enter the public domain in 2027",
+          "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Greece: A ban on social media accounts for under-15s began on 1 January, with companies, not families, responsible for enforcing it.",
+        "Uzbekistan: Riverside tugai forests helped wild Bukhara deer grow from an estimated 350 to 450 in 2002 to about 4,320 to 4,600 in 2024.",
+        "Germany: The Max Planck Institute for the Science of Light opened a centre to build AI chips that compute with light instead of electric signals.",
+        "India: The government plans 21 launches in 2027, including the first uncrewed Gaganyaan test flight, targeted for the end of March."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Negative control",
+          "def": "A comparison in an experiment where no effect is expected. Today: One set of cells was exposed to dead bacteria as a negative control."
+        },
+        {
+          "word": "Hypothesis",
+          "def": "A testable explanation that has not yet been proven. Today: A fifth force is a hypothesis to explain one LZ event."
+        },
+        {
+          "word": "Atmospheric river",
+          "def": "A long, narrow band of moisture in the sky that can bring heavy rain. Today: One soaked Southern California on New Year's Day."
+        },
+        {
+          "word": "Public domain",
+          "def": "Creative works no longer protected by copyright, free for anyone to use. Today: Films from 1931 entered the public domain."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "Your body temperature is not fixed at one number: it usually rises and falls a little over the day, following your circadian clock."
+    },
+    "explainer": {
+      "title": "What a control experiment is for",
+      "body": [
+        "An experiment asks what happens when one thing changes. To know whether that change caused the result, scientists compare it with a control: an identical setup where the key ingredient is missing or inactive.",
+        "A negative control is a setup where nothing should happen. If something happens anyway, either the experiment has a flaw or the control was not as inactive as everyone thought. That second case can be a discovery, which is what happened with the dead bacteria.",
+        "A positive control works the other way: it is a setup where a known effect should appear, to prove the method can detect it. Good experiments often use both."
+      ],
+      "sources": []
+    },
+    "quiz": {
+      "title": "Five questions on this issue",
+      "body": [
+        "<b>1.</b> What shifted mouse cells' clocks in the Santa Cruz study?",
+        "(a) Bright light  (b) Components of dead bacteria  (c) Cold temperatures",
+        "<b>2.</b> How many fundamental forces does physics currently describe?",
+        "(a) Three  (b) Four  (c) Five",
+        "<b>3.</b> What did the weather office blame for Kashmir's storm?",
+        "(a) Moisture from the Arabian Sea  (b) A heatwave  (c) An earthquake",
+        "<b>4.</b> In the UK, who can never legally buy tobacco?",
+        "(a) Anyone under 21  (b) Anyone born on or after 1 January 2009  (c) Anyone born before 2000",
+        "<b>5.</b> How many years did the first US copyright law give?",
+        "(a) 14  (b) 50  (c) 95",
+        "<b>Answers.</b> 1 (b): soluble bacterial components raised PER2 and shifted timing by hours. 2 (b): gravity, electromagnetism, strong and weak nuclear forces. 3 (a): a storm drawing warm moisture from the Arabian Sea. 4 (b): the cut-off is a birth date. 5 (a): 14 years, with 14 more if the author was alive."
+      ],
+      "sources": []
+    },
+    "discussion": {
+      "title": "DISCUSS",
+      "body": [
+        "Why is a surprising result from a control experiment exciting and risky at the same time?",
+        "Should a law stop young people buying cigarettes forever, or only until a certain age?",
+        "How long should creators control what they make?"
+      ],
+      "sources": []
+    },
+    "quote": {
+      "text": "The most useful result is sometimes the one you did not expect.",
+      "by": ""
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Faster, greener AI? German scientists harness the power of light",
+      "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+    },
+    {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+    }
+  ],
+  "play": {
+    "analyst": {
+      "domino": {
+        "story": "world",
+        "question": "How did a storm over the sea lead to avalanches in Kashmir's valleys?",
+        "qualification": "The weather office linked the storm to Arabian Sea moisture; the chain shows the reported sequence, not a full scientific model of each avalanche.",
+        "steps": [
+          {
+            "text": "A storm draws warm moisture from the Arabian Sea",
+            "evidence": "The local meteorological office blamed a storm drawing warm moisture from the Arabian Sea."
+          },
+          {
+            "text": "Winter storms hit the region for about a week",
+            "evidence": "Winter storms have hit the region for about a week, and heavy snowfall has caused several avalanches and landslides."
+          },
+          {
+            "text": "Heavy snow causes avalanches and landslides",
+            "evidence": "Winter storms have hit the region for about a week, and heavy snowfall has caused several avalanches and landslides."
+          },
+          {
+            "text": "Roads, power and travel are cut off",
+            "evidence": "The storms have also cut electricity, blocked major highways and stranded thousands of people."
+          }
+        ],
+        "links": [
+          {
+            "why": "The weather office blamed the storm system, fed by Arabian Sea moisture, for the week of winter weather.",
+            "evidence": "The local meteorological office blamed a storm drawing warm moisture from the Arabian Sea."
+          },
+          {
+            "why": "The paper reports that the heavy snowfall from these storms caused several avalanches and landslides.",
+            "evidence": "Winter storms have hit the region for about a week, and heavy snowfall has caused several avalanches and landslides."
+          },
+          {
+            "why": "The same storms blocked highways and cut power, isolating people.",
+            "evidence": "The storms have also cut electricity, blocked major highways and stranded thousands of people."
+          }
+        ]
+      },
+      "call": null
+    },
+    "quiz": [
+      {
+        "q": "What was the dead-bacteria test supposed to be?",
+        "options": [
+          "A negative control",
+          "The main treatment",
+          "A vaccine trial"
+        ],
+        "answer": 0,
+        "why": "The dead-bacteria test was meant to be a negative control.",
+        "story": "lead"
+      },
+      {
+        "q": "Which clock protein rose after exposure to bacterial components?",
+        "options": [
+          "Insulin",
+          "PER2",
+          "Keratin"
+        ],
+        "answer": 1,
+        "why": "Bacterial components quickly raised levels of PER2.",
+        "story": "lead"
+      },
+      {
+        "q": "In Kashmir's Gurez valley, how many people were still missing on Friday morning?",
+        "options": [
+          "6",
+          "260",
+          "26"
+        ],
+        "answer": 2,
+        "why": "The Indian Army said 26 people were still missing.",
+        "story": "world"
+      },
+      {
+        "q": "What does the LZ detector use to look for dark matter?",
+        "options": [
+          "10 tonnes of liquid xenon",
+          "A space telescope",
+          "Sea water"
+        ],
+        "answer": 0,
+        "why": "LZ holds 10 tonnes of ultra-pure liquid xenon.",
+        "story": "science_and_technology"
+      },
+      {
+        "q": "What share of UK 11- to 17-year-olds had tried smoking in 2026?",
+        "options": [
+          "8%",
+          "18%",
+          "48%"
+        ],
+        "answer": 1,
+        "why": "An ASH survey found 18% had tried smoking.",
+        "story": "health"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The body clock study included data from people.",
+        "true": false,
+        "why": "The evidence comes from mouse cells, tissues and cultures; no human data were reported.",
+        "story": "lead"
+      },
+      {
+        "claim": "Los Angeles County's tornado watch was its first since 2006.",
+        "true": true,
+        "why": "The paper says it was the first for the county since 2006.",
+        "story": "climate_and_environment"
+      },
+      {
+        "claim": "Works from 1931 entered the US public domain on 1 January 2027.",
+        "true": true,
+        "why": "Copyright ended for 1931 works on 1 January 2027.",
+        "story": "history_and_geography"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Santa Cruz, California",
+        "lat": 36.97,
+        "lon": -122.03,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Gurez valley",
+        "lat": 34.63,
+        "lon": 74.84,
+        "countries": [
+          "India"
+        ]
+      },
+      {
+        "story": "science_and_technology",
+        "place": "South Dakota",
+        "lat": 44.35,
+        "lon": -103.75,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "climate_and_environment",
+        "place": "Oxnard, California",
+        "lat": 34.2,
+        "lon": -119.18,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "health",
+        "place": "London",
+        "lat": 51.51,
+        "lon": -0.13,
+        "countries": [
+          "United Kingdom"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "health",
+        "q": "About how many people a year die from smoking-related illness in the UK?",
+        "answer": 75000,
+        "prefix": "",
+        "unit": "people",
+        "min": 5000,
+        "max": 200000,
+        "why": "Smoking-related illness kills about 75,000 people a year in the UK."
+      },
+      {
+        "story": "science_and_technology",
+        "q": "How far underground is the LZ detector?",
+        "answer": 1.5,
+        "prefix": "",
+        "unit": "km",
+        "min": 0.1,
+        "max": 5,
+        "why": "LZ sits about 1.5 km underground in South Dakota."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "Bits of Germs Can Change a Cell's Clock",
+        "body": [
+          "Almost every cell in your body keeps time. It runs on a cycle of about 24 hours. This is called a circadian clock.",
+          "Scientists in California put mouse cells next to dead bacteria. They expected nothing to happen. Instead, the cells' clocks shifted by hours!",
+          "A clock protein called PER2 went up. The test used mouse cells, not people, so there is more to learn."
+        ]
+      },
+      "world": {
+        "headline": "Heavy Snow Causes Avalanches in Kashmir",
+        "body": [
+          "An avalanche is a big slide of snow down a mountain. On Thursday, one buried houses in a village in Kashmir's Gurez valley.",
+          "At least 72 people died, and 26 were still missing on Friday. The weather office blamed a storm bringing warm, wet air from the Arabian Sea. Storms have brought heavy snow for about a week.",
+          "Helicopters carried rescue teams in. More snow is forecast from 2 to 4 January."
+        ]
+      },
+      "science_and_technology": {
+        "headline": "One Flash, and a Big Idea",
+        "body": [
+          "Scientists know four forces, like gravity. Could there be a fifth?",
+          "Deep under South Dakota, a detector called LZ holds 10 tonnes of liquid xenon. It looks for flashes from dark matter, a mystery material. In September 2026, it saw one very strong flash.",
+          "A scientist in Italy says a fifth force might explain it. Others say one flash is not enough to be sure."
+        ]
+      },
+      "climate_and_environment": {
+        "headline": "Big Storm Floods Los Angeles",
+        "body": [
+          "An atmospheric river is a long band of wet air. One brought heavy rain to Southern California on New Year's Day.",
+          "Floods closed roads. A short tornado hit Oxnard, but no one was reported hurt.",
+          "The Rose Parade moved to Saturday. It was the first weather change in its 138 years. The Rose Bowl football game moved to Saturday too, and mountain winds were forecast to gust above 60 mph."
+        ]
+      },
+      "health": {
+        "headline": "UK Stops Cigarette Sales to a Whole Generation",
+        "body": [
+          "A new UK law began on 1 January. Shops can never sell cigarettes to anyone born on or after 1 January 2009.",
+          "Most smokers start as teenagers. Smoking illness kills about 75,000 people a year in the UK.",
+          "Shops that break the law face a fine of 200 pounds. Smoking itself is not punished. The UK is only the second country with a law like this, after the Maldives."
+        ]
+      },
+      "history_and_geography": {
+        "headline": "Old Films and Books Are Now Free to Use",
+        "body": [
+          "Copyright lets creators control their work for a time. When it ends, anyone can use the work.",
+          "On 1 January 2027, works from 1931 became free in the US. They include the films Dracula and Frankenstein and the first Babar book.",
+          "The first US copyright law, in 1790, gave just 14 years. Today some works are protected for 95 years. Rules are different in each country, so a work can be free in one place but not another."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "edition": "junior-daily",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 47,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  CENTRAL ASIA",
+      "headline": "A Forest in the Desert Saves the Bukhara Deer",
+      "deck": "Along the Amu Darya river in Uzbekistan, a rare deer is growing in number.",
+      "body": [
+        "Uzbekistan is a country in Central Asia. In its north-west, in a region called Karakalpakstan, the Amu Darya river flows through dry desert.",
+        "Along the riverbanks grows a strip of woodland called tugai. One tugai forest, Badai-Tugai, is home to the biggest group of Bukhara deer in the world. Local people call the deer the khongul.",
+        "It all began small. In 1976, three deer were brought to Badai-Tugai from Tajikistan, another country nearby. By 2002, only an estimated 350 to 450 of these deer were left in the wild.",
+        "That year, four neighbours (Uzbekistan, Kazakhstan, Tajikistan and Turkmenistan) agreed to protect them. A 2024 UN count now estimates 4,320 to 4,600 deer. In December, 10 deer moved to Zarafshan National Nature Park and 10 to a place called Nazarkhan."
+      ],
+      "map": {
+        "title": "Where the deer live",
+        "label_top": "KAZAKHSTAN",
+        "label_bottom": "TURKMENISTAN",
+        "footnote": "A new plan aims to link forests so deer can cross into Turkmenistan.",
+        "caption": "Badai-Tugai lies along the Amu Darya in north-western Uzbekistan.",
+        "countries": [
+          "Uzbekistan",
+          "Turkmenistan",
+          "Kazakhstan",
+          "Tajikistan"
+        ]
+      },
+      "why": "When countries share rivers and animals, they can save a species by working together.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+          "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  GREECE",
+      "headline": "No Social Media Under 15 in Greece From Now On",
+      "deck": "Greece is the first country in the European Union with an age limit like this.",
+      "body": [
+        "Greece is a country in southern Europe. From 1 January, children there who are younger than 15 may not have accounts on social media apps such as Instagram, TikTok and Facebook.",
+        "The rule goes by the year you were born. Children born in 2012 can join this year. Chat apps such as WhatsApp are not part of the ban.",
+        "Families are not fined. Instead, the app companies must check ages and switch off accounts that break the rule. Australia has had a limit for under-16s since December 2025."
+      ],
+      "chart": {
+        "title": "Social media age limits",
+        "subtitle": "Youngest age allowed, in years",
+        "labels": [
+          "Greece",
+          "Australia"
+        ],
+        "values": [
+          15,
+          16
+        ],
+        "max": 18,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Greece bans accounts under 15; Australia limits under-16s."
+      },
+      "why": "Other countries are watching whether these age checks work.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+          "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "United States: A huge storm moved the Rose Parade in Pasadena, California, to Saturday.",
+        "United Kingdom: A new law means shops may never sell cigarettes to anyone born on or after 1 January 2009."
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "The first report, due 15 January, on accounts switched off in Greece.",
+        "More news of the Bukhara deer in their two new homes."
+      ]
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    }
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Which river flows past the Badai-Tugai forest?",
+        "options": [
+          "The Nile",
+          "The Amu Darya",
+          "The Thames"
+        ],
+        "answer": 1,
+        "why": "Badai-Tugai grows along the Amu Darya river in Uzbekistan.",
+        "story": "lead"
+      },
+      {
+        "q": "How many deer were first brought to Badai-Tugai in 1976?",
+        "options": [
+          "Three",
+          "Thirty",
+          "Three hundred"
+        ],
+        "answer": 0,
+        "why": "In 1976, three deer were brought from Tajikistan.",
+        "story": "lead"
+      },
+      {
+        "q": "In Greece, who must check ages for social media?",
+        "options": [
+          "Parents",
+          "Teachers",
+          "The app companies"
+        ],
+        "answer": 2,
+        "why": "The app companies must check ages and switch off accounts.",
+        "story": "world"
+      },
+      {
+        "q": "Which country started an under-16 limit in December 2025?",
+        "options": [
+          "Australia",
+          "Greece",
+          "Uzbekistan"
+        ],
+        "answer": 0,
+        "why": "Australia started a similar limit for under-16s in December 2025.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "Local people call the Bukhara deer the khongul.",
+        "true": true,
+        "why": "The paper says local people call the deer the khongul.",
+        "story": "lead"
+      },
+      {
+        "claim": "In Greece, WhatsApp is part of the social media ban.",
+        "true": false,
+        "why": "Chat apps such as WhatsApp are not part of the ban.",
+        "story": "world"
+      },
+      {
+        "claim": "Children born in 2012 in Greece can join social media this year.",
+        "true": true,
+        "why": "Children born in 2012 can join from 1 January 2027.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Amu Darya river",
+        "lat": 42.0,
+        "lon": 60.0,
+        "countries": [
+          "Uzbekistan"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Athens",
+        "lat": 37.98,
+        "lon": 23.73,
+        "countries": [
+          "Greece"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "What is the highest 2024 estimate for wild Bukhara deer?",
+        "answer": 4600,
+        "prefix": "",
+        "unit": "deer",
+        "min": 500,
+        "max": 10000,
+        "why": "A 2024 UN count estimates 4,320 to 4,600 deer."
+      },
+      {
+        "story": "lead",
+        "q": "At most, how many Bukhara deer were left in the wild in 2002?",
+        "answer": 450,
+        "prefix": "",
+        "unit": "deer",
+        "min": 50,
+        "max": 2000,
+        "why": "By 2002, only an estimated 350 to 450 were left."
+      }
+    ]
+  }
+}

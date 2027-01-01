@@ -1,0 +1,2141 @@
+{
+ "world": {
+  "label": "WORLD",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "uk-smoking-ban",
+    "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+    "what_happened": "A new law started across the UK on 1 January 2027 that makes it illegal for shops to sell cigarettes and tobacco to anyone born on or after 1 January 2009. Smoking itself is not punished; shops that break the law face a £200 on-the-spot fine or prosecution.",
+    "why_it_matters": "Because the age line moves up every year, people born from 2009 onward can never legally buy cigarettes, creating what officials call a smoke-free generation.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The law started across the UK on Friday, 1 January 2027.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "It makes it illegal for shops to sell cigarettes and tobacco products to anyone born on or after 1 January 2009.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "It also bars sales of herbal smoking products, rolling tobacco and cigarette papers to that group.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The law does not penalise smoking itself.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Shops that break it face an on-the-spot fine of £200 (about €240) or prosecution; people who buy cigarettes for others also face fines.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The law was passed in April 2026.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The first group affected turns 18 on 1 January 2027; under the old rules they would have been allowed to buy cigarettes for the first time.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Health minister Yvette Cooper called it a 'historic milestone'.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "England's chief medical officer Chris Whitty said it starts a smoke-free generation and called smoking the greatest preventable health disaster short of war in 150 years.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Cancer Research UK said the law will prevent 'thousands of future cancers'.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "In 2025 the UK had about 4.9 million adult smokers, nearly 10% of the population, according to the ONS.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Smoking-related illness kills about 75,000 people a year in the UK.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "A 2026 ASH survey found 18% of 11- to 17-year-olds had tried smoking and 19% had vaped; most smokers start in their teens.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The UK is the first European nation to adopt this kind of law, and the second country in the world after the Maldives, which in 2025 banned sales to anyone born after 1 January 2007.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The UK banned vape sales to under-18s in October 2026 and disposable vapes in 2025; a ban on tobacco and vaping advertising and sponsorship is planned for June.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The legal age to buy cigarettes in the UK was raised from 16 to 18 in 2007, the same year smoking indoors in public places was banned.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Adult smokers in the UK (2025)",
+      "value": 4.9,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "Deaths a year from smoking illness in the UK",
+      "value": 75000,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "On-the-spot fine for shops",
+      "value": 200,
+      "unit": "pounds",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "11-17-year-olds who had tried smoking (2026)",
+      "value": 18,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     }
+    ],
+    "geography": "United Kingdom (England, Scotland, Wales, Northern Ireland); the Maldives in the Indian Ocean has a similar law",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "kashmir-avalanche-rescue",
+    "headline": "Rescuers search Kashmir's Gurez valley after the season's worst avalanche",
+    "what_happened": "Rescue teams from the Indian Army, the National Disaster Response Force and the Air Force kept searching the Gurez valley after an avalanche buried homes in the village of GD Sheikh on Thursday. Government authorities said at least 72 people had died, and a second avalanche on Friday killed 13 more.",
+    "why_it_matters": "A week of winter storms has cut roads, power and phone lines across the region, and more snow is forecast from 2 to 4 January.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The avalanche hit the Gurez valley in Indian-administered Kashmir on Thursday morning and buried houses in the village of GD Sheikh.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "It was the worst avalanche of the season.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Government authorities said at least 72 people had died by Friday; a second avalanche in the region on Friday killed 13 more.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "As of 10 a.m. local time on Friday, the Indian Army said 26 people were still missing.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The Indian Army, the National Disaster Response Force and the Indian Air Force are taking part in the rescue; avalanche rescue and medical teams were flown in by helicopter.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The Air Force carried at least 36 people out of Gurez by helicopter before bad weather stopped the flights.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Jammu and Kashmir Police said searches would continue until all missing people are accounted for.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Winter storms have hit the region for about a week, with heavy snow causing several avalanches and landslides, stranding thousands of people, cutting electricity and blocking major highways.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The local weather office blamed a storm drawing warm moisture from the Arabian Sea.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The India Meteorological Department warned of more snowfall between 2 and 4 January.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Prime Minister Narendra Modi said he was 'deeply pained by the loss of lives' and announced 200,000 rupees for each family that lost someone and 50,000 rupees for each injured person.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Union Minister Jitendra Singh said recovering those who died was 'proving difficult'.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Storms also hit north Kashmir and neighbouring Ladakh, where at least 21 people died over the past week, according to Reuters as cited by CBS News.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "People still missing (Friday 10 a.m.)",
+      "value": 26,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "label": "People flown out by the Air Force",
+      "value": 36,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     }
+    ],
+    "geography": "Gurez valley, Indian-administered Kashmir; neighbouring Ladakh; Arabian Sea",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bukhara-deer",
+    "headline": "Riverside forests help Bukhara deer bounce back in Uzbekistan",
+    "what_happened": "Bukhara deer, which had fallen to an estimated 350 to 450 in the wild across Central Asia by 2002, now number about 4,320 to 4,600, a 2024 UN assessment estimated. Uzbekistan's tugai riverside forests along the Amu Darya, such as Badai-Tugai, are at the heart of the recovery.",
+    "why_it_matters": "It shows that protecting habitat, breeding animals for release and countries working together can bring a species back from the brink.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "In 1976, three Bukhara deer were brought to the Badai-Tugai forest from Tajikistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In the 1980s the local herd went up and down between 25 and 30 deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "By 2002 only an estimated 350 to 450 Bukhara deer were left in the wild across Central Asia.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A 2024 assessment for the UN Convention on Migratory Species estimated 4,320 to 4,600 wild Bukhara deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai's deer population is described as the largest in the world.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai is a forest in Karakalpakstan, north-western Uzbekistan, along the Amu Darya river and surrounded by desert; it is part of the Lower Amu Darya Biosphere Reserve.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "The Amu Darya and Syr Darya rivers historically fed the Aral Sea.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Tugai is the special riverside woodland of the region: it gives deer food and shelter, protects riverbanks from wearing away and helps keep moisture in the soil.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In 2002, four countries (Uzbekistan, Kazakhstan, Tajikistan and Turkmenistan) signed an agreement to protect the deer and restore their numbers.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Breeding programmes at Khorezm National Nature Park prepare deer to be released into the wild.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In December 2026, 20 deer were moved from Badai-Tugai: 10 to Zarafshan National Nature Park and 10 to Nazarkhan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A September 2026 plan aims to reconnect stretches of forest along the Amu Darya so deer can move between Uzbekistan and Turkmenistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Camera traps supplied through a project with the UNDP track the deer's daily and seasonal movements without disturbing them.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Nurali Rakhmov said the deer is known locally as the khongul, and most are active from 6 p.m. to 5 a.m.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Threats have included water being taken from rivers to water farmland, loss of habitat and illegal hunting; as numbers grow, isolated groups can face food shortages and inbreeding.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Zakir Rajabov hopes the deer recover enough to be taken off Uzbekistan's national list of threatened species.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Wild Bukhara deer left in 2002 (high estimate)",
+      "value": 450,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Wild Bukhara deer in 2024 (high estimate)",
+      "value": 4600,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer moved from Badai-Tugai in December 2026",
+      "value": 20,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer brought to Badai-Tugai in 1976",
+      "value": 3,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "geography": "Uzbekistan (Karakalpakstan region), Amu Darya and Syr Darya rivers, the Aral Sea, Kyzylkum desert; Kazakhstan, Tajikistan, Turkmenistan",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "greece-social-media-ban",
+    "headline": "Greece's social media ban for under-15s begins",
+    "what_happened": "From 1 January 2027 Greece bans social media accounts for children under 15, the first EU country with a national age limit. Companies such as Meta and TikTok, not parents or children, are responsible for enforcing it.",
+    "why_it_matters": "Other countries are watching how age checks work in practice, after Australia began an under-16 limit in December 2025.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Greece bans social media for under-15s from 1 January 2027, the first EU country with a national age limit.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "The rule covers new and existing accounts, and parents cannot give permission to get around it.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Age is counted by birth year: children born in 2012 can use social media from 1 January 2027, and those born in 2013 from 2028.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Covered services include Facebook, Instagram and TikTok; messaging apps such as WhatsApp, Viber and Messenger are not covered, and it is unclear whether YouTube and Snapchat are.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Meta and TikTok committed to start switching off accounts that break the rule in early January and finish by the end of February, reporting numbers every two weeks from 15 January.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Greece built Kids Wallet and Gov.gr Wallet, which confirm someone's age without revealing their full identity.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Parents and children are not fined; only companies face penalties, which under EU rules can reach 6% of their yearly worldwide turnover.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Owning a phone, search engines, educational sites, email and film and series services are not restricted.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Families can download a copy of a child's data before the account is switched off.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "fact": "Australia has had an under-16 restriction since 10 December 2025.",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Age limit in Greece",
+      "value": 15,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     },
+     {
+      "label": "Age limit in Australia",
+      "value": 16,
+      "unit": "years",
+      "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+     }
+    ],
+    "geography": "Greece (Athens); Australia",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "fifth-force-dark-matter",
+    "headline": "One strange flash deep underground hints at a possible fifth force",
+    "what_happened": "An Italian physicist has proposed that a single unusually energetic event seen by the LUX-ZEPLIN dark matter detector in South Dakota could come from a new, fifth force linking dark matter to ordinary matter. Scientists stress that one event is not enough to prove anything.",
+    "why_it_matters": "Physics knows four forces; finding a fifth, or finding dark matter, would be one of the biggest discoveries in science.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The four known forces of nature are gravity, electromagnetism, the strong nuclear force and the weak nuclear force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Mattia Di Mauro, a physicist at Italy's National Institute for Nuclear Physics in Turin, published the idea in Physical Review D on 14 December.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "He proposes that an unexplained signal could come from an unknown interaction between dark matter and ordinary matter, carried by a fifth force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "The LUX-ZEPLIN (LZ) detector sits about 1.5 km underground at the Sanford Underground Research Facility in South Dakota, USA.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "LZ uses 10 tonnes of ultra-pure liquid xenon; a dark matter particle hitting a xenon nucleus could make tiny flashes of light and electrical signals.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In September 2026, the LZ team reported a single, unusually energetic event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In the new idea, dark matter could exist in two states, one slightly heavier, and fast particles could switch to the heavier state when they hit, which might explain the high-energy event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "A single event is not enough to prove dark matter particles or a new force; it could be a rare background event or a statistical fluke.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Rick Gaitskell of Brown University, who works on LZ, said in September: 'With only one event, we don't want to get ahead of ourselves.'",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Next, scientists will look at more LZ data, similar experiments such as XENONnT at Gran Sasso in Italy, and searches at CERN's Large Hadron Collider.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Depth of the LZ detector",
+      "value": 1.5,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Liquid xenon in LZ",
+      "value": 10,
+      "unit": "tonnes",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Known forces of nature",
+      "value": 4,
+      "unit": "forces",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "geography": "Sanford Underground Research Facility, South Dakota, USA; Turin and Gran Sasso, Italy; CERN near Geneva, Switzerland",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
+   }
+  ]
+ },
+ "united states": {
+  "label": "UNITED STATES",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "california-storm-rose-parade",
+    "headline": "A storm brings floods and rare tornadoes to Los Angeles, and the Rose Parade moves to Saturday",
+    "what_happened": "The last day of a long atmospheric river storm brought heavy rain, flooded roads and a short tornado in Oxnard on 1 January. For the first time in its 138-year history, the Rose Parade in Pasadena was moved because of weather, to 8 a.m. on Saturday 2 January.",
+    "why_it_matters": "Los Angeles County had its first tornado watch since 2006, and families were told to stay off flooded roads.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The National Weather Service called Friday, 1 January, the 'grand finale' of a long-lasting atmospheric river storm.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Rain of about 1 inch an hour was expected to be common across Southern California on Friday.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "A tornado touched down in Oxnard at 6:18 a.m. on Friday; it lasted about a minute, travelled about half a mile and had winds of about 70 mph.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Oxnard tornado damaged several homes at a mobile home park, and no injuries were reported.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Los Angeles, Santa Barbara and Ventura counties were under a tornado watch, the first for Los Angeles County since 2006.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Flooding closed part of the 5 Freeway near East Los Angeles and State Route 110 in South Pasadena; officials urged people to stay off the roads.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Rose Parade was postponed, the first weather-related schedule change in its 138-year history, and will be held at 8 a.m. on Saturday in Pasadena.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Rose Bowl game between Wake Forest and Texas was moved to Saturday, 2 January, at 1 p.m.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Mountain wind gusts of more than 60 mph were forecast, with 35 to 45 mph in the valleys.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Years of Rose Parade history",
+      "value": 138,
+      "unit": "years",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "label": "Oxnard tornado winds",
+      "value": 70,
+      "unit": "mph",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "label": "Rain rate expected",
+      "value": 1,
+      "unit": "inch an hour",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     }
+    ],
+    "geography": "Southern California: Los Angeles, Pasadena, Oxnard (Ventura County), Santa Barbara; Pacific Ocean",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "public-domain-2027",
+    "headline": "Babar, Pluto's name and 1931 films become free for everyone to use",
+    "what_happened": "On 1 January 2027, US copyright ended for creative works from 1931 and sound recordings from 1926, so they entered the public domain. They include the films Dracula, Frankenstein and City Lights, Salvador Dalí's painting The Persistence of Memory, the first Babar book, and Mickey Mouse cartoons including The Moose Hunt, where Pluto is named for the first time.",
+    "why_it_matters": "Anyone can now use, share or build on these works, even to make money, without asking permission.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A work enters the public domain when its copyright ends; then anyone can use, share or build on it, even to make money, without permission.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "On 1 January 2027, copyright expired for creative works from 1931 and sound recordings from 1926.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Law professor Jennifer Jenkins, director of Duke University's Center for the Study of the Public Domain, said: 'Copyright terms expire, and that's by design.'",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The first US copyright law, in 1790, gave 14 years, with 14 more if the author was still alive.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Today most US works are protected for the author's life plus 70 years; some are protected for 95 years after publication.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The book Histoire de Babar, le petit elephant by Jean de Brunhoff is now in the public domain.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Twelve Mickey Mouse cartoons entered the public domain, including The Moose Hunt, where Pluto is named for the first time.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The 1931 films City Lights (Charlie Chaplin), Dracula and Frankenstein entered the public domain.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Art entering the public domain includes Salvador Dali's The Persistence of Memory and Frida Kahlo's Frieda and Diego Rivera.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Songs include As Time Goes By and Mood Indigo, and the book The Joy of Cooking is on the list.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Rules differ by country, so a work can be free in one country and still protected in another.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "In 2028, works from 1932 enter the US public domain, including the first Little House book by Laura Ingalls Wilder.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Year of works now free",
+      "value": 1931,
+      "unit": "",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "label": "Mickey Mouse cartoons now free",
+      "value": 12,
+      "unit": "cartoons",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "label": "Years of copyright in the first US law",
+      "value": 14,
+      "unit": "years",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     }
+    ],
+    "geography": "United States (Duke University, North Carolina); works from France (Babar), Spain (Dali) and Mexico (Kahlo)",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "india": {
+  "label": "INDIA",
+  "hours": 48,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "kashmir-avalanche-rescue",
+    "headline": "Rescuers search Kashmir's Gurez valley after the season's worst avalanche",
+    "what_happened": "Rescue teams from the Indian Army, the National Disaster Response Force and the Air Force kept searching the Gurez valley after an avalanche buried homes in the village of GD Sheikh on Thursday. Government authorities said at least 72 people had died, and a second avalanche on Friday killed 13 more.",
+    "why_it_matters": "A week of winter storms has cut roads, power and phone lines across the region, and more snow is forecast from 2 to 4 January.",
+    "importance": 9,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The avalanche hit the Gurez valley in Indian-administered Kashmir on Thursday morning and buried houses in the village of GD Sheikh.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "It was the worst avalanche of the season.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Government authorities said at least 72 people had died by Friday; a second avalanche in the region on Friday killed 13 more.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "As of 10 a.m. local time on Friday, the Indian Army said 26 people were still missing.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The Indian Army, the National Disaster Response Force and the Indian Air Force are taking part in the rescue; avalanche rescue and medical teams were flown in by helicopter.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The Air Force carried at least 36 people out of Gurez by helicopter before bad weather stopped the flights.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Jammu and Kashmir Police said searches would continue until all missing people are accounted for.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Winter storms have hit the region for about a week, with heavy snow causing several avalanches and landslides, stranding thousands of people, cutting electricity and blocking major highways.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The local weather office blamed a storm drawing warm moisture from the Arabian Sea.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "The India Meteorological Department warned of more snowfall between 2 and 4 January.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Prime Minister Narendra Modi said he was 'deeply pained by the loss of lives' and announced 200,000 rupees for each family that lost someone and 50,000 rupees for each injured person.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Union Minister Jitendra Singh said recovering those who died was 'proving difficult'.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "fact": "Storms also hit north Kashmir and neighbouring Ladakh, where at least 21 people died over the past week, according to Reuters as cited by CBS News.",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "People still missing (Friday 10 a.m.)",
+      "value": 26,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     },
+     {
+      "label": "People flown out by the Air Force",
+      "value": 36,
+      "unit": "people",
+      "source_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+     }
+    ],
+    "geography": "Gurez valley, Indian-administered Kashmir; neighbouring Ladakh; Arabian Sea",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "india-space-2027",
+    "headline": "India plans 21 space launches in 2027, with the first uncrewed Gaganyaan flight",
+    "what_happened": "India has proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by private or other non-government groups, Minister Jitendra Singh told the Lok Sabha on 30 December. The first uncrewed test of the Gaganyaan human spaceflight craft, G1, is targeted for the end of March, with a humanoid robot called Vyommitra in the crew seat.",
+    "why_it_matters": "Gaganyaan is India's plan to fly its own astronauts; the first crewed mission is targeted for 2028.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by non-government groups.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Minister Jitendra Singh announced the plan in the Lok Sabha on 30 December 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Gaganyaan's first uncrewed orbital test, G1, is targeted for the end of March 2027, with a humanoid robot called Vyommitra expected in the crew seat.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Two more uncrewed flights, G2 and G3, will follow, and the first crewed mission is targeted for 2028.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "In December 2026, India tested a staged parachute and a device meant to turn the craft upright if it tips over in the sea.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Four Air Force pilots have been selected for the Gaganyaan programme.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Mission ShakthiSAT, run by Space Kidz India, involves 12,000 girls across 108 countries and is waiting to launch in the second week of January 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's second spaceport, at Kulasekarapattinam in Tamil Nadu, expects its first launch in March or April 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Skyroot's Vikram-1 became the first private rocket to reach orbit from Indian soil, on 18 July 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's space economy is valued at about US$9 billion, and the government aims for US$40-45 billion over the next 7-10 years.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Launches proposed for 2027",
+      "value": 21,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "ISRO launches in the plan",
+      "value": 14,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "Girls in ShakthiSAT",
+      "value": 12000,
+      "unit": "girls",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "geography": "India: Sriharikota, Kulasekarapattinam (Tamil Nadu); Bay of Bengal",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "science": {
+  "label": "SCIENCE",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "fifth-force-dark-matter",
+    "headline": "One strange flash deep underground hints at a possible fifth force",
+    "what_happened": "An Italian physicist has proposed that a single unusually energetic event seen by the LUX-ZEPLIN dark matter detector in South Dakota could come from a new, fifth force linking dark matter to ordinary matter. Scientists stress that one event is not enough to prove anything.",
+    "why_it_matters": "Physics knows four forces; finding a fifth, or finding dark matter, would be one of the biggest discoveries in science.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The four known forces of nature are gravity, electromagnetism, the strong nuclear force and the weak nuclear force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Mattia Di Mauro, a physicist at Italy's National Institute for Nuclear Physics in Turin, published the idea in Physical Review D on 14 December.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "He proposes that an unexplained signal could come from an unknown interaction between dark matter and ordinary matter, carried by a fifth force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "The LUX-ZEPLIN (LZ) detector sits about 1.5 km underground at the Sanford Underground Research Facility in South Dakota, USA.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "LZ uses 10 tonnes of ultra-pure liquid xenon; a dark matter particle hitting a xenon nucleus could make tiny flashes of light and electrical signals.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In September 2026, the LZ team reported a single, unusually energetic event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In the new idea, dark matter could exist in two states, one slightly heavier, and fast particles could switch to the heavier state when they hit, which might explain the high-energy event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "A single event is not enough to prove dark matter particles or a new force; it could be a rare background event or a statistical fluke.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Rick Gaitskell of Brown University, who works on LZ, said in September: 'With only one event, we don't want to get ahead of ourselves.'",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Next, scientists will look at more LZ data, similar experiments such as XENONnT at Gran Sasso in Italy, and searches at CERN's Large Hadron Collider.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Depth of the LZ detector",
+      "value": 1.5,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Liquid xenon in LZ",
+      "value": 10,
+      "unit": "tonnes",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Known forces of nature",
+      "value": 4,
+      "unit": "forces",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "geography": "Sanford Underground Research Facility, South Dakota, USA; Turin and Gran Sasso, Italy; CERN near Geneva, Switzerland",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "bacteria-body-clocks",
+    "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+    "what_happened": "Scientists at the University of California, Santa Cruz found that soluble parts of bacteria, even without live bacteria, quickly raised a clock protein called PER2 and shifted the timing of mouse cells' daily clocks by hours. The finding came from an experiment that was meant to be a control.",
+    "why_it_matters": "Body clocks control sleepiness, energy and immunity; germs may be a third signal that sets them, alongside light and temperature, though so far this is shown only in mouse cells.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Circadian clocks are internal 24-hour timekeepers that run inside nearly every cell of the body; in mammals a master clock in the brain signals the rest of the body.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "These clocks help control sleepiness, energy, metabolism, body temperature and immune responses.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The study was led by Jacqueline Kimmey at the University of California, Santa Cruz, with Carrie Partch, and published in Science Advances on 1 January 2027.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Soluble parts of bacteria, without live bacteria, quickly raised levels of a clock protein called PER2 and shifted cell timing by hours in mouse cells and tissues.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Every bacterial species the team tested caused a shift; they included Streptococcus pneumoniae and E. coli.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The dead-bacteria result came from an experiment that was supposed to be a control; Kimmey said: 'It was supposed to be a negative control.'",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Modelling and cell experiments showed that regular daily exposure to bacterial signals helped cells keep strong daily rhythms.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The authors suggest microbe signals may be an ancient clock-setter alongside light and temperature, but this is an idea, not yet proven.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The evidence comes from mouse cells, tissues and cell cultures; no human data were reported.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Body clocks being out of step is linked to heart disease, metabolic disorders and cancer.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Length of a circadian cycle",
+      "value": 24,
+      "unit": "hours",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "geography": "Santa Cruz, California, USA",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "bukhara-deer",
+    "headline": "Riverside forests help Bukhara deer bounce back in Uzbekistan",
+    "what_happened": "Bukhara deer, which had fallen to an estimated 350 to 450 in the wild across Central Asia by 2002, now number about 4,320 to 4,600, a 2024 UN assessment estimated. Uzbekistan's tugai riverside forests along the Amu Darya, such as Badai-Tugai, are at the heart of the recovery.",
+    "why_it_matters": "It shows that protecting habitat, breeding animals for release and countries working together can bring a species back from the brink.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "In 1976, three Bukhara deer were brought to the Badai-Tugai forest from Tajikistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In the 1980s the local herd went up and down between 25 and 30 deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "By 2002 only an estimated 350 to 450 Bukhara deer were left in the wild across Central Asia.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A 2024 assessment for the UN Convention on Migratory Species estimated 4,320 to 4,600 wild Bukhara deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai's deer population is described as the largest in the world.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai is a forest in Karakalpakstan, north-western Uzbekistan, along the Amu Darya river and surrounded by desert; it is part of the Lower Amu Darya Biosphere Reserve.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "The Amu Darya and Syr Darya rivers historically fed the Aral Sea.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Tugai is the special riverside woodland of the region: it gives deer food and shelter, protects riverbanks from wearing away and helps keep moisture in the soil.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In 2002, four countries (Uzbekistan, Kazakhstan, Tajikistan and Turkmenistan) signed an agreement to protect the deer and restore their numbers.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Breeding programmes at Khorezm National Nature Park prepare deer to be released into the wild.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In December 2026, 20 deer were moved from Badai-Tugai: 10 to Zarafshan National Nature Park and 10 to Nazarkhan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A September 2026 plan aims to reconnect stretches of forest along the Amu Darya so deer can move between Uzbekistan and Turkmenistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Camera traps supplied through a project with the UNDP track the deer's daily and seasonal movements without disturbing them.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Nurali Rakhmov said the deer is known locally as the khongul, and most are active from 6 p.m. to 5 a.m.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Threats have included water being taken from rivers to water farmland, loss of habitat and illegal hunting; as numbers grow, isolated groups can face food shortages and inbreeding.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Zakir Rajabov hopes the deer recover enough to be taken off Uzbekistan's national list of threatened species.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Wild Bukhara deer left in 2002 (high estimate)",
+      "value": 450,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Wild Bukhara deer in 2024 (high estimate)",
+      "value": 4600,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer moved from Badai-Tugai in December 2026",
+      "value": 20,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer brought to Badai-Tugai in 1976",
+      "value": 3,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "geography": "Uzbekistan (Karakalpakstan region), Amu Darya and Syr Darya rivers, the Aral Sea, Kyzylkum desert; Kazakhstan, Tajikistan, Turkmenistan",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "india-space-2027",
+    "headline": "India plans 21 space launches in 2027, with the first uncrewed Gaganyaan flight",
+    "what_happened": "India has proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by private or other non-government groups, Minister Jitendra Singh told the Lok Sabha on 30 December. The first uncrewed test of the Gaganyaan human spaceflight craft, G1, is targeted for the end of March, with a humanoid robot called Vyommitra in the crew seat.",
+    "why_it_matters": "Gaganyaan is India's plan to fly its own astronauts; the first crewed mission is targeted for 2028.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by non-government groups.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Minister Jitendra Singh announced the plan in the Lok Sabha on 30 December 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Gaganyaan's first uncrewed orbital test, G1, is targeted for the end of March 2027, with a humanoid robot called Vyommitra expected in the crew seat.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Two more uncrewed flights, G2 and G3, will follow, and the first crewed mission is targeted for 2028.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "In December 2026, India tested a staged parachute and a device meant to turn the craft upright if it tips over in the sea.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Four Air Force pilots have been selected for the Gaganyaan programme.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Mission ShakthiSAT, run by Space Kidz India, involves 12,000 girls across 108 countries and is waiting to launch in the second week of January 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's second spaceport, at Kulasekarapattinam in Tamil Nadu, expects its first launch in March or April 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Skyroot's Vikram-1 became the first private rocket to reach orbit from Indian soil, on 18 July 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's space economy is valued at about US$9 billion, and the government aims for US$40-45 billion over the next 7-10 years.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Launches proposed for 2027",
+      "value": 21,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "ISRO launches in the plan",
+      "value": 14,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "Girls in ShakthiSAT",
+      "value": 12000,
+      "unit": "girls",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "geography": "India: Sriharikota, Kulasekarapattinam (Tamil Nadu); Bay of Bengal",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "science & tech": {
+  "label": "SCIENCE & TECH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "fifth-force-dark-matter",
+    "headline": "One strange flash deep underground hints at a possible fifth force",
+    "what_happened": "An Italian physicist has proposed that a single unusually energetic event seen by the LUX-ZEPLIN dark matter detector in South Dakota could come from a new, fifth force linking dark matter to ordinary matter. Scientists stress that one event is not enough to prove anything.",
+    "why_it_matters": "Physics knows four forces; finding a fifth, or finding dark matter, would be one of the biggest discoveries in science.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The four known forces of nature are gravity, electromagnetism, the strong nuclear force and the weak nuclear force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Mattia Di Mauro, a physicist at Italy's National Institute for Nuclear Physics in Turin, published the idea in Physical Review D on 14 December.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "He proposes that an unexplained signal could come from an unknown interaction between dark matter and ordinary matter, carried by a fifth force.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "The LUX-ZEPLIN (LZ) detector sits about 1.5 km underground at the Sanford Underground Research Facility in South Dakota, USA.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "LZ uses 10 tonnes of ultra-pure liquid xenon; a dark matter particle hitting a xenon nucleus could make tiny flashes of light and electrical signals.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In September 2026, the LZ team reported a single, unusually energetic event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "In the new idea, dark matter could exist in two states, one slightly heavier, and fast particles could switch to the heavier state when they hit, which might explain the high-energy event.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "A single event is not enough to prove dark matter particles or a new force; it could be a rare background event or a statistical fluke.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Rick Gaitskell of Brown University, who works on LZ, said in September: 'With only one event, we don't want to get ahead of ourselves.'",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "fact": "Next, scientists will look at more LZ data, similar experiments such as XENONnT at Gran Sasso in Italy, and searches at CERN's Large Hadron Collider.",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Depth of the LZ detector",
+      "value": 1.5,
+      "unit": "km",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Liquid xenon in LZ",
+      "value": 10,
+      "unit": "tonnes",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     },
+     {
+      "label": "Known forces of nature",
+      "value": 4,
+      "unit": "forces",
+      "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     }
+    ],
+    "geography": "Sanford Underground Research Facility, South Dakota, USA; Turin and Gran Sasso, Italy; CERN near Geneva, Switzerland",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "light-ai-chips",
+    "headline": "German scientists open a centre to build AI chips that compute with light",
+    "what_happened": "Germany's Max Planck Institute for the Science of Light announced on 23 December a centre called Luminous Intelligence Labs to develop photonic computing, which uses light instead of electric signals to do AI calculations.",
+    "why_it_matters": "AI uses fast-growing amounts of electricity; light-based chips could be faster and use less energy, but they have so far been shown only on small tasks.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "On 23 December the Max Planck Institute for the Science of Light in Erlangen, Bavaria, announced Luminous Intelligence Labs, a centre for light-based AI.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "Photonic computing uses light rather than electrical signals to do calculations.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "The brightness of light can stand for a number, so halving the brightness multiplies the value by 0.5.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "Different colours (wavelengths) of light can carry separate streams of data at the same time.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "The chips are made of silicon with microscopic channels that guide light.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "Max Planck estimates that training one cutting-edge AI model can use as much electricity as about 100,000 German households use in a year.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "The International Energy Agency says electricity use by AI-focused data centres rose 50% in 2025.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "A 2024 MIT light-based chip did key calculations in under half a billionth of a second and reached 92.5% accuracy in a vowel-recognition test.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "fact": "Light chips still need electricity to make the light and run other electronics, and so far they have been shown on tasks like image recognition, not large language models.",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Households' yearly electricity to train one AI model",
+      "value": 100000,
+      "unit": "households",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     },
+     {
+      "label": "Rise in AI data centre electricity use in 2025",
+      "value": 50,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light"
+     }
+    ],
+    "geography": "Erlangen and Heidelberg, Germany",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Faster, greener AI? German scientists harness the power of light",
+      "url": "https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bacteria-body-clocks",
+    "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+    "what_happened": "Scientists at the University of California, Santa Cruz found that soluble parts of bacteria, even without live bacteria, quickly raised a clock protein called PER2 and shifted the timing of mouse cells' daily clocks by hours. The finding came from an experiment that was meant to be a control.",
+    "why_it_matters": "Body clocks control sleepiness, energy and immunity; germs may be a third signal that sets them, alongside light and temperature, though so far this is shown only in mouse cells.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Circadian clocks are internal 24-hour timekeepers that run inside nearly every cell of the body; in mammals a master clock in the brain signals the rest of the body.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "These clocks help control sleepiness, energy, metabolism, body temperature and immune responses.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The study was led by Jacqueline Kimmey at the University of California, Santa Cruz, with Carrie Partch, and published in Science Advances on 1 January 2027.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Soluble parts of bacteria, without live bacteria, quickly raised levels of a clock protein called PER2 and shifted cell timing by hours in mouse cells and tissues.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Every bacterial species the team tested caused a shift; they included Streptococcus pneumoniae and E. coli.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The dead-bacteria result came from an experiment that was supposed to be a control; Kimmey said: 'It was supposed to be a negative control.'",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Modelling and cell experiments showed that regular daily exposure to bacterial signals helped cells keep strong daily rhythms.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The authors suggest microbe signals may be an ancient clock-setter alongside light and temperature, but this is an idea, not yet proven.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The evidence comes from mouse cells, tissues and cell cultures; no human data were reported.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Body clocks being out of step is linked to heart disease, metabolic disorders and cancer.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Length of a circadian cycle",
+      "value": 24,
+      "unit": "hours",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "geography": "Santa Cruz, California, USA",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "india-space-2027",
+    "headline": "India plans 21 space launches in 2027, with the first uncrewed Gaganyaan flight",
+    "what_happened": "India has proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by private or other non-government groups, Minister Jitendra Singh told the Lok Sabha on 30 December. The first uncrewed test of the Gaganyaan human spaceflight craft, G1, is targeted for the end of March, with a humanoid robot called Vyommitra in the crew seat.",
+    "why_it_matters": "Gaganyaan is India's plan to fly its own astronauts; the first crewed mission is targeted for 2028.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "India proposed 21 launches for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by non-government groups.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Minister Jitendra Singh announced the plan in the Lok Sabha on 30 December 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Gaganyaan's first uncrewed orbital test, G1, is targeted for the end of March 2027, with a humanoid robot called Vyommitra expected in the crew seat.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Two more uncrewed flights, G2 and G3, will follow, and the first crewed mission is targeted for 2028.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "In December 2026, India tested a staged parachute and a device meant to turn the craft upright if it tips over in the sea.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Four Air Force pilots have been selected for the Gaganyaan programme.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Mission ShakthiSAT, run by Space Kidz India, involves 12,000 girls across 108 countries and is waiting to launch in the second week of January 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's second spaceport, at Kulasekarapattinam in Tamil Nadu, expects its first launch in March or April 2027.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "Skyroot's Vikram-1 became the first private rocket to reach orbit from Indian soil, on 18 July 2026.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "fact": "India's space economy is valued at about US$9 billion, and the government aims for US$40-45 billion over the next 7-10 years.",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Launches proposed for 2027",
+      "value": 21,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "ISRO launches in the plan",
+      "value": 14,
+      "unit": "launches",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     },
+     {
+      "label": "Girls in ShakthiSAT",
+      "value": 12000,
+      "unit": "girls",
+      "source_url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+     }
+    ],
+    "geography": "India: Sriharikota, Kulasekarapattinam (Tamil Nadu); Bay of Bengal",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "climate & environment": {
+  "label": "CLIMATE & ENVIRONMENT",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "bukhara-deer",
+    "headline": "Riverside forests help Bukhara deer bounce back in Uzbekistan",
+    "what_happened": "Bukhara deer, which had fallen to an estimated 350 to 450 in the wild across Central Asia by 2002, now number about 4,320 to 4,600, a 2024 UN assessment estimated. Uzbekistan's tugai riverside forests along the Amu Darya, such as Badai-Tugai, are at the heart of the recovery.",
+    "why_it_matters": "It shows that protecting habitat, breeding animals for release and countries working together can bring a species back from the brink.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "In 1976, three Bukhara deer were brought to the Badai-Tugai forest from Tajikistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In the 1980s the local herd went up and down between 25 and 30 deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "By 2002 only an estimated 350 to 450 Bukhara deer were left in the wild across Central Asia.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A 2024 assessment for the UN Convention on Migratory Species estimated 4,320 to 4,600 wild Bukhara deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai's deer population is described as the largest in the world.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai is a forest in Karakalpakstan, north-western Uzbekistan, along the Amu Darya river and surrounded by desert; it is part of the Lower Amu Darya Biosphere Reserve.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "The Amu Darya and Syr Darya rivers historically fed the Aral Sea.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Tugai is the special riverside woodland of the region: it gives deer food and shelter, protects riverbanks from wearing away and helps keep moisture in the soil.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In 2002, four countries (Uzbekistan, Kazakhstan, Tajikistan and Turkmenistan) signed an agreement to protect the deer and restore their numbers.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Breeding programmes at Khorezm National Nature Park prepare deer to be released into the wild.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In December 2026, 20 deer were moved from Badai-Tugai: 10 to Zarafshan National Nature Park and 10 to Nazarkhan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A September 2026 plan aims to reconnect stretches of forest along the Amu Darya so deer can move between Uzbekistan and Turkmenistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Camera traps supplied through a project with the UNDP track the deer's daily and seasonal movements without disturbing them.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Nurali Rakhmov said the deer is known locally as the khongul, and most are active from 6 p.m. to 5 a.m.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Threats have included water being taken from rivers to water farmland, loss of habitat and illegal hunting; as numbers grow, isolated groups can face food shortages and inbreeding.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Zakir Rajabov hopes the deer recover enough to be taken off Uzbekistan's national list of threatened species.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Wild Bukhara deer left in 2002 (high estimate)",
+      "value": 450,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Wild Bukhara deer in 2024 (high estimate)",
+      "value": 4600,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer moved from Badai-Tugai in December 2026",
+      "value": 20,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer brought to Badai-Tugai in 1976",
+      "value": 3,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "geography": "Uzbekistan (Karakalpakstan region), Amu Darya and Syr Darya rivers, the Aral Sea, Kyzylkum desert; Kazakhstan, Tajikistan, Turkmenistan",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "california-storm-rose-parade",
+    "headline": "A storm brings floods and rare tornadoes to Los Angeles, and the Rose Parade moves to Saturday",
+    "what_happened": "The last day of a long atmospheric river storm brought heavy rain, flooded roads and a short tornado in Oxnard on 1 January. For the first time in its 138-year history, the Rose Parade in Pasadena was moved because of weather, to 8 a.m. on Saturday 2 January.",
+    "why_it_matters": "Los Angeles County had its first tornado watch since 2006, and families were told to stay off flooded roads.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The National Weather Service called Friday, 1 January, the 'grand finale' of a long-lasting atmospheric river storm.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Rain of about 1 inch an hour was expected to be common across Southern California on Friday.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "A tornado touched down in Oxnard at 6:18 a.m. on Friday; it lasted about a minute, travelled about half a mile and had winds of about 70 mph.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Oxnard tornado damaged several homes at a mobile home park, and no injuries were reported.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Los Angeles, Santa Barbara and Ventura counties were under a tornado watch, the first for Los Angeles County since 2006.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Flooding closed part of the 5 Freeway near East Los Angeles and State Route 110 in South Pasadena; officials urged people to stay off the roads.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Rose Parade was postponed, the first weather-related schedule change in its 138-year history, and will be held at 8 a.m. on Saturday in Pasadena.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "The Rose Bowl game between Wake Forest and Texas was moved to Saturday, 2 January, at 1 p.m.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "fact": "Mountain wind gusts of more than 60 mph were forecast, with 35 to 45 mph in the valleys.",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Years of Rose Parade history",
+      "value": 138,
+      "unit": "years",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "label": "Oxnard tornado winds",
+      "value": 70,
+      "unit": "mph",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     },
+     {
+      "label": "Rain rate expected",
+      "value": 1,
+      "unit": "inch an hour",
+      "source_url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+     }
+    ],
+    "geography": "Southern California: Los Angeles, Pasadena, Oxnard (Ventura County), Santa Barbara; Pacific Ocean",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ },
+ "health": {
+  "label": "HEALTH",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "uk-smoking-ban",
+    "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+    "what_happened": "A new law started across the UK on 1 January 2027 that makes it illegal for shops to sell cigarettes and tobacco to anyone born on or after 1 January 2009. Smoking itself is not punished; shops that break the law face a £200 on-the-spot fine or prosecution.",
+    "why_it_matters": "Because the age line moves up every year, people born from 2009 onward can never legally buy cigarettes, creating what officials call a smoke-free generation.",
+    "importance": 8,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "The law started across the UK on Friday, 1 January 2027.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "It makes it illegal for shops to sell cigarettes and tobacco products to anyone born on or after 1 January 2009.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "It also bars sales of herbal smoking products, rolling tobacco and cigarette papers to that group.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The law does not penalise smoking itself.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Shops that break it face an on-the-spot fine of £200 (about €240) or prosecution; people who buy cigarettes for others also face fines.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The law was passed in April 2026.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The first group affected turns 18 on 1 January 2027; under the old rules they would have been allowed to buy cigarettes for the first time.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Health minister Yvette Cooper called it a 'historic milestone'.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "England's chief medical officer Chris Whitty said it starts a smoke-free generation and called smoking the greatest preventable health disaster short of war in 150 years.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Cancer Research UK said the law will prevent 'thousands of future cancers'.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "In 2025 the UK had about 4.9 million adult smokers, nearly 10% of the population, according to the ONS.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "Smoking-related illness kills about 75,000 people a year in the UK.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "A 2026 ASH survey found 18% of 11- to 17-year-olds had tried smoking and 19% had vaped; most smokers start in their teens.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The UK is the first European nation to adopt this kind of law, and the second country in the world after the Maldives, which in 2025 banned sales to anyone born after 1 January 2007.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The UK banned vape sales to under-18s in October 2026 and disposable vapes in 2025; a ban on tobacco and vaping advertising and sponsorship is planned for June.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "fact": "The legal age to buy cigarettes in the UK was raised from 16 to 18 in 2007, the same year smoking indoors in public places was banned.",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Adult smokers in the UK (2025)",
+      "value": 4.9,
+      "unit": "million",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "Deaths a year from smoking illness in the UK",
+      "value": 75000,
+      "unit": "people",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "On-the-spot fine for shops",
+      "value": 200,
+      "unit": "pounds",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     },
+     {
+      "label": "11-17-year-olds who had tried smoking (2026)",
+      "value": 18,
+      "unit": "%",
+      "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     }
+    ],
+    "geography": "United Kingdom (England, Scotland, Wales, Northern Ireland); the Maldives in the Indian Ocean has a similar law",
+    "enrichment_kind": "context",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     ],
+     "details": []
+    }
+   },
+   {
+    "id": "bacteria-body-clocks",
+    "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+    "what_happened": "Scientists at the University of California, Santa Cruz found that soluble parts of bacteria, even without live bacteria, quickly raised a clock protein called PER2 and shifted the timing of mouse cells' daily clocks by hours. The finding came from an experiment that was meant to be a control.",
+    "why_it_matters": "Body clocks control sleepiness, energy and immunity; germs may be a third signal that sets them, alongside light and temperature, though so far this is shown only in mouse cells.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "Circadian clocks are internal 24-hour timekeepers that run inside nearly every cell of the body; in mammals a master clock in the brain signals the rest of the body.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "These clocks help control sleepiness, energy, metabolism, body temperature and immune responses.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The study was led by Jacqueline Kimmey at the University of California, Santa Cruz, with Carrie Partch, and published in Science Advances on 1 January 2027.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Soluble parts of bacteria, without live bacteria, quickly raised levels of a clock protein called PER2 and shifted cell timing by hours in mouse cells and tissues.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Every bacterial species the team tested caused a shift; they included Streptococcus pneumoniae and E. coli.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The dead-bacteria result came from an experiment that was supposed to be a control; Kimmey said: 'It was supposed to be a negative control.'",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Modelling and cell experiments showed that regular daily exposure to bacterial signals helped cells keep strong daily rhythms.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The authors suggest microbe signals may be an ancient clock-setter alongside light and temperature, but this is an idea, not yet proven.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "The evidence comes from mouse cells, tissues and cell cultures; no human data were reported.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     },
+     {
+      "fact": "Body clocks being out of step is linked to heart disease, metabolic disorders and cancer.",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Length of a circadian cycle",
+      "value": 24,
+      "unit": "hours",
+      "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     }
+    ],
+    "geography": "Santa Cruz, California, USA",
+    "enrichment_kind": "mechanism",
+    "sources": [
+     {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
+   }
+  ]
+ },
+ "history & geography": {
+  "label": "HISTORY & GEOGRAPHY",
+  "hours": 168,
+  "dropped_unverified": 0,
+  "stories": [
+   {
+    "id": "public-domain-2027",
+    "headline": "Babar, Pluto's name and 1931 films become free for everyone to use",
+    "what_happened": "On 1 January 2027, US copyright ended for creative works from 1931 and sound recordings from 1926, so they entered the public domain. They include the films Dracula, Frankenstein and City Lights, Salvador Dalí's painting The Persistence of Memory, the first Babar book, and Mickey Mouse cartoons including The Moose Hunt, where Pluto is named for the first time.",
+    "why_it_matters": "Anyone can now use, share or build on these works, even to make money, without asking permission.",
+    "importance": 6,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "A work enters the public domain when its copyright ends; then anyone can use, share or build on it, even to make money, without permission.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "On 1 January 2027, copyright expired for creative works from 1931 and sound recordings from 1926.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Law professor Jennifer Jenkins, director of Duke University's Center for the Study of the Public Domain, said: 'Copyright terms expire, and that's by design.'",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The first US copyright law, in 1790, gave 14 years, with 14 more if the author was still alive.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Today most US works are protected for the author's life plus 70 years; some are protected for 95 years after publication.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The book Histoire de Babar, le petit elephant by Jean de Brunhoff is now in the public domain.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Twelve Mickey Mouse cartoons entered the public domain, including The Moose Hunt, where Pluto is named for the first time.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "The 1931 films City Lights (Charlie Chaplin), Dracula and Frankenstein entered the public domain.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Art entering the public domain includes Salvador Dali's The Persistence of Memory and Frida Kahlo's Frieda and Diego Rivera.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Songs include As Time Goes By and Mood Indigo, and the book The Joy of Cooking is on the list.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "Rules differ by country, so a work can be free in one country and still protected in another.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "fact": "In 2028, works from 1932 enter the US public domain, including the first Little House book by Laura Ingalls Wilder.",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Year of works now free",
+      "value": 1931,
+      "unit": "",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "label": "Mickey Mouse cartoons now free",
+      "value": 12,
+      "unit": "cartoons",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     },
+     {
+      "label": "Years of copyright in the first US law",
+      "value": 14,
+      "unit": "years",
+      "source_url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+     }
+    ],
+    "geography": "United States (Duke University, North Carolina); works from France (Babar), Spain (Dali) and Mexico (Kahlo)",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   },
+   {
+    "id": "bukhara-deer",
+    "headline": "Riverside forests help Bukhara deer bounce back in Uzbekistan",
+    "what_happened": "Bukhara deer, which had fallen to an estimated 350 to 450 in the wild across Central Asia by 2002, now number about 4,320 to 4,600, a 2024 UN assessment estimated. Uzbekistan's tugai riverside forests along the Amu Darya, such as Badai-Tugai, are at the heart of the recovery.",
+    "why_it_matters": "It shows that protecting habitat, breeding animals for release and countries working together can bring a species back from the brink.",
+    "importance": 7,
+    "suitable_for_children": true,
+    "key_facts": [
+     {
+      "fact": "In 1976, three Bukhara deer were brought to the Badai-Tugai forest from Tajikistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In the 1980s the local herd went up and down between 25 and 30 deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "By 2002 only an estimated 350 to 450 Bukhara deer were left in the wild across Central Asia.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A 2024 assessment for the UN Convention on Migratory Species estimated 4,320 to 4,600 wild Bukhara deer.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai's deer population is described as the largest in the world.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Badai-Tugai is a forest in Karakalpakstan, north-western Uzbekistan, along the Amu Darya river and surrounded by desert; it is part of the Lower Amu Darya Biosphere Reserve.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "The Amu Darya and Syr Darya rivers historically fed the Aral Sea.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Tugai is the special riverside woodland of the region: it gives deer food and shelter, protects riverbanks from wearing away and helps keep moisture in the soil.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In 2002, four countries (Uzbekistan, Kazakhstan, Tajikistan and Turkmenistan) signed an agreement to protect the deer and restore their numbers.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Breeding programmes at Khorezm National Nature Park prepare deer to be released into the wild.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "In December 2026, 20 deer were moved from Badai-Tugai: 10 to Zarafshan National Nature Park and 10 to Nazarkhan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "A September 2026 plan aims to reconnect stretches of forest along the Amu Darya so deer can move between Uzbekistan and Turkmenistan.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Camera traps supplied through a project with the UNDP track the deer's daily and seasonal movements without disturbing them.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Nurali Rakhmov said the deer is known locally as the khongul, and most are active from 6 p.m. to 5 a.m.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Threats have included water being taken from rivers to water farmland, loss of habitat and illegal hunting; as numbers grow, isolated groups can face food shortages and inbreeding.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "fact": "Researcher Zakir Rajabov hopes the deer recover enough to be taken off Uzbekistan's national list of threatened species.",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "numbers": [
+     {
+      "label": "Wild Bukhara deer left in 2002 (high estimate)",
+      "value": 450,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Wild Bukhara deer in 2024 (high estimate)",
+      "value": 4600,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer moved from Badai-Tugai in December 2026",
+      "value": 20,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     },
+     {
+      "label": "Deer brought to Badai-Tugai in 1976",
+      "value": 3,
+      "unit": "deer",
+      "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+     }
+    ],
+    "geography": "Uzbekistan (Karakalpakstan region), Amu Darya and Syr Darya rivers, the Aral Sea, Kyzylkum desert; Kazakhstan, Tajikistan, Turkmenistan",
+    "enrichment_kind": "none",
+    "sources": [
+     {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+      "published": "2027-01-01",
+      "primary": true
+     }
+    ]
+   }
+  ]
+ }
+}

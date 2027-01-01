@@ -1,0 +1,360 @@
+{
+  "edition": "junior-explorer",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 8,
+  "blocks": {
+    "lead": {
+      "kicker": "BIG STORY  •  SPACE AND PHYSICS",
+      "headline": "One Tiny Flash, One Big Question: Is There a Fifth Force?",
+      "deck": "Deep under South Dakota, a tank of liquid xenon waits for flashes of light.",
+      "body": [
+        "Scientists know of four forces that push and pull on everything, including gravity. Could there be a fifth? One strange flash has a scientist wondering.",
+        "The flash came from a detector called LZ, about 1.5 kilometres under South Dakota. That is as deep as 15 football fields laid end to end! Inside is a tank of 10 tonnes of liquid xenon, about as heavy as a school bus.",
+        "Scientists hope it will catch dark matter, a mystery material never seen. If a bit of it hit a xenon atom, it could make a tiny flash of light. In September, LZ saw one flash with far more energy than expected.",
+        "Mattia Di Mauro, a scientist in Italy, says a fifth force might explain it. Others say one flash could just be a rare fluke, so they will keep checking."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW THE LZ DETECTOR HUNTS",
+        "caption": "One flash is not proof. Scientists will check more data and other experiments.",
+        "source_url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue",
+        "items": [
+          {
+            "label": "A tank of liquid xenon waits deep underground",
+            "evidence": "Inside is a tank of 10 tonnes of liquid xenon"
+          },
+          {
+            "label": "A bit of dark matter hitting an atom could make a flash",
+            "evidence": "it could make a tiny flash of light"
+          },
+          {
+            "label": "In September, one flash had more energy than expected",
+            "evidence": "LZ saw one flash with far more energy than expected"
+          }
+        ]
+      },
+      "why": "Finding a fifth force, or dark matter, would change what scientists know about how the universe works.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Could there be a fifth force of nature? New research offers a clue",
+          "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+        }
+      ]
+    },
+    "science": {
+      "kicker": "SCIENCE  •  YOUR BODY",
+      "headline": "Germs Can Nudge the Clocks Inside Cells",
+      "deck": "A test that was supposed to show nothing led to a surprise.",
+      "body": [
+        "Your body has a clock inside it. It is called a circadian clock, and it runs on a cycle of about 24 hours, the length of one day. It helps decide when you feel sleepy and when you have energy.",
+        "These clocks tick inside nearly every cell. Scientists already knew that light and temperature help set them. Now a team at the University of California, Santa Cruz, has found another thing that can change them: bits of bacteria.",
+        "It was a surprise. The team put mouse cells next to dead bacteria, as a test that was supposed to show nothing. Instead, the cells' clocks shifted by hours! Every kind of bacteria they tested did it, including a common germ called E. coli.",
+        "Parts of the bacteria quickly raised a clock protein called PER2. The work used only mouse cells, not people, so scientists still need to learn what it means for us."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "THE SURPRISE TEST",
+        "caption": "This was found in mouse cells, not people.",
+        "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+        "items": [
+          {
+            "label": "Mouse cells are put next to dead bacteria",
+            "evidence": "The team put mouse cells next to dead bacteria"
+          },
+          {
+            "label": "A clock protein called PER2 goes up",
+            "evidence": "Parts of the bacteria quickly raised a clock protein called PER2"
+          },
+          {
+            "label": "The cells' clocks shift by hours",
+            "evidence": "the cells' clocks shifted by hours"
+          }
+        ]
+      },
+      "why": "Body clocks help us sleep and stay healthy, so learning what sets them could help doctors one day.",
+      "sources": [
+        {
+          "outlet": "Phys.org",
+          "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+          "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "AROUND THE WORLD  •  UZBEKISTAN",
+      "headline": "Trees by the River Bring Back a Desert Deer",
+      "deck": "Riverside woods called tugai helped the Bukhara deer grow in number.",
+      "body": [
+        "Far away in Central Asia is a country called Uzbekistan. Much of it is dry desert, but along its rivers grows a special woodland called tugai.",
+        "Tugai is a lifesaver for the Bukhara deer. The trees give the deer food and shelter. Their roots hold the riverbanks together so they do not wash away, and they help keep water in the soil.",
+        "By 2002, only an estimated 350 to 450 of these deer were left in the wild. That is about as many people as go to one big school. Then four countries agreed to protect them, and parks began raising young deer to set free.",
+        "It worked. A 2024 count estimates 4,320 to 4,600 wild deer. Scientists use camera traps, cameras that snap a picture when an animal walks by, to watch the deer without bothering them. Most deer are busy from 6 p.m. to 5 a.m.",
+        "The work goes on. In December, 20 deer were moved from a forest called Badai-Tugai to two new homes. A new plan aims to join up the riverside forests, so deer can walk all the way into Turkmenistan, the country next door."
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "HOW THE DEER CAME BACK",
+        "caption": "Numbers are estimates from scientists.",
+        "source_url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+        "items": [
+          {
+            "label": "Only about 350 to 450 deer left in 2002",
+            "evidence": "only an estimated 350 to 450 of these deer were left in the wild"
+          },
+          {
+            "label": "Four countries agree to protect them",
+            "evidence": "four countries agreed to protect them"
+          },
+          {
+            "label": "A 2024 count: 4,320 to 4,600 wild deer",
+            "evidence": "A 2024 count estimates 4,320 to 4,600 wild deer"
+          }
+        ]
+      },
+      "connect": "Geography: the Amu Darya and Syr Darya rivers once fed the Aral Sea. When people took river water to grow crops, the riverside forests suffered too.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+          "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "United Kingdom: A new law means shops may never sell cigarettes to anyone born on or after 1 January 2009.",
+        "Greece: From 1 January, children under 15 may not have social media accounts.",
+        "California: A huge storm moved the Rose Parade to Saturday, the first weather change in its 138 years.",
+        "India: The country plans 21 space launches in 2027, including a test flight with a robot called Vyommitra in the seat.",
+        "Cartoons: The Mickey Mouse cartoon where Pluto is named for the first time is now free for anyone to share."
+      ]
+    },
+    "sports": {
+      "title": "SPORTS CORNER",
+      "body": "<b>Rose Bowl on Saturday!</b> The storm in California pushed the Rose Bowl college football game between Wake Forest and Texas to Saturday, 2 January, at 1 p.m.",
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        }
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Detector",
+          "def": "A machine that notices and records something too small or faint to see. Today: The LZ detector waits for tiny flashes of light."
+        },
+        {
+          "word": "Circadian",
+          "def": "Having to do with the body's daily cycle of about 24 hours. Today: Bits of bacteria shifted the circadian clocks of mouse cells."
+        },
+        {
+          "word": "Habitat",
+          "def": "The natural home where an animal or plant lives. Today: Tugai forests are the Bukhara deer's habitat."
+        },
+        {
+          "word": "Fluke",
+          "def": "Something that happens by chance, not for a real reason. Today: The strange flash in LZ could be a rare fluke."
+        }
+      ]
+    },
+    "challenge": {
+      "title": "EXPLORER CHALLENGE: Be a Body Clock Scientist",
+      "body": [
+        "For three days, write down the time you feel sleepy at night and the time you wake up. Also write down when it gets dark outside.",
+        "Do your sleepy times stay the same each day? Scientists say light helps set body clocks. Does your data agree? Like the LZ scientists, remember that one day is not enough to be sure!",
+        "Extra challenge: ask someone in your family to keep a diary too. Compare your charts. Are you an early bird or a night owl? Draw a bar chart of your wake-up times, with one bar for each day."
+      ],
+      "sources": []
+    },
+    "did_you_know": {
+      "text": "Xenon is one of the gases in the air around us, but there is only a tiny trace of it. It becomes a liquid only when it is cooled to about minus 108 degrees Celsius."
+    },
+    "explainer": {
+      "title": "HOW IT WORKS: Light and Your Body Clock",
+      "body": [
+        "Deep in your brain is a master clock. It uses light coming in through your eyes to keep time. Bright morning light tells it that the day has started.",
+        "When it gets dark, your body makes more of a hormone called melatonin, which helps you feel sleepy. That is why bright screens at bedtime can make it harder to fall asleep.",
+        "Your clock does more than make you sleepy. It also nudges your body temperature up and down a little across the day and tells your tummy when to expect meals.",
+        "When people fly far across the world, their clocks are still set to home time. This is called jet lag. Going outside in daylight in the new place helps the clock catch up."
+      ],
+      "sources": []
+    },
+    "watchlist": {
+      "items": [
+        "More results from the LZ detector in South Dakota.",
+        "The Rose Parade in Pasadena, now on Saturday.",
+        "Reports from Greece on how many social media accounts are switched off."
+      ]
+    },
+    "quote": {
+      "text": "One flash is a clue. Science needs more clues before it finds an answer.",
+      "by": ""
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "url": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+    },
+    {
+      "outlet": "Phys.org",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+    }
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "How many forces of nature do scientists already know about?",
+        "options": [
+          "Two",
+          "Four",
+          "Ten"
+        ],
+        "answer": 1,
+        "why": "Scientists know about four forces.",
+        "story": "lead"
+      },
+      {
+        "q": "What is inside the LZ detector's tank?",
+        "options": [
+          "Liquid xenon",
+          "Sea water",
+          "Sand"
+        ],
+        "answer": 0,
+        "why": "Inside LZ is a tank of 10 tonnes of liquid xenon.",
+        "story": "lead"
+      },
+      {
+        "q": "What shifted the clocks of mouse cells?",
+        "options": [
+          "Loud music",
+          "Cold water",
+          "Bits of dead bacteria"
+        ],
+        "answer": 2,
+        "why": "Cells next to dead bacteria had their clocks shifted by hours.",
+        "story": "science"
+      },
+      {
+        "q": "What is tugai?",
+        "options": [
+          "A riverside woodland",
+          "A kind of deer",
+          "A desert storm"
+        ],
+        "answer": 0,
+        "why": "Tugai is a special woodland that grows along rivers in Uzbekistan.",
+        "story": "world"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The LZ detector is high on top of a mountain.",
+        "true": false,
+        "why": "It sits about 1.5 kilometres under the ground in South Dakota.",
+        "story": "lead"
+      },
+      {
+        "claim": "The body clock study used mouse cells, not people.",
+        "true": true,
+        "why": "The work used only mouse cells.",
+        "story": "science"
+      },
+      {
+        "claim": "Most Bukhara deer are busy from 6 p.m. to 5 a.m.",
+        "true": true,
+        "why": "The paper says most deer are busy from 6 p.m. to 5 a.m.",
+        "story": "world"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "South Dakota",
+        "lat": 44.35,
+        "lon": -103.75,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "science",
+        "place": "Santa Cruz, California",
+        "lat": 36.97,
+        "lon": -122.03,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Amu Darya river",
+        "lat": 42.0,
+        "lon": 60.0,
+        "countries": [
+          "Uzbekistan"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "How many tonnes of liquid xenon are in the LZ tank?",
+        "answer": 10,
+        "prefix": "",
+        "unit": "tonnes",
+        "min": 1,
+        "max": 50,
+        "why": "LZ holds 10 tonnes of liquid xenon."
+      },
+      {
+        "story": "world",
+        "q": "What is the highest 2024 estimate of wild Bukhara deer?",
+        "answer": 4600,
+        "prefix": "",
+        "unit": "deer",
+        "min": 500,
+        "max": 10000,
+        "why": "A 2024 count estimates 4,320 to 4,600 wild deer."
+      }
+    ]
+  }
+}
