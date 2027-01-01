@@ -113,7 +113,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     ],
+     "details": []
+    }
    },
    {
     "id": "kashmir-avalanche-rescue",
@@ -467,7 +476,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
    }
   ]
  },
@@ -903,7 +921,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
    },
    {
     "id": "bacteria-body-clocks",
@@ -972,7 +999,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
    },
    {
     "id": "bukhara-deer",
@@ -1252,7 +1288,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "One strange flash deep underground hints at a possible fifth force",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+     ],
+     "details": []
+    }
    },
    {
     "id": "light-ai-chips",
@@ -1392,7 +1437,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
    },
    {
     "id": "india-space-2027",
@@ -1786,7 +1840,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "The UK starts a lifetime ban on selling cigarettes to anyone born from 2009",
+     "kind": "context",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+     ],
+     "details": []
+    }
    },
    {
     "id": "bacteria-body-clocks",
@@ -1855,7 +1918,16 @@
       "published": "2027-01-01",
       "primary": true
      }
-    ]
+    ],
+    "enrichment": {
+     "headline": "Bits of bacteria can reset cells' body clocks, a surprise experiment finds",
+     "kind": "mechanism",
+     "status": "no_new_details",
+     "fetched_urls": [
+      "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+     ],
+     "details": []
+    }
    }
   ]
  },

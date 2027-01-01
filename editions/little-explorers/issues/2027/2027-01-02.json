@@ -44,25 +44,11 @@
         "Most people who smoke started when they were teenagers. So the rule starts with young people. Shops that break the rule must pay money as a fine.",
         "The UK is the first country in Europe with a rule like this. A country called the Maldives made one first."
       ],
-      "visual": {
-        "type": "steps",
-        "title": "HOW THE NEW RULE WORKS",
-        "caption": "The rule began across the UK on 1 January 2027.",
-        "source_url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
-        "items": [
-          {
-            "label": "You were born on or after 1 January 2009",
-            "evidence": "anyone born on or after 1 January 2009"
-          },
-          {
-            "label": "Shops can never sell you cigarettes",
-            "evidence": "Shops can never sell cigarettes to anyone born on or after 1 January 2009"
-          },
-          {
-            "label": "Not even when you grow up",
-            "evidence": "They will not be able to buy cigarettes, even when they grow up"
-          }
-        ]
+      "illustration": {
+        "title": "A RULE FOR HEALTH",
+        "subtitle": "United Kingdom",
+        "motif": "hospital",
+        "caption": "An illustration. The new rule is meant to help young people grow up without smoking."
       },
       "why": "The rule is meant to help a whole group of children grow up without smoking.",
       "sources": [
