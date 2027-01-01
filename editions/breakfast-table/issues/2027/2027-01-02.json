@@ -1,0 +1,455 @@
+{
+  "edition": "breakfast-table",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 43,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  UNITED KINGDOM",
+      "headline": "UK Stops Cigarette Sales to Anyone Born From 2009",
+      "deck": "The new law began on 1 January, and the age line will move up every year.",
+      "body": [
+        "A law is a rule everyone in a country must follow. On 1 January, a new one began across the UK: shops may never sell cigarettes or tobacco to anyone born on or after 1 January 2009.",
+        "That means the line moves up each year. Teens who turn 18 this week would have been allowed to buy cigarettes for the first time. Now they never will be. Smoking itself is not punished, but a shop that breaks the law faces a £200 fine on the spot.",
+        "The UK is the first country in Europe with a law like this. Health minister Yvette Cooper called it a \"historic milestone.\" Smoking illnesses kill about 75,000 people a year in the UK, and most smokers start as teenagers."
+      ],
+      "map": {
+        "title": "Where the new law began",
+        "label_top": "EUROPE",
+        "label_bottom": "UNITED KINGDOM",
+        "footnote": "The Maldives, in the Indian Ocean, was first with a law like this.",
+        "caption": "The law covers all of the UK.",
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      "why": "Families talk about health choices at home, and this law means a whole generation will grow up unable to buy cigarettes.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+          "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  UZBEKISTAN",
+      "headline": "Desert River Forests Help Bukhara Deer Come Back",
+      "deck": "A deer that had dropped to a few hundred now numbers in the thousands.",
+      "body": [
+        "The Bukhara deer lives in Central Asia. By 2002, scientists estimated that only 350 to 450 were left in the wild. A 2024 UN count now estimates 4,320 to 4,600.",
+        "Their home is a special riverside woodland called tugai. It grows along rivers such as the Amu Darya in Uzbekistan, with desert all around. Tugai gives the deer food and shelter and stops riverbanks from washing away.",
+        "People helped too. In 2002, four countries agreed to protect the deer. Parks breed young deer for the wild, and in December, 20 deer were moved from the Badai-Tugai forest to two new homes. Cameras watch them quietly, because most are busy from 6 p.m. to 5 a.m.",
+        "Next, a plan from September aims to join up the forests along the Amu Darya, so deer can walk between Uzbekistan and Turkmenistan."
+      ],
+      "chart": {
+        "title": "Bukhara deer in the wild",
+        "subtitle": "Highest estimate, number of deer",
+        "labels": [
+          "2002",
+          "2024"
+        ],
+        "values": [
+          450,
+          4600
+        ],
+        "max": 5000,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Both are estimates: up to 450 deer in 2002 and up to 4,600 in a 2024 UN count."
+      },
+      "connect": "The Amu Darya and Syr Darya rivers once fed the Aral Sea. When water was taken from rivers to grow crops, the forests along them suffered too.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+          "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+        }
+      ]
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  CALIFORNIA",
+      "headline": "Rain, Floods and Tornadoes Move the Rose Parade to Saturday",
+      "deck": "For the first time in 138 years, weather changed the parade's date.",
+      "body": [
+        "An atmospheric river is a long band of wet air that drops heavy rain. On New Year's Day, the last burst of one soaked Southern California, with about an inch of rain an hour.",
+        "Flooded roads closed parts of two freeways near Los Angeles, and officials asked people to stay home. At 6:18 a.m., a short tornado touched down in Oxnard. It lasted about a minute and damaged homes, but no one was reported hurt.",
+        "Pasadena's Rose Parade was moved to 8 a.m. on Saturday. It is the first time in the parade's 138 years that weather changed its schedule."
+      ],
+      "why": "Storms can change a family's plans in minutes, so knowing the forecast helps everyone stay safe.",
+      "also": [
+        "Los Angeles County had its first tornado watch since 2006.",
+        "Copyright ended for 1931 films such as Dracula and Frankenstein, so anyone may now share them."
+      ],
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "These notable works officially enter the public domain in 2027",
+          "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "Greece: From 1 January, children under 15 may not have social media accounts, and the companies, not families, must enforce the rule.",
+        "India: The country plans 21 space launches in 2027, including a first test flight of its Gaganyaan spacecraft with a robot in the seat."
+      ]
+    },
+    "discussion": {
+      "title": "TALK ABOUT IT",
+      "body": [
+        "Why might a law start with young people instead of everyone?",
+        "Why do animals need forests and rivers that are joined together?",
+        "How should a family plan for a day when a storm is coming?"
+      ],
+      "sources": []
+    },
+    "india": {
+      "kicker": "INDIA  •  KASHMIR",
+      "headline": "Helicopters Help as Kashmir Searches the Snow",
+      "deck": "Rescuers kept working in the Gurez valley after a second avalanche.",
+      "body": [
+        "An avalanche buried homes in the village of GD Sheikh, in Kashmir's Gurez valley, on Thursday. Officials said on Friday that at least 72 people had died, and 26 were still missing. A second avalanche on Friday took 13 more lives.",
+        "The army, a disaster team and the Air Force are all helping. Helicopters flew in rescue and medical teams and carried at least 36 people out before bad weather stopped the flights.",
+        "Prime Minister Narendra Modi said he was \"deeply pained\" and promised money for each family that lost someone. More snow is forecast from 2 to 4 January.",
+        "The storms have lasted about a week. Heavy snow has cut power and blocked big roads, and the local weather office blamed a storm pulling warm, wet air from the Arabian Sea."
+      ],
+      "why": "When storms cut roads and power, neighbours, rescuers and the government all have to work together.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+        }
+      ]
+    },
+    "sports": {
+      "title": "COLLEGE FOOTBALL",
+      "body": "<b>Rose Bowl moves too!</b> The storm pushed the Rose Bowl game between Wake Forest and Texas to Saturday, 2 January, at 1 p.m. Fans were told not to travel to the stadium on Friday.",
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "The Rose Parade in Pasadena, now on Saturday morning.",
+        "News from rescuers in the Gurez valley as more snow is forecast."
+      ]
+    },
+    "quote": {
+      "text": "Healthy habits are easiest when we choose them together.",
+      "by": ""
+    }
+  },
+  "sources": [
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "These notable works officially enter the public domain in 2027",
+      "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+    },
+    {
+      "outlet": "CBS News",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+    },
+    {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+    }
+  ],
+  "play": {
+    "quiz": [
+      {
+        "q": "Who can never buy cigarettes in UK shops under the new law?",
+        "options": [
+          "Anyone born on or after 1 January 2009",
+          "Anyone over 60",
+          "Only people in London"
+        ],
+        "answer": 0,
+        "why": "The law bans sales to anyone born on or after 1 January 2009.",
+        "story": "lead"
+      },
+      {
+        "q": "What is tugai?",
+        "options": [
+          "A kind of deer",
+          "A riverside woodland",
+          "A desert wind"
+        ],
+        "answer": 1,
+        "why": "Tugai is a special riverside woodland where the Bukhara deer live.",
+        "story": "world"
+      },
+      {
+        "q": "When will the Rose Parade now take place?",
+        "options": [
+          "Next month",
+          "Sunday night",
+          "Saturday at 8 a.m."
+        ],
+        "answer": 2,
+        "why": "The parade was moved to 8 a.m. on Saturday.",
+        "story": "us"
+      },
+      {
+        "q": "In Kashmir's Gurez valley, how many people were still missing on Friday?",
+        "options": [
+          "26",
+          "3",
+          "500"
+        ],
+        "answer": 0,
+        "why": "Officials said 26 people were still missing.",
+        "story": "india"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "The UK law punishes people for smoking.",
+        "true": false,
+        "why": "Smoking itself is not punished; shops that sell to the wrong people are fined.",
+        "story": "lead"
+      },
+      {
+        "claim": "In December, 20 Bukhara deer were moved to new homes.",
+        "true": true,
+        "why": "Twenty deer were moved from the Badai-Tugai forest to two new homes.",
+        "story": "world"
+      },
+      {
+        "claim": "A tornado touched down in Oxnard and lasted about a minute.",
+        "true": true,
+        "why": "The Oxnard tornado lasted about a minute.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "London",
+        "lat": 51.51,
+        "lon": -0.13,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Amu Darya river",
+        "lat": 42.0,
+        "lon": 60.0,
+        "countries": [
+          "Uzbekistan"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "Pasadena",
+        "lat": 34.15,
+        "lon": -118.14,
+        "countries": [
+          "United States"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Gurez valley",
+        "lat": 34.63,
+        "lon": 74.84,
+        "countries": [
+          "India"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "lead",
+        "q": "About how many people a year die from smoking illnesses in the UK?",
+        "answer": 75000,
+        "prefix": "",
+        "unit": "people",
+        "min": 5000,
+        "max": 200000,
+        "why": "Smoking illnesses kill about 75,000 people a year in the UK."
+      },
+      {
+        "story": "world",
+        "q": "What is the highest 2024 estimate of wild Bukhara deer?",
+        "answer": 4600,
+        "prefix": "",
+        "unit": "deer",
+        "min": 500,
+        "max": 10000,
+        "why": "A 2024 UN count estimated up to 4,600 wild Bukhara deer."
+      }
+    ],
+    "brief": {
+      "format": 2,
+      "lines": [
+        {
+          "who": "maya",
+          "text": "Good morning! This is The Breakfast Table for Saturday, 2 January 2027. Today: a new law about cigarettes, a deer that came back, and a storm that moved a parade.",
+          "section": "welcome"
+        },
+        {
+          "who": "maya",
+          "text": "Let's start in the United Kingdom. On 1 January, a new law began there. Shops may never sell cigarettes or tobacco to anyone born on or after 1 January 2009.",
+          "section": "story",
+          "story": "lead",
+          "chapter": "A smoke-free law"
+        },
+        {
+          "who": "sam",
+          "text": "So what happens when those people grow up?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "That's the clever part. The line moves up each year, so the group grows. Teens who turn 18 this week would have been allowed to buy cigarettes for the first time. Now they never will be.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "sam",
+          "text": "Does someone get in trouble for smoking?",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "No. Smoking itself is not punished. But a shop that breaks the law faces a fine of 200 pounds on the spot. Smoking illnesses kill about 75,000 people a year in the UK, and most smokers start as teenagers.",
+          "section": "story",
+          "story": "lead"
+        },
+        {
+          "who": "maya",
+          "text": "Now to Uzbekistan, in Central Asia, where there is happier news about the Bukhara deer. By 2002, scientists estimated that only 350 to 450 were left in the wild.",
+          "section": "story",
+          "story": "world",
+          "chapter": "The deer come back"
+        },
+        {
+          "who": "sam",
+          "text": "And how many are there now?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "A 2024 UN count estimates 4,320 to 4,600. Their home is a riverside woodland called tugai. It grows along rivers like the Amu Darya, with desert all around. Tugai gives the deer food and shelter, and it stops riverbanks from washing away.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "sam",
+          "text": "Did people help?",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Yes. In 2002, four countries agreed to protect the deer. Parks breed young deer for the wild, and in December, 20 deer were moved from the Badai-Tugai forest to two new homes.",
+          "section": "story",
+          "story": "world"
+        },
+        {
+          "who": "maya",
+          "text": "Last stop, California. An atmospheric river is a long band of wet air that drops heavy rain. On New Year's Day, the last burst of one soaked Southern California, with about an inch of rain an hour.",
+          "section": "story",
+          "story": "us",
+          "chapter": "Rain moves a parade"
+        },
+        {
+          "who": "sam",
+          "text": "I heard there was even a tornado.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "There was a short one in Oxnard. It lasted about a minute and damaged homes, but no one was reported hurt. Flooded roads closed parts of two freeways, and officials asked people to stay home.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "sam",
+          "text": "So what happened to the Rose Parade in Pasadena?",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "maya",
+          "text": "It moved to 8 a.m. on Saturday. It is the first time in the parade's 138 years that weather changed its schedule. The Rose Bowl football game moved to Saturday too.",
+          "section": "story",
+          "story": "us"
+        },
+        {
+          "who": "sam",
+          "text": "Who can never buy cigarettes in UK shops under the new law?",
+          "section": "quiz_question",
+          "quiz": 0
+        },
+        {
+          "who": "maya",
+          "text": "Anyone born on or after 1 January 2009 The law bans sales to anyone born on or after 1 January 2009.",
+          "section": "quiz_answer",
+          "quiz": 0
+        },
+        {
+          "who": "sam",
+          "text": "What is tugai?",
+          "section": "quiz_question",
+          "quiz": 1
+        },
+        {
+          "who": "maya",
+          "text": "A riverside woodland Tugai is a special riverside woodland where the Bukhara deer live.",
+          "section": "quiz_answer",
+          "quiz": 1
+        },
+        {
+          "who": "maya",
+          "text": "Why do animals need forests and rivers that are joined together?",
+          "section": "discussion"
+        },
+        {
+          "who": "sam",
+          "text": "That's all for today. Thanks for listening, have a cosy Saturday, and we will see you tomorrow!",
+          "section": "close"
+        }
+      ]
+    }
+  }
+}
