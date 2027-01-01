@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "edition": "little-explorers",
+  "date": "2027-01-02",
+  "question": "Deer come back in Uzbekistan and tiny germs that change a cell's clock",
+  "stories": [
+    {
+      "block": "lead",
+      "kicker": "ANIMALS • UZBEKISTAN",
+      "headline": "Trees by the river help deer come back",
+      "deck": "There are many more Bukhara deer now than there were in 2002.",
+      "body": [
+        "In Uzbekistan, there is a lot of dry desert. But next to its rivers grow thick woods called tugai. The trees give Bukhara deer food and a place to hide.",
+        "In 2002, there were only about 350 to 450 of these deer left in the wild.",
+        "Then four countries made a promise to keep the deer safe. Helpers raised young deer and let them go free. Now there may be 4,320 to 4,600 deer!"
+      ],
+      "evidence": [
+        "But next to its rivers grow thick woods called tugai.",
+        "In 2002, there were only about 350 to 450 left in the wild.",
+        "Then four countries made a promise to keep the deer safe. Helpers raised young deer and let them go free. Now there may be 4,320 to 4,600 deer!"
+      ],
+      "why": "Keeping trees and rivers safe helps wild animals have a home.",
+      "sources": [
+        "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+      ]
+    },
+    {
+      "block": "science_and_technology",
+      "kicker": "SCIENCE • YOUR BODY",
+      "headline": "Tiny germs can change a cell's clock",
+      "deck": "Scientists found a surprise inside mouse cells.",
+      "body": [
+        "Your body has a clock inside it. It goes around about once a day, every 24 hours, and helps tell you when to sleep and wake up.",
+        "Scientists in California put mouse cells next to tiny germs that were not alive. They thought nothing would happen. But the cells' clocks moved by hours!",
+        "The scientists only used mouse cells. They still need to learn if this happens in people."
+      ],
+      "evidence": [
+        "The clock goes around about once a day, every 24 hours.",
+        "Scientists in California put mouse cells next to tiny germs that were not alive. They thought nothing would happen. But the cells' clocks moved by hours!",
+        "The scientists only used mouse cells. They still need to learn if this happens in people."
+      ],
+      "why": "Learning what changes body clocks may help people sleep and stay well one day.",
+      "sources": [
+        "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+      ],
+      "visual": {
+        "type": "steps",
+        "title": "THE SURPRISE TEST",
+        "caption": "This was found in mouse cells. Scientists still need to learn about people.",
+        "source_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+        "items": [
+          {
+            "label": "Put mouse cells next to germs that are not alive",
+            "evidence": "Scientists in California put mouse cells next to tiny germs that were not alive."
+          },
+          {
+            "label": "Scientists expect nothing to happen",
+            "evidence": "They thought nothing would happen."
+          },
+          {
+            "label": "The cells' clocks move by hours",
+            "evidence": "But the cells' clocks moved by hours!"
+          }
+        ]
+      }
+    }
+  ],
+  "find_it": {
+    "story_block": "lead",
+    "map": {
+      "title": "WHERE IN THE WORLD?",
+      "countries": [
+        "Uzbekistan"
+      ],
+      "footnote": "Natural Earth locator map"
+    },
+    "text": "Find Uzbekistan. Bukhara deer live in the woods by its rivers.",
+    "evidence": "Far away, in a country called Uzbekistan, there is a lot of dry desert."
+  },
+  "comic": {
+    "story_block": "lead",
+    "panels": [
+      {
+        "speaker": "Leo",
+        "text": "Why do the deer live by the river, in the middle of a desert?",
+        "evidence": "But next to its rivers grow thick woods called tugai."
+      },
+      {
+        "speaker": "Tara",
+        "text": "The tugai trees give them food and a place to hide and rest.",
+        "evidence": "The trees give the deer food. They give the deer a place to hide and rest, too."
+      },
+      {
+        "speaker": "Leo",
+        "text": "And cameras watch them at night without scaring them. Cool!",
+        "evidence": "The deer are busy at night. Cameras in the woods take their pictures without scaring them."
+      }
+    ]
+  },
+  "sources": [
+    "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction",
+    "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+  ]
+}
