@@ -1,0 +1,431 @@
+{
+  "edition": "young-global-citizen",
+  "date": "2027-01-02",
+  "volume": 1,
+  "issue": 192,
+  "blocks": {
+    "lead": {
+      "kicker": "TOP STORY  •  KASHMIR",
+      "headline": "A Second Avalanche Hits Kashmir as Rescuers Search for 26 Missing",
+      "deck": "At least 72 people died in the Gurez valley, and more snow is forecast from 2 to 4 January.",
+      "body": [
+        "Rescue crews in Kashmir faced a harder task on Friday, when another avalanche struck the region and took 13 lives. It came a day after a slide of snow buried homes in GD Sheikh, a village in the Gurez valley, killing at least 72 people, government figures show. The Indian Army counted 26 people missing at 10 a.m. on Friday.",
+        "Getting help in is slow. Army units, the National Disaster Response Force and the Indian Air Force have joined the effort, and helicopters dropped specialist teams and doctors into the valley. At least 36 residents were lifted out by air before weather forced the pilots to stop.",
+        "Behind the disaster is a week of severe winter weather. Meteorologists in the region pointed to a storm pulling warm, wet air in from the Arabian Sea. Day after day of heavy snow has triggered avalanches and landslides, knocked out power, shut major highways and trapped thousands of visitors and locals. Reuters reported at least 21 deaths in neighbouring Ladakh over the same week.",
+        "For families, the government has pledged money: Prime Minister Narendra Modi announced 200,000 rupees, roughly $2,135, for each family that lost a relative, and 50,000 rupees for each person injured. Jammu and Kashmir Police say the search will go on until everyone is accounted for, though the India Meteorological Department forecasts more snow from 2 to 4 January."
+      ],
+      "map": {
+        "title": "Where the avalanches struck",
+        "label_top": "PAKISTAN",
+        "label_bottom": "INDIA",
+        "footnote": "Neighbouring Ladakh has also been hit by this week's storms.",
+        "caption": "The Gurez valley is in Indian-administered Kashmir.",
+        "countries": [
+          "India",
+          "Pakistan"
+        ],
+        "place": "Srinagar"
+      },
+      "why": "For families in India, and for relatives abroad in the US, a week of storms shows how quickly snow can cut off whole valleys, and why rescue, roads and weather warnings matter.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+        }
+      ]
+    },
+    "world": {
+      "kicker": "WORLD  •  GREECE",
+      "headline": "Greece Switches On the EU's First Social Media Ban for Under-15s",
+      "deck": "Meta and TikTok must switch off underage accounts by the end of February. Parents and children face no fines.",
+      "body": [
+        "Greece has become the first EU country with a national age limit for social media. From 1 January, children under 15 cannot hold accounts on services such as Instagram, TikTok and Facebook, including accounts they already had, and parents cannot sign a permission slip to get around it.",
+        "The rule runs on birth years. Children born in 2012 gain access this year, those born in 2013 in 2028, and so on. Messaging apps such as WhatsApp and Viber are not covered, while whether YouTube and Snapchat count is still unclear.",
+        "Enforcement falls on the companies. Meta and TikTok have promised to begin switching off non-compliant accounts in early January, finish by the end of February and report numbers every two weeks, starting on 15 January. Greece built a Kids Wallet app that confirms a user's age without revealing their full identity. Under EU rules, companies that break the law can be fined up to 6% of their global annual turnover; families cannot be fined.",
+        "What counts as social media? Greece points to features rather than a fixed list: the ability to post, interact with other users, algorithmic feeds and infinite scrolling. Teens aged 15 to 17 keep some protection under EU rules, which bar platforms from showing them ads based on profiling. The idea is not new: Australia has restricted children under 16 since 10 December 2025."
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "SOCIAL MEDIA AGE LIMITS",
+        "unit": "years old",
+        "caption": "Greece's limit covers under-15s; Australia has restricted under-16s since December 2025.",
+        "source_url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+        "items": [
+          {
+            "label": "Greece",
+            "value": 15,
+            "evidence": "children under 15 cannot hold accounts"
+          },
+          {
+            "label": "Australia",
+            "value": 16,
+            "evidence": "Australia has restricted children under 16 since 10 December 2025"
+          }
+        ]
+      },
+      "connect": "Australia's experience shows the hard parts: checking ages, finding existing accounts and children moving to other apps.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+          "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+        }
+      ]
+    },
+    "india": {
+      "kicker": "INDIA  •  SPACE",
+      "headline": "India Lines Up 21 Launches and a Robot Test Pilot for 2027",
+      "deck": "The first uncrewed Gaganyaan flight is targeted for the end of March, with crewed flight planned for 2028.",
+      "body": [
+        "India has set out an ambitious space calendar. Minister Jitendra Singh told the Lok Sabha on 30 December that 21 launches are proposed for 2027: 14 by ISRO, 2 by NewSpace India Limited and 5 by non-government groups.",
+        "The headline mission is Gaganyaan, India's plan to fly its own astronauts. Its first uncrewed orbital test, G1, is targeted for the end of March, with a humanoid robot called Vyommitra in the crew seat. Two more uncrewed flights follow, and the first crewed mission is targeted for 2028. In December, engineers tested a staged parachute and a device to turn the capsule upright if it tips over in the sea.",
+        "Private firms are rising too. Skyroot's Vikram-1 became the first private rocket to reach orbit from Indian soil in July 2026, and a second spaceport, at Kulasekarapattinam in Tamil Nadu, expects its first launch in March or April. India's space economy is valued at about US$9 billion, and the government aims for US$40-45 billion within 7 to 10 years."
+      ],
+      "why": "Gaganyaan is India's plan to fly its own astronauts, and with the government aiming to grow a US$9 billion space economy to US$40-45 billion, space is becoming a real career path for Indian students.",
+      "also": [
+        "Mission ShakthiSAT, with 12,000 girls across 108 countries, is waiting to launch in the second week of January.",
+        "Four Air Force pilots have been selected for the Gaganyaan programme."
+      ],
+      "sources": [
+        {
+          "outlet": "The Week",
+          "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+          "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+        }
+      ]
+    },
+    "briefs": {
+      "items": [
+        "United Kingdom: Shops may never sell tobacco to anyone born on or after 1 January 2009, under a law that began on 1 January.",
+        "Uzbekistan: Riverside tugai forests helped wild Bukhara deer grow from an estimated 350 to 450 in 2002 to 4,320 to 4,600 in 2024."
+      ]
+    },
+    "vocab": {
+      "items": [
+        {
+          "word": "Avalanche",
+          "def": "A mass of snow sliding quickly down a mountainside. Today: A second avalanche hit Kashmir on Friday."
+        },
+        {
+          "word": "Humanoid",
+          "def": "Shaped like a human. Today: A humanoid robot called Vyommitra will sit in Gaganyaan's crew seat."
+        },
+        {
+          "word": "Enforcement",
+          "def": "Making sure a rule is obeyed. Today: Enforcement of Greece's ban falls on the companies."
+        },
+        {
+          "word": "Atmospheric river",
+          "def": "A long, narrow band of moisture in the sky that brings heavy rain. Today: One soaked Southern California on New Year's Day."
+        }
+      ]
+    },
+    "did_you_know": {
+      "text": "Gaganyaan combines two Sanskrit words: gagan, meaning sky, and yaan, meaning vehicle, so the name means sky vehicle."
+    },
+    "us": {
+      "kicker": "UNITED STATES  •  CALIFORNIA",
+      "headline": "Floods, a Tornado and a Parade Delayed for the First Time in 138 Years",
+      "deck": "Los Angeles County saw its first tornado watch since 2006 as a long storm ended.",
+      "body": [
+        "For Southern California families, New Year's Day meant flood warnings instead of parade floats. Forecasters called it the last and strongest day of an atmospheric river, a ribbon of moist air that can unload heavy rain, with downpours near an inch an hour. Floodwater shut stretches of the 5 Freeway in East LA and Route 110 in South Pasadena.",
+        "Tornadoes are rare there, yet LA County got its first tornado watch since 2006, along with Santa Barbara and Ventura counties. In Oxnard, a twister packing roughly 70 mph winds spun for about a minute just after 6 a.m., tearing into mobile homes. Nobody was reported injured. Gusts were forecast to top 60 mph in the mountains and reach 35 to 45 mph in the valleys.",
+        "Pasadena's famous parade had to wait. For the first time in 138 years, weather changed the Rose Parade's schedule: it now rolls at 8 a.m. on Saturday, and the Rose Bowl game has also moved to Saturday."
+      ],
+      "chart": {
+        "title": "How strong the winds were",
+        "subtitle": "Miles per hour",
+        "labels": [
+          "Tornado",
+          "Mountains",
+          "Valleys"
+        ],
+        "values": [
+          70,
+          60,
+          45
+        ],
+        "max": 80,
+        "value_prefix": "",
+        "highlight_after": 0,
+        "caption": "Oxnard tornado winds of about 70 mph; forecast gusts of 60+ mph in mountains and up to 45 mph in valleys."
+      },
+      "why": "For US families, the storm is a reminder that forecasts and road closures are worth checking, even in a place where tornado watches are rare.",
+      "analyst": "Why might a tornado watch be rarer in Los Angeles than in other parts of the US? How should organisers decide when to postpone a huge public event?",
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        }
+      ]
+    },
+    "sports": {
+      "title": "COLLEGE FOOTBALL",
+      "body": "<b>Rose Bowl moves to Saturday.</b> The College Football Playoff quarterfinal between Wake Forest and Texas was pushed to 1 p.m. on Saturday, 2 January, and fans were told not to travel to the stadium on Friday.",
+      "sources": [
+        {
+          "outlet": "CBS Los Angeles",
+          "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+          "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+        }
+      ]
+    },
+    "watchlist": {
+      "items": [
+        "Whether more snow from 2 to 4 January slows the search in the Gurez valley.",
+        "Meta and TikTok's first report on switched-off Greek accounts, due 15 January."
+      ]
+    },
+    "quote": {
+      "text": "Good rescues and good rules both start with knowing the facts.",
+      "by": ""
+    }
+  },
+  "sources": [
+    {
+      "outlet": "CBS News",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills another 13",
+      "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+      "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+    },
+    {
+      "outlet": "The Week",
+      "title": "2027 is expected to be a transformative stage for the Indian and global space segment",
+      "url": "https://www.theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html"
+    },
+    {
+      "outlet": "CBS Los Angeles",
+      "title": "Massive storm ramps up in Southern California; Tornado confirmed in Oxnard",
+      "url": "https://cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
+    },
+    {
+      "outlet": "Euronews",
+      "title": "Uzbekistan's riverside forests help bring Bukhara deer back from the brink of extinction",
+      "url": "https://www.euronews.com/2027/01/01/uzbekistans-riverside-forests-help-bring-bukhara-deer-back-from-the-brink-of-extinction"
+    }
+  ],
+  "play": {
+    "analyst": {
+      "domino": {
+        "story": "lead",
+        "question": "How did a week of storms lead to people being cut off in Kashmir?",
+        "qualification": "This follows the weather office's explanation and reported effects; it does not explain why each avalanche fell where it did.",
+        "steps": [
+          {
+            "text": "A storm draws warm moisture from the Arabian Sea",
+            "evidence": "Meteorologists in the region pointed to a storm pulling warm, wet air in from the Arabian Sea."
+          },
+          {
+            "text": "A week of severe winter weather brings heavy snow",
+            "evidence": "Behind the disaster is a week of severe winter weather."
+          },
+          {
+            "text": "Heavy snowfall sets off avalanches and landslides",
+            "evidence": "Day after day of heavy snow has triggered avalanches and landslides"
+          },
+          {
+            "text": "Power and highways are cut, trapping thousands",
+            "evidence": "knocked out power, shut major highways and trapped thousands of visitors and locals"
+          }
+        ],
+        "links": [
+          {
+            "why": "Regional meteorologists linked the week of severe weather to a storm carrying moisture from the Arabian Sea.",
+            "evidence": "Meteorologists in the region pointed to a storm pulling warm, wet air in from the Arabian Sea."
+          },
+          {
+            "why": "The paper reports that the repeated heavy snow triggered the avalanches and landslides.",
+            "evidence": "Day after day of heavy snow has triggered avalanches and landslides"
+          },
+          {
+            "why": "The same heavy snow knocked out power and shut highways, leaving people trapped.",
+            "evidence": "knocked out power, shut major highways and trapped thousands of visitors and locals"
+          }
+        ]
+      },
+      "call": null
+    },
+    "quiz": [
+      {
+        "q": "In the Gurez valley, how many people were still missing on Friday morning?",
+        "options": [
+          "26",
+          "72",
+          "260"
+        ],
+        "answer": 0,
+        "why": "The Indian Army counted 26 people missing at 10 a.m. on Friday.",
+        "story": "lead"
+      },
+      {
+        "q": "Where did the storm behind Kashmir's snow pull its moisture from?",
+        "options": [
+          "A desert",
+          "The Arabian Sea",
+          "A glacier lake"
+        ],
+        "answer": 1,
+        "why": "Meteorologists pointed to a storm pulling warm, wet air in from the Arabian Sea.",
+        "story": "lead"
+      },
+      {
+        "q": "Who must enforce Greece's social media ban?",
+        "options": [
+          "Parents",
+          "Schools",
+          "The companies"
+        ],
+        "answer": 2,
+        "why": "Enforcement falls on the companies, and families cannot be fined.",
+        "story": "world"
+      },
+      {
+        "q": "What will sit in the crew seat on Gaganyaan's first test flight?",
+        "options": [
+          "A humanoid robot called Vyommitra",
+          "A dog",
+          "Four Air Force pilots"
+        ],
+        "answer": 0,
+        "why": "A humanoid robot called Vyommitra will be in the crew seat.",
+        "story": "india"
+      },
+      {
+        "q": "When is the Rose Parade now taking place?",
+        "options": [
+          "Sunday night",
+          "Saturday at 8 a.m.",
+          "Next week"
+        ],
+        "answer": 1,
+        "why": "It now rolls at 8 a.m. on Saturday.",
+        "story": "us"
+      }
+    ],
+    "fact_or_fiction": [
+      {
+        "claim": "In Greece, parents can give permission for under-15s to use social media.",
+        "true": false,
+        "why": "Parents cannot sign a permission slip to get around the ban.",
+        "story": "world"
+      },
+      {
+        "claim": "India has proposed 21 launches for 2027.",
+        "true": true,
+        "why": "Minister Jitendra Singh told the Lok Sabha 21 launches are proposed.",
+        "story": "india"
+      },
+      {
+        "claim": "The Oxnard tornado damaged homes but no injuries were reported.",
+        "true": true,
+        "why": "It damaged homes in a mobile home park, and no injuries were reported.",
+        "story": "us"
+      }
+    ],
+    "where": [
+      {
+        "story": "lead",
+        "place": "Gurez valley",
+        "lat": 34.63,
+        "lon": 74.84,
+        "countries": [
+          "India"
+        ]
+      },
+      {
+        "story": "world",
+        "place": "Athens",
+        "lat": 37.98,
+        "lon": 23.73,
+        "countries": [
+          "Greece"
+        ]
+      },
+      {
+        "story": "india",
+        "place": "Kulasekarapattinam",
+        "lat": 8.4,
+        "lon": 78.05,
+        "countries": [
+          "India"
+        ]
+      },
+      {
+        "story": "us",
+        "place": "Pasadena",
+        "lat": 34.15,
+        "lon": -118.14,
+        "countries": [
+          "United States"
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "story": "india",
+        "q": "How many launches has India proposed for 2027?",
+        "answer": 21,
+        "prefix": "",
+        "unit": "launches",
+        "min": 2,
+        "max": 60,
+        "why": "Twenty-one launches are proposed: 14 by ISRO, 2 by NSIL and 5 by non-government groups."
+      },
+      {
+        "story": "india",
+        "q": "What is India's space economy valued at, in billions of US dollars?",
+        "answer": 9,
+        "prefix": "$",
+        "unit": "billion",
+        "min": 1,
+        "max": 50,
+        "why": "India's space economy is valued at about US$9 billion."
+      }
+    ],
+    "easy": {
+      "lead": {
+        "headline": "A Second Avalanche Hits Kashmir",
+        "body": [
+          "An avalanche is a big slide of snow down a mountain. On Thursday, one buried houses in a village in Kashmir's Gurez valley. On Friday, a second avalanche struck.",
+          "At least 72 people died in the first one, and 13 in the second. On Friday, 26 people were still missing.",
+          "Helicopters flew rescue teams in. The Prime Minister promised money to families who lost someone. More snow is expected from 2 to 4 January."
+        ]
+      },
+      "world": {
+        "headline": "Greece Bans Social Media for Under-15s",
+        "body": [
+          "From 1 January, children under 15 in Greece cannot have accounts on apps like Instagram and TikTok. Parents cannot say yes to get around it.",
+          "Apps like WhatsApp are not part of the ban. The companies must check ages and switch off accounts by the end of February.",
+          "Families will not be fined. Australia has a similar limit for under-16s."
+        ]
+      },
+      "india": {
+        "headline": "India Plans 21 Space Launches",
+        "body": [
+          "India wants to make 21 space launches in 2027. ISRO will do 14 of them.",
+          "The biggest is a test of Gaganyaan, a spacecraft for astronauts. On the first test, a robot called Vyommitra will ride in the crew seat. It is planned for the end of March.",
+          "People could fly in Gaganyaan in 2028. India also has a new spaceport in Tamil Nadu. It expects its first launch in March or April."
+        ]
+      },
+      "us": {
+        "headline": "Storm Moves the Rose Parade",
+        "body": [
+          "A huge rainstorm soaked Southern California on New Year's Day. Floods closed roads near Los Angeles.",
+          "A short tornado hit Oxnard. Its winds were about 70 mph. It damaged homes, but no one was reported hurt.",
+          "The Rose Parade moved to Saturday. That is the first weather change in its 138 years. The Rose Bowl football game moved to Saturday too. Forecasters said mountain winds could gust above 60 mph."
+        ]
+      }
+    }
+  }
+}
