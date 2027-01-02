@@ -82,12 +82,26 @@ Rules for the pool (these are what make the papers trustworthy):
 - Prefer original reporting and official sources; note each source's date and
   stay inside the window.
 - **Search like a reporter, not a headline reader.** Generic queries ("world news today") return
-  aggregator pages and look thin; that says nothing about the day. Search named outlets with
-  `allowed_domains` and dated queries, e.g. world: apnews.com, reuters.com, bbc.com, aljazeera.com,
-  npr.org, france24.com, theguardian.com; India: thehindu.com, indianexpress.com,
-  hindustantimes.com, ndtv.com, livemint.com; science: sciencenews.org, nasa.gov, space.com,
-  newscientist.com; sport: espn.com, espncricinfo.com, bbc.com/sport. Then search again for each
-  story you pick (official statements, numbers, what happens next), within the budget above.
+  aggregator pages and last year's pages; that says nothing about the day. Put the **full date** in
+  every query ("December 17 2026", or "this week December 2026") and search named outlets with
+  `allowed_domains`. Many big outlets block the search tool (AP, Reuters, BBC, Guardian, DW,
+  New Scientist, The Hindu, Indian Express, Hindustan Times, NDTV, Mint), and **one blocked domain
+  makes the whole call fail** with "domains are not accessible". Use only these lists, checked on
+  18 Dec 2026:
+  - world: aljazeera.com, euronews.com, france24.com, npr.org, cbsnews.com, pbs.org, cnbc.com,
+    abc.net.au, news.un.org, rte.ie
+  - India: tribuneindia.com, theprint.in, ddnews.gov.in, newsonair.gov.in, business-standard.com,
+    theweek.in
+  - science: sciencedaily.com, space.com, sciencenews.org, phys.org, science.nasa.gov, nasa.gov, esa.int
+  - sport: espn.com, espncricinfo.com, skysports.com, olympics.com
+
+  If a call fails as "not accessible", the error names the blocked domains: drop exactly those
+  and run the same query again (the refused call does not count toward the budget). Then search again for each story you pick
+  (official statements, numbers, what happens next), within the budget above.
+- **Check every result's date.** Keep a page only when its URL or text dates it inside the desk's
+  window (`/2026/12/17/` in the URL, or a stated date). A page from another year, or an undated
+  section front ("Latest News", "Top Stories"), is never a source. If the search summary says the
+  results are from last year, re-run with a narrower dated query on the lists above.
   **Thin first results are never a reason to publish nothing.**
 - **Gather enough for the space, as a target, not a gate.** In the 4-page papers a story fills a
   whole column (about 350–450 words), so aim for 8–10 `key_facts` for the stories that will lead or
